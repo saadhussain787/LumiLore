@@ -1,0 +1,72 @@
+name: Autonomous Marketing Super-Agent Weekly Digest
+
+on:
+  schedule:
+    # Run every Monday at 8:15 AM UTC (3:15 AM EST)
+    - cron: '15 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Execute in Dry-Run mode (skip SES email)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  run-marketing-digest:
+    name: Generate & Email Weekly Ready-to-Paste Marketing Pack
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Codebase
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js Runtime
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Configure AWS Credentials
+        id: aws_creds
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-region: ca-central-1
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        continue-on-error: true
+
+      - name: Install AWS SES SDK for Email Digest
+        run: npm install --no-save @aws-sdk/client-ses
+
+      - name: Check AWS SES Credentials Availability
+        id: check_credentials
+        run: |
+          if [ -n "$AWS_ACCESS_KEY_ID" ] && [ -n "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "has_aws_creds=true" >> $GITHUB_OUTPUT
+            echo "AWS credentials detected."
+          else
+            echo "has_aws_creds=false" >> $GITHUB_OUTPUT
+            echo "AWS credentials missing. Falling back to dry-run."
+          fi
+
+      - name: Run Marketing Super-Agent & Send SES Digest
+        env:
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && 'true' || (steps.check_credentials.outputs.has_aws_creds == 'false' && 'true') || 'false' }}
+          AWS_REGION: ca-central-1
+          FOUNDER_SAAD_EMAIL: info@lumilore.ca
+          SES_SOURCE_EMAIL: info@lumilore.ca
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            node agents/marketing-agent/run.js --all --cron --dry-run
+          else
+            node agents/marketing-agent/run.js --all --cron --live
+          fi
+
+      - name: Commit Updated Marketing Digest Artifacts
+        run: |
+          git config user.name "LumiLore Autonomous Agent"
+          git config user.email "bot@lumilore.ca"
+          git add .ai/memory/marketing_output/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(marketing): automated weekly digest [skip ci]" && git push)
+        continue-on-error: true

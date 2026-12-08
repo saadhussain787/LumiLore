@@ -28,6 +28,7 @@ import { SyndicationPublisher } from './syndication-publisher.js';
 import { GBPPublisher } from './gbp-publisher.js';
 import { OutreachGenerator } from './outreach-generator.js';
 import { TrojanAuditGenerator } from './trojan-audit.js';
+import { MarketingEmailDigest } from './email-digest.js';
 
 export class MarketingOrchestrator {
   constructor(customConfig = {}) {
@@ -40,6 +41,7 @@ export class MarketingOrchestrator {
     this.gbp = new GBPPublisher(this.config);
     this.outreach = new OutreachGenerator(this.config);
     this.audit = new TrojanAuditGenerator(this.config);
+    this.emailDigest = new MarketingEmailDigest(this.config);
   }
 
   /**
@@ -457,8 +459,9 @@ export async function main() {
     return;
   }
 
-  const isLive = args.includes('--live') || args.includes('--no-dry-run');
+  const isLive = args.includes('--live') || args.includes('--no-dry-run') || process.env.DRY_RUN === 'false';
   const dryRun = !isLive; // Safe default
+  const sendEmail = args.includes('--email') || args.includes('--cron');
 
   // Extract optional parameters
   let targetUrl = '';
@@ -489,7 +492,11 @@ export async function main() {
   const orchestrator = new MarketingOrchestrator();
 
   if (runAll) {
-    await orchestrator.runAll({ dryRun });
+    const results = await orchestrator.runAll({ dryRun });
+    if (sendEmail) {
+      const digest = await orchestrator.emailDigest.sendDigest(results, { dryRun });
+      console.log(`📧 Marketing Digest: ${digest.dryRun ? 'Saved HTML preview (dry-run)' : `Dispatched via SES to ${digest.recipient}`}`);
+    }
   } else {
     console.log('╔══════════════════════════════════════════════════════════════════╗');
     console.log('║  LUMILORE TARGETED SUPER-AGENT ENGINE EXECUTION                  ║');
