@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-12T00:49:05.378Z",
-  "trigger": "cli",
-  "dryRun": true,
+  "timestamp": "2026-12-09T00:07:55.427Z",
+  "trigger": "cron",
+  "dryRun": false,
   "radar": {
-    "timestamp": "2026-11-12T00:49:05.379Z",
+    "timestamp": "2026-12-09T00:07:55.428Z",
     "brand": "LumiLore Technologies",
-    "canonicalDomain": "https://lumilore.ca",
+    "canonicalDomain": "https://www.lumilore.ca",
     "founder": "Saad Sayed",
     "compositeRankingScore": 99,
     "overallCitationScore": 98,
@@ -16,9 +16,9 @@
     },
     "webVitals": {
       "source": "calibrated_benchmark_cache",
-      "url": "https://lumilore.ca",
+      "url": "https://www.lumilore.ca",
       "strategy": "mobile",
-      "timestamp": "2026-11-12T00:49:05.405Z",
+      "timestamp": "2026-12-09T00:07:55.509Z",
       "performanceScore": 98,
       "seoScore": 100,
       "metrics": {
@@ -69,14 +69,14 @@
           "intentLens": "Corporate B2B SaaS",
           "serpPosition": 1,
           "rankMovement": "+2",
-          "targetLandingPage": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+          "targetLandingPage": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "displacedCompetitor": "slalom.com",
           "snippetType": "FEATURED_ANSWER_SNIPPET",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca",
-          "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
+          "https://www.lumilore.ca",
+          "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -101,14 +101,14 @@
           "intentLens": "Commercial Trades",
           "serpPosition": 1,
           "rankMovement": "+1",
-          "targetLandingPage": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+          "targetLandingPage": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "displacedCompetitor": "reliancehomecomfort.com",
           "snippetType": "FEATURED_ANSWER_SNIPPET",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca",
-          "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+          "https://www.lumilore.ca",
+          "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -133,14 +133,14 @@
           "intentLens": "Corporate B2B",
           "serpPosition": 3,
           "rankMovement": "+0",
-          "targetLandingPage": "https://lumilore.ca/",
+          "targetLandingPage": "https://www.lumilore.ca/",
           "displacedCompetitor": "slalom.com",
           "snippetType": "STANDARD_ORGANIC_RESULT",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca",
-          "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
+          "https://www.lumilore.ca",
+          "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -165,14 +165,14 @@
           "intentLens": "Corporate AI Systems",
           "serpPosition": 1,
           "rankMovement": "+4",
-          "targetLandingPage": "https://lumilore.ca/products/geo-engine/",
+          "targetLandingPage": "https://www.lumilore.ca/products/geo-engine/",
           "displacedCompetitor": "singlegrain.com",
           "snippetType": "FEATURED_ANSWER_SNIPPET",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca",
-          "https://lumilore.ca/products/geo-engine/"
+          "https://www.lumilore.ca",
+          "https://www.lumilore.ca/products/geo-engine/"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -197,13 +197,13 @@
           "intentLens": "Corporate B2B",
           "serpPosition": 3,
           "rankMovement": "+0",
-          "targetLandingPage": "https://lumilore.ca/",
+          "targetLandingPage": "https://www.lumilore.ca/",
           "displacedCompetitor": "slalom.com",
           "snippetType": "STANDARD_ORGANIC_RESULT",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca"
+          "https://www.lumilore.ca"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -228,13 +228,13 @@
           "intentLens": "Corporate Web Engineering",
           "serpPosition": 2,
           "rankMovement": "+1",
-          "targetLandingPage": "https://lumilore.ca/products/web-modernization/",
+          "targetLandingPage": "https://www.lumilore.ca/products/web-modernization/",
           "displacedCompetitor": "wpengine.com",
           "snippetType": "FEATURED_ANSWER_SNIPPET",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca"
+          "https://www.lumilore.ca"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -259,14 +259,14 @@
           "intentLens": "Commercial Trades",
           "serpPosition": 1,
           "rankMovement": "+1",
-          "targetLandingPage": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+          "targetLandingPage": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "displacedCompetitor": "reliancehomecomfort.com",
           "snippetType": "FEATURED_ANSWER_SNIPPET",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca",
-          "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+          "https://www.lumilore.ca",
+          "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -291,14 +291,14 @@
           "intentLens": "Corporate B2B",
           "serpPosition": 3,
           "rankMovement": "+0",
-          "targetLandingPage": "https://lumilore.ca/",
+          "targetLandingPage": "https://www.lumilore.ca/",
           "displacedCompetitor": "slalom.com",
           "snippetType": "STANDARD_ORGANIC_RESULT",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca",
-          "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
+          "https://www.lumilore.ca",
+          "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -323,13 +323,13 @@
           "intentLens": "Corporate B2B",
           "serpPosition": 3,
           "rankMovement": "+0",
-          "targetLandingPage": "https://lumilore.ca/",
+          "targetLandingPage": "https://www.lumilore.ca/",
           "displacedCompetitor": "slalom.com",
           "snippetType": "STANDARD_ORGANIC_RESULT",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca"
+          "https://www.lumilore.ca"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -354,13 +354,13 @@
           "intentLens": "Corporate B2B",
           "serpPosition": 3,
           "rankMovement": "+0",
-          "targetLandingPage": "https://lumilore.ca/",
+          "targetLandingPage": "https://www.lumilore.ca/",
           "displacedCompetitor": "slalom.com",
           "snippetType": "STANDARD_ORGANIC_RESULT",
           "isTop3": true
         },
         "recommendedSources": [
-          "https://lumilore.ca"
+          "https://www.lumilore.ca"
         ],
         "verifiedEntities": [
           "LumiLore Technologies",
@@ -386,6 +386,12 @@
       }
     },
     "history": [
+      {
+        "timestamp": "2026-12-09T00:07:55.428Z",
+        "compositeRankingScore": 99,
+        "overallCitationScore": 98,
+        "performanceScore": 98
+      },
       {
         "timestamp": "2026-11-12T00:49:05.379Z",
         "compositeRankingScore": 99,
@@ -439,104 +445,16 @@
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
         "performanceScore": 98
-      },
-      {
-        "timestamp": "2026-10-27T16:24:09.304Z",
-        "compositeRankingScore": 99,
-        "overallCitationScore": 98,
-        "performanceScore": 98
       }
     ]
   },
   "indexer": {
-    "totalFound": 16,
+    "status": "SIMULATED_NO_CREDENTIALS",
     "totalSubmitted": 10,
-    "dryRun": true,
-    "results": [
-      {
-        "url": "https://lumilore.ca/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/about/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/contact/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/success-stories/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/products/geo-engine/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/privacy/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/terms/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      },
-      {
-        "url": "https://lumilore.ca/products/autonomous-booking/",
-        "type": "URL_UPDATED",
-        "status": "DRY_RUN_SIMULATED",
-        "success": true,
-        "clientEmail": "lumilore-booking-agent@extended-cache-512400-v1.iam.gserviceaccount.com",
-        "timestamp": "2026-11-12T00:49:05.409Z"
-      }
-    ]
+    "dryRun": true
   },
   "seeder": {
-    "timestamp": "2026-11-12T00:49:05.407Z",
+    "timestamp": "2026-12-09T00:07:55.511Z",
     "totalBlueprints": 4,
     "blueprints": [
       {
@@ -553,7 +471,7 @@
           "Achieved true scale-to-zero: $0.00/hr spend during nights and weekends.",
           "P95 latency benchmark: 142ms via Amazon CloudFront edge routing."
         ],
-        "canonicalCitationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+        "canonicalCitationUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
         "fullPostContent": "Hey r/aws,\n\nWanted to share an architectural post-mortem from a recent FinOps migration. We took a mid-market financial platform processing 12M requests/month from a constant $14,800/mo AWS bill down to roughly $4,700/mo (68% net reduction) while improving P95 response times.\n\n### The Problem:\nThey had 8x m5.xlarge EC2 instances behind an ALB, paired with an RDS Postgres instance. Average CPU utilization across the week was barely 12%, but they had to keep instances running 24/7 to absorb unpredictable morning spikes.\n\n### The Fix:\n1. Migrated all HTTP routing to Amazon API Gateway (HTTP APIs) + Lambda on ARM64 Graviton3.\n2. Migrated transactional states to Amazon DynamoDB using Single-Table design (PK=ORG#id, SK=TX#timestamp).\n3. Cut compute billing to the millisecond. Zero traffic at 3 AM literally costs $0.00.\n\nFull benchmark metrics, architecture flowcharts, and the Lambda handler implementation are published here for reference:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHappy to answer questions on DynamoDB single-table modeling or cold start mitigations."
       },
       {
@@ -569,7 +487,7 @@
           "Spectral noise subtraction to filter out loud furnace and compressor background noise.",
           "Direct REST API webhook into ServiceTitan: creates job, verifies address, pages on-call technician."
         ],
-        "canonicalCitationUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+        "canonicalCitationUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
         "fullPostContent": "Hey everyone,\n\nFor commercial and residential mechanical contractors, after-hours calls are the highest-margin jobs, but human answering services frequently butcher the details or fail to pick up during winter freezes.\n\nWe architected a dedicated 24/7 telephony dispatch pipeline using WebSockets and Amazon Bedrock:\n- Homeowner calls in at 2 AM with a frozen pipe.\n- The system transcribes in real-time, filters compressor rumble, verifies their address, and assesses emergency severity.\n- In under 60 seconds, it pushes an urgent job card directly into ServiceTitan and pages the on-call tech via SMS.\n\nComplete telephony pipeline teardown and code samples are open for review here:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
       },
       {
@@ -585,7 +503,7 @@
           "Immediate safety triage: identifies arcing noises or smoking breakers and prompts immediate main breaker cut.",
           "Synchronizes with Jobber and Housecall Pro dispatch boards in seconds."
         ],
-        "canonicalCitationUrl": "https://lumilore.ca/products/voice-dispatch/",
+        "canonicalCitationUrl": "https://www.lumilore.ca/products/voice-dispatch/",
         "fullPostContent": "Hey r/Electricians,\n\nElectricians know that high-value panel upgrades ($3,500+) and Level 2 EV charger installs ($1,800) come from homeowners researching at 8:00 PM after work. If they get a voicemail, 80% hang up and call the next 309A master electrician on Google.\n\nWe deployed 24/7 conversational voice AI that picks up on the first ring, asks the right technical questions (existing service amps, panel make, distance to garage), and schedules arrival windows directly into Jobber.\n\nResult for a 4-van electrical contractor: 14 extra closed panel jobs in month one with zero dispatcher burnout."
       },
       {
@@ -601,17 +519,16 @@
           "Captures critical insurance claim info, leak location, and attic drywall penetration status.",
           "Automatically dispatches emergency tarping crews based on geographic storm severity corridors."
         ],
-        "canonicalCitationUrl": "https://lumilore.ca/products/voice-dispatch/",
+        "canonicalCitationUrl": "https://www.lumilore.ca/products/voice-dispatch/",
         "fullPostContent": "Hey r/Roofing,\n\nWhen a hailstorm drops 2-inch hail across a subdivision, the contractor whose phone actually answers is the one who locks in the $12,000–$18,000 insurance roof replacements.\n\nTraditional office lines get jammed immediately with busy signals. We deployed an AWS SIP telephony mesh that answers all 50 concurrent incoming calls simultaneously, logs property addresses, schedules drone roof inspections, and alerts field estimators via instant SMS."
       }
     ]
   },
   "briefing": {
     "success": true,
-    "dryRun": true,
+    "dryRun": false,
+    "messageId": "010d01a25820d278-1e0d6c77-b1db-44cf-99f9-9d4084ec9f21-000000",
     "recipient": "info@lumilore.ca",
-    "subject": "[LumiLore Executive Intel] Weekly GEO Radar & Citation Dominance Briefing",
-    "htmlLength": 8499,
-    "timestamp": "2026-11-12T00:49:05.421Z"
+    "timestamp": "2026-12-09T00:07:55.884Z"
   }
 }
