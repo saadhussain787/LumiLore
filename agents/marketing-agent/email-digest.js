@@ -77,12 +77,29 @@ export class MarketingEmailDigest {
       ? `${linkedinPost.content || linkedinPost.body || ''}`
       : 'No LinkedIn post generated in this run.';
 
-    const outreachSubject = outreachSeq?.emails?.[0]?.subject || outreachSeq?.subject || 'Quick question about missed after-hours calls';
-    const outreachBody = outreachSeq?.emails?.[0]?.body || outreachSeq?.body || 'No outreach sequence generated in this run.';
-    const linkedinDm = outreachSeq?.linkedinDm?.message || outreachSeq?.linkedinDm || '';
+    const outreachSubject =
+      outreachSeq?.stages?.[0]?.selectedSubject ||
+      outreachSeq?.emails?.[0]?.subject ||
+      outreachSeq?.subject ||
+      'Quick question about missed after-hours calls';
+    const outreachBody =
+      outreachSeq?.stages?.[0]?.body ||
+      outreachSeq?.emails?.[0]?.body ||
+      outreachSeq?.body ||
+      'No outreach sequence generated in this run.';
+    const linkedinDm =
+      outreachSeq?.linkedInDM?.text ||
+      outreachSeq?.linkedinDm?.message ||
+      outreachSeq?.linkedinDm ||
+      '';
 
+    const auditFindings =
+      auditReport?.recommendations ||
+      auditReport?.gaps ||
+      auditReport?.findings ||
+      [];
     const auditSummary = auditReport
-      ? `Target: ${auditReport.targetDomain || auditReport.url || 'Sample Prospect'}\nLens: ${auditReport.lens || 'trades'}\nTop Findings:\n${(auditReport.gaps || auditReport.findings || []).slice(0, 3).map(g => `• ${typeof g === 'string' ? g : (g.title || g.issue || JSON.stringify(g))}`).join('\n')}`
+      ? `Target: ${auditReport.domain || auditReport.targetDomain || auditReport.url || 'Sample Prospect'}\nLens: ${auditReport.lens || 'trades'}\nScore: ${auditReport.overallScore ?? 'N/A'}/100 (Grade: ${auditReport.grade || 'N/A'})\nEstimated Leak: ${auditReport.estimatedAnnualLeak || 'N/A'}\nTop Findings:\n${auditFindings.slice(0, 3).map(g => `• ${typeof g === 'string' ? g : (g.title || g.issue || JSON.stringify(g))}`).join('\n')}`
       : 'No prospect audit generated in this run.';
 
     const dateLabel = new Date().toLocaleDateString('en-CA', {
