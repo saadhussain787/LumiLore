@@ -28,14 +28,16 @@ jobs:
         with:
           node-version: 22
 
-      - name: Configure AWS Credentials (OIDC or Secrets)
+      - name: Install Backend Dependencies (SES & Google Auth)
+        run: npm ci --prefix backend/src
+
+      - name: Configure AWS Credentials
         id: aws_creds
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-region: ca-central-1
           aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          audience: sts.amazonaws.com
         continue-on-error: true
 
       - name: Check AWS SES Credentials Availability & Configure Fallback
