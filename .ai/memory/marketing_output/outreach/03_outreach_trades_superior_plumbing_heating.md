@@ -6,7 +6,7 @@ targetTitle: "Managing Partner"
 bottleneck: "dropped calls during peak technician on-call shifts"
 calendarLink: "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Superior%20Plumbing%20%26%20Heating"
 caseStudyLink: "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
-generatedAt: "2026-10-26T18:54:09.316Z"
+generatedAt: "2026-12-09T00:10:51.024Z"
 ---
 
 # B2B Cold Outreach Campaign // Superior Plumbing & Heating (TRADES)

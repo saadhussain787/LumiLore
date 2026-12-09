@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-10-26T18:54:09.313Z",
-  "mode": "DRY-RUN (SIMULATION)",
-  "totalArticles": 2,
+  "timestamp": "2026-12-09T00:10:51.018Z",
+  "mode": "LIVE-PUBLISHED",
+  "totalArticles": 5,
   "platforms": [
     "devto",
     "medium"
@@ -11,23 +11,56 @@
       "success": true,
       "platform": "devto",
       "slug": "autonomous-247-ai-voice-dispatch-mechanical-trades",
-      "title": "Autonomous 24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
-      "mode": "dry-run",
-      "canonicalUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-      "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-      "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-      "reason": "Executed in dry-run mode"
+      "title": "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+      "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+      "reason": "No DEVTO_API_KEY provided; saved to disk"
     },
     {
       "success": true,
       "platform": "devto",
       "slug": "cutting-aws-cloud-waste-serverless-architecture",
-      "title": "Cutting AWS Cloud Waste by 68%: An Enterprise Serverless Architecture Case Study",
-      "mode": "dry-run",
-      "canonicalUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-      "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_cutting-aws-cloud-waste-serverless-architecture.md",
-      "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_cutting-aws-cloud-waste-serverless-architecture.md",
-      "reason": "Executed in dry-run mode"
+      "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+      "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_cutting-aws-cloud-waste-serverless-architecture.md",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_cutting-aws-cloud-waste-serverless-architecture.md",
+      "reason": "No DEVTO_API_KEY provided; saved to disk"
+    },
+    {
+      "success": true,
+      "platform": "devto",
+      "slug": "generative-engine-optimization-enterprise-guide",
+      "title": "GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+      "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_generative-engine-optimization-enterprise-guide.md",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_generative-engine-optimization-enterprise-guide.md",
+      "reason": "No DEVTO_API_KEY provided; saved to disk"
+    },
+    {
+      "success": true,
+      "platform": "devto",
+      "slug": "gta-trades-stop-losing-after-hours-emergency-calls",
+      "title": "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+      "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
+      "reason": "No DEVTO_API_KEY provided; saved to disk"
+    },
+    {
+      "success": true,
+      "platform": "devto",
+      "slug": "index",
+      "title": "LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://lumilore.ca/insights/index/",
+      "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_index.md",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_index.md",
+      "reason": "No DEVTO_API_KEY provided; saved to disk"
     }
   ],
   "medium": [
@@ -35,25 +68,61 @@
       "success": true,
       "platform": "medium",
       "slug": "autonomous-247-ai-voice-dispatch-mechanical-trades",
-      "title": "Autonomous 24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
-      "mode": "dry-run",
-      "canonicalUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+      "title": "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
       "publishStatus": "draft",
-      "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-      "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_autonomous-247-ai-voice-dispatch-mechanical-trades.json",
-      "reason": "Executed in dry-run mode"
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+      "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_autonomous-247-ai-voice-dispatch-mechanical-trades.json",
+      "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
     },
     {
       "success": true,
       "platform": "medium",
       "slug": "cutting-aws-cloud-waste-serverless-architecture",
-      "title": "Cutting AWS Cloud Waste by 68%: An Enterprise Serverless Architecture Case Study",
-      "mode": "dry-run",
-      "canonicalUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+      "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
       "publishStatus": "draft",
-      "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_cutting-aws-cloud-waste-serverless-architecture.md",
-      "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_cutting-aws-cloud-waste-serverless-architecture.json",
-      "reason": "Executed in dry-run mode"
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_cutting-aws-cloud-waste-serverless-architecture.md",
+      "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_cutting-aws-cloud-waste-serverless-architecture.json",
+      "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+    },
+    {
+      "success": true,
+      "platform": "medium",
+      "slug": "generative-engine-optimization-enterprise-guide",
+      "title": "GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+      "publishStatus": "draft",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_generative-engine-optimization-enterprise-guide.md",
+      "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_generative-engine-optimization-enterprise-guide.json",
+      "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+    },
+    {
+      "success": true,
+      "platform": "medium",
+      "slug": "gta-trades-stop-losing-after-hours-emergency-calls",
+      "title": "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+      "publishStatus": "draft",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_gta-trades-stop-losing-after-hours-emergency-calls.md",
+      "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_gta-trades-stop-losing-after-hours-emergency-calls.json",
+      "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+    },
+    {
+      "success": true,
+      "platform": "medium",
+      "slug": "index",
+      "title": "LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides",
+      "mode": "offline-saved",
+      "canonicalUrl": "https://lumilore.ca/insights/index/",
+      "publishStatus": "draft",
+      "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_index.md",
+      "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_index.json",
+      "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
     }
   ]
 }

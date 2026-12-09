@@ -6,21 +6,21 @@ targetAudience: "Commercial HVAC, Mechanical Contractors & Plumbing Fleet Owners
 headline: "Stop Losing $1,500 After-Hours Calls in Markham & York Region"
 actionType: "BOOK_APPOINTMENT"
 actionUrl: "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades"
-citationLink: "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+citationLink: "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
 location: "Markham & York Region"
 region: "ON"
 lat: 43.8561
 lng: -79.337
 phone: "437-786-5864"
 tags: ["#HVACMarkham","#GTAContractors","#AIVoiceDispatch","#ServiceTitanOntario","#CommercialPlumbing"]
-generatedAt: "2026-10-26T18:54:09.315Z"
+generatedAt: "2026-12-09T00:10:51.022Z"
 ---
 
 # Stop Losing $1,500 After-Hours Calls in Markham & York Region
 
 **Service Area:** Markham & York Region (Markham Tech Corridor)  
 **Call to Action:** [BOOK_APPOINTMENT](https://lumilore.ca/contact/?service=voice-dispatch&lens=trades)  
-**Reference Case Study:** [https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/](https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/)  
+**Reference Case Study:** [https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/](https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/)  
 **Contact / NAP:** LumiLore Technologies | 437-786-5864 | Markham, Ontario
 
 ---

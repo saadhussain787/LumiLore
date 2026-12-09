@@ -5,13 +5,13 @@ lens: "trades"
 overallScore: 48
 overallGrade: "D+"
 estimatedAnnualLeak: "$180,000 – $295,750 / year"
-generatedAt: "2026-10-26T18:54:09.317Z"
+generatedAt: "2026-12-09T00:10:51.024Z"
 auditor: "Saad Sayed, Principal Cloud & AI Systems Architect"
 ---
 
 # 🛡️ Executive Diagnostic Teardown: Apexmechanical
 **Target Domain:** `apexmechanical.com`  
-**Evaluation Date:** October 26, 2026  
+**Evaluation Date:** December 9, 2026  
 **Lead Auditor:** Saad Sayed (Principal Cloud & AI Systems Architect)  
 **Confidential Calendar Review:** [Reserve 15-Minute Strategy Debrief](https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=apexmechanical.com)
 

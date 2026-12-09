@@ -6,7 +6,7 @@ targetTitle: "Head of Infrastructure"
 bottleneck: "3.4s slow WordPress TTFB and legacy server hosting"
 calendarLink: "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=Kinetix%20Media%20Cloud"
 caseStudyLink: "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
-generatedAt: "2026-10-26T18:54:09.316Z"
+generatedAt: "2026-12-09T00:10:51.024Z"
 ---
 
 # B2B Cold Outreach Campaign // Kinetix Media Cloud (CORPORATE)

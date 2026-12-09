@@ -6,7 +6,7 @@ targetTitle: "VP of Field Operations"
 bottleneck: "after-hours emergency calls going to voicemail"
 calendarLink: "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Apex%20Mechanical%20Contractors"
 caseStudyLink: "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
-generatedAt: "2026-10-26T18:54:09.316Z"
+generatedAt: "2026-12-09T00:10:51.023Z"
 ---
 
 # B2B Cold Outreach Campaign // Apex Mechanical Contractors (TRADES)

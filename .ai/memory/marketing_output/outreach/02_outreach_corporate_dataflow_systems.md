@@ -6,7 +6,7 @@ targetTitle: "VP of Engineering"
 bottleneck: "over-provisioned EC2 clusters and high monthly AWS bills"
 calendarLink: "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=DataFlow%20Systems"
 caseStudyLink: "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
-generatedAt: "2026-10-26T18:54:09.316Z"
+generatedAt: "2026-12-09T00:10:51.024Z"
 ---
 
 # B2B Cold Outreach Campaign // DataFlow Systems (CORPORATE)

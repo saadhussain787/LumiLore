@@ -1,34 +1,34 @@
 {
-  "batchId": "linkedin-2026-10-26",
-  "generatedAt": "2026-10-26T18:54:09.308Z",
+  "batchId": "linkedin-2026-12-09",
+  "generatedAt": "2026-12-09T00:10:51.003Z",
   "author": "Saad Sayed",
   "company": "LumiLore Technologies",
   "totalPosts": 3,
-  "outputDir": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin",
+  "outputDir": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin",
   "posts": [
     {
       "id": "story-a-cto-cloud-waste",
       "title": "Story A: Cutting AWS Cloud Waste by 68%",
-      "fileName": "2026-10-26_01_story-a-cto-cloud-waste.md",
-      "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-10-26_01_story-a-cto-cloud-waste.md",
+      "fileName": "2026-12-09_01_story-a-cto-cloud-waste.md",
+      "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_01_story-a-cto-cloud-waste.md",
       "wordCount": 246,
-      "characterCount": 1824
+      "characterCount": 1828
     },
     {
       "id": "story-b-trades-revenue-leak",
       "title": "Story B: The $295k/yr After-Hours Revenue Leak",
-      "fileName": "2026-10-26_02_story-b-trades-revenue-leak.md",
-      "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-10-26_02_story-b-trades-revenue-leak.md",
+      "fileName": "2026-12-09_02_story-b-trades-revenue-leak.md",
+      "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_02_story-b-trades-revenue-leak.md",
       "wordCount": 254,
-      "characterCount": 1865
+      "characterCount": 1869
     },
     {
       "id": "story-c-serverless-vs-monolith",
       "title": "Story C: Why Event-Driven Serverless Defeats AI Wrappers",
-      "fileName": "2026-10-26_03_story-c-serverless-vs-monolith.md",
-      "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-10-26_03_story-c-serverless-vs-monolith.md",
+      "fileName": "2026-12-09_03_story-c-serverless-vs-monolith.md",
+      "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_03_story-c-serverless-vs-monolith.md",
       "wordCount": 260,
-      "characterCount": 2057
+      "characterCount": 2061
     }
   ]
 }

@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-10-26T18:54:09.307Z",
-  "mode": "dry-run",
+  "timestamp": "2026-12-09T00:10:50.996Z",
+  "mode": "live",
   "founder": "Saad Sayed",
   "canonicalDomain": "https://lumilore.ca",
   "channels": {
     "linkedin": {
       "channel": "linkedin",
       "success": true,
-      "dryRun": true,
+      "dryRun": false,
       "totalGenerated": 3,
       "savedFiles": [
         {
           "id": "story-a-cto-cloud-waste",
           "title": "Story A: Cutting AWS Cloud Waste by 68%",
-          "fileName": "2026-10-26_01_story-a-cto-cloud-waste.md",
-          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-10-26_01_story-a-cto-cloud-waste.md",
+          "fileName": "2026-12-09_01_story-a-cto-cloud-waste.md",
+          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_01_story-a-cto-cloud-waste.md",
           "wordCount": 246,
-          "characterCount": 1824
+          "characterCount": 1828
         },
         {
           "id": "story-b-trades-revenue-leak",
           "title": "Story B: The $295k/yr After-Hours Revenue Leak",
-          "fileName": "2026-10-26_02_story-b-trades-revenue-leak.md",
-          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-10-26_02_story-b-trades-revenue-leak.md",
+          "fileName": "2026-12-09_02_story-b-trades-revenue-leak.md",
+          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_02_story-b-trades-revenue-leak.md",
           "wordCount": 254,
-          "characterCount": 1865
+          "characterCount": 1869
         },
         {
           "id": "story-c-serverless-vs-monolith",
           "title": "Story C: Why Event-Driven Serverless Defeats AI Wrappers",
-          "fileName": "2026-10-26_03_story-c-serverless-vs-monolith.md",
-          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-10-26_03_story-c-serverless-vs-monolith.md",
+          "fileName": "2026-12-09_03_story-c-serverless-vs-monolith.md",
+          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_03_story-c-serverless-vs-monolith.md",
           "wordCount": 260,
-          "characterCount": 2057
+          "characterCount": 2061
         }
       ],
-      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\latest_linkedin_batch.json",
+      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/latest_linkedin_batch.json",
       "posts": [
         {
           "id": "story-a-cto-cloud-waste",
@@ -43,7 +43,7 @@
           "targetLens": "corporate",
           "targetAudience": "CTOs, VPs of Engineering, Cloud Architects",
           "hook": "Most enterprise AWS bills are 60%+ idle waste. Here is the exact architecture we used to slash monthly cloud spend by 68%:",
-          "content": "Most enterprise AWS bills are 60%+ idle waste. Here is the exact architecture we used to slash monthly cloud spend by 68%:\n\nWhen we audited a client's legacy cloud footprint, we found the classic antipattern:\nOver-provisioned EC2 clusters running 24/7/365 to handle traffic peaks that only occurred 3 hours a day.\n\nOn weekends and overnight, compute utilization was below 4%.\nYet AWS billed them for 100% capacity every second.\n\nHere was our 3-step re-architecture:\n\n1. Replaced persistent VM clusters with event-driven AWS Lambda on ARM64 Graviton3.\n   When requests drop to zero, compute spend drops to exactly $0.00.\n\n2. Migrated multi-table relational joins to Amazon DynamoDB single-table design with on-demand capacity.\n   Read/write latency dropped to single-digit milliseconds.\n\n3. Pushed static assets and API caching to Amazon CloudFront edge nodes.\n   Edge response times plummeted to sub-150ms.\n\nThe Verified Engineering Proof:\n• Before: Over-provisioned EC2 clusters running 24/7 at 100% billing for 4% utilization\n• After: Event-driven AWS Lambda on ARM64 Graviton3 + DynamoDB on-demand\n• Net Outcome: Verified 68% reduction in monthly cloud infrastructure spend\n• Edge Latency: sub-150ms global response times via CloudFront\n\nCloud waste is not a billing issue. It is a systems architecture failure.\n\nIf your team is running always-on compute for variable workloads, you are burning capital that should be funding your product roadmap.\n\nRead the complete engineering blueprint & CloudFormation definitions:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nWant an architectural audit of your AWS spend? Book a strategy session with Saad Sayed:\nhttps://lumilore.ca/contact/?service=web-modernization&lens=corporate\n\n#CloudArchitecture #Serverless #AWS #FinOps #SoftwareEngineering",
+          "content": "Most enterprise AWS bills are 60%+ idle waste. Here is the exact architecture we used to slash monthly cloud spend by 68%:\n\nWhen we audited a client's legacy cloud footprint, we found the classic antipattern:\nOver-provisioned EC2 clusters running 24/7/365 to handle traffic peaks that only occurred 3 hours a day.\n\nOn weekends and overnight, compute utilization was below 4%.\nYet AWS billed them for 100% capacity every second.\n\nHere was our 3-step re-architecture:\n\n1. Replaced persistent VM clusters with event-driven AWS Lambda on ARM64 Graviton3.\n   When requests drop to zero, compute spend drops to exactly $0.00.\n\n2. Migrated multi-table relational joins to Amazon DynamoDB single-table design with on-demand capacity.\n   Read/write latency dropped to single-digit milliseconds.\n\n3. Pushed static assets and API caching to Amazon CloudFront edge nodes.\n   Edge response times plummeted to sub-150ms.\n\nThe Verified Engineering Proof:\n• Before: Over-provisioned EC2 clusters running 24/7 at 100% billing for 4% utilization\n• After: Event-driven AWS Lambda on ARM64 Graviton3 + DynamoDB on-demand\n• Net Outcome: Verified 68% reduction in monthly cloud infrastructure spend\n• Edge Latency: sub-150ms global response times via CloudFront\n\nCloud waste is not a billing issue. It is a systems architecture failure.\n\nIf your team is running always-on compute for variable workloads, you are burning capital that should be funding your product roadmap.\n\nRead the complete engineering blueprint & CloudFormation definitions:\nhttps://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nWant an architectural audit of your AWS spend? Book a strategy session with Saad Sayed:\nhttps://lumilore.ca/contact/?service=web-modernization&lens=corporate\n\n#CloudArchitecture #Serverless #AWS #FinOps #SoftwareEngineering",
           "metrics": {
             "costCut": "68%",
             "latency": "sub-150ms"
@@ -55,9 +55,9 @@
             "#AWS",
             "#FinOps"
           ],
-          "canonicalUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+          "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "contactUrl": "https://lumilore.ca/contact/?service=web-modernization&lens=corporate",
-          "characterCount": 1824,
+          "characterCount": 1828,
           "wordCount": 246
         },
         {
@@ -66,7 +66,7 @@
           "targetLens": "trades",
           "targetAudience": "Mechanical Contractors, HVAC Fleet Owners, Commercial Plumbers",
           "hook": "If you run an HVAC or commercial plumbing business, your biggest competitor isn't the company across town. It's your voicemail.",
-          "content": "If you run an HVAC or commercial plumbing business, your biggest competitor isn't the company across town. It's your voicemail.\n\nIn mechanical trades, the economics of emergency calls are brutal:\nWhen a commercial boiler fails in January or a pipe bursts at 2:00 AM, customers do not leave a voicemail.\n\nThey hang up and dial the next contractor on Google.\n\nThe Field Economics & Mathematics:\n• Emergency Repair Average: $1,500 – $4,500 per dispatch\n• Weekly Dropped Calls: 3 to 4 after-hours emergency calls lost to voicemail\n• Verified Annual Loss: $295,750/yr in missed top-line revenue\n• Autonomous Dispatch: sub-800ms conversational latency answering on Ring 1\n\nTraditional human answering services don't solve this:\nThey cost $3,500–$5,000/month, put callers on hold, and wake up on-call technicians for routine maintenance inquiries because they can't triage mechanical emergencies.\n\nWe built an autonomous solution:\nAn AI voice dispatcher operating with sub-800ms latency that answers on the very 1st ring.\n\nHow it works in the field:\n1. Conducts semantic emergency triage (distinguishes dangerous boiler leaks from routine quote inquiries).\n2. Verifies service address against municipal GIS records in real time.\n3. Automatically creates and schedules the dispatch job in ServiceTitan / Jobber.\n4. Alerts the designated on-call field technician with a complete briefing.\n\nZero missed calls. Zero hold times. Zero technicians woken up for filter changes.\n\nStop letting Google competitors steal your after-hours emergency jobs.\n\nExplore the mechanical trades voice dispatch architecture:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/\n\nBook a live 15-minute voice demo with our team:\nhttps://lumilore.ca/contact/?service=voice-dispatch&lens=trades\n\n#HVAC #Plumbing #MechanicalContractor #FieldServices #ServiceTitan #VoiceAI",
+          "content": "If you run an HVAC or commercial plumbing business, your biggest competitor isn't the company across town. It's your voicemail.\n\nIn mechanical trades, the economics of emergency calls are brutal:\nWhen a commercial boiler fails in January or a pipe bursts at 2:00 AM, customers do not leave a voicemail.\n\nThey hang up and dial the next contractor on Google.\n\nThe Field Economics & Mathematics:\n• Emergency Repair Average: $1,500 – $4,500 per dispatch\n• Weekly Dropped Calls: 3 to 4 after-hours emergency calls lost to voicemail\n• Verified Annual Loss: $295,750/yr in missed top-line revenue\n• Autonomous Dispatch: sub-800ms conversational latency answering on Ring 1\n\nTraditional human answering services don't solve this:\nThey cost $3,500–$5,000/month, put callers on hold, and wake up on-call technicians for routine maintenance inquiries because they can't triage mechanical emergencies.\n\nWe built an autonomous solution:\nAn AI voice dispatcher operating with sub-800ms latency that answers on the very 1st ring.\n\nHow it works in the field:\n1. Conducts semantic emergency triage (distinguishes dangerous boiler leaks from routine quote inquiries).\n2. Verifies service address against municipal GIS records in real time.\n3. Automatically creates and schedules the dispatch job in ServiceTitan / Jobber.\n4. Alerts the designated on-call field technician with a complete briefing.\n\nZero missed calls. Zero hold times. Zero technicians woken up for filter changes.\n\nStop letting Google competitors steal your after-hours emergency jobs.\n\nExplore the mechanical trades voice dispatch architecture:\nhttps://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/\n\nBook a live 15-minute voice demo with our team:\nhttps://lumilore.ca/contact/?service=voice-dispatch&lens=trades\n\n#HVAC #Plumbing #MechanicalContractor #FieldServices #ServiceTitan #VoiceAI",
           "metrics": {
             "revenueLeak": "$295,750/yr",
             "latency": "sub-800ms"
@@ -78,9 +78,9 @@
             "#MechanicalContractor",
             "#FieldServices"
           ],
-          "canonicalUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+          "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "contactUrl": "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades",
-          "characterCount": 1865,
+          "characterCount": 1869,
           "wordCount": 254
         },
         {
@@ -89,7 +89,7 @@
           "targetLens": "corporate",
           "targetAudience": "CTOs, Software Architects, Engineering Leads",
           "hook": "Most 'AI startups' are just fragile monolithic web servers wrapping someone else's API. Here is why that fails in production:",
-          "content": "Most 'AI startups' are just fragile monolithic web servers wrapping someone else's API. Here is why that fails in production:\n\nWhen you build conversational or agentic AI on traditional stateful web servers (like a single long-running Node or Python process), you run into a brick wall:\n\n1. AI inference takes time.\n   Streaming tokens over 10-30 seconds ties up server connection threads. 100 concurrent users will exhaust your connection pool and spike memory.\n\n2. Idle compute costs destroy unit economics.\n   You pay 24/7 server hosting fees even when user activity drops to zero at night.\n\n3. Reliability is fragile.\n   When an external model provider experiences a transient latency spike, synchronous servers backlog and cascade into 504 Gateway Timeouts.\n\nAt LumiLore Technologies, we reject monolithic wrappers.\nWe architect autonomous systems with event-driven primitives:\n\n• AWS Lambda functions scale horizontally from 0 to 10,000 instances instantly, executing asynchronously.\n• Amazon EventBridge routes multi-agent tool loops with zero persistent memory leakage.\n• Amazon DynamoDB handles single-table state persistence with single-digit millisecond reads.\n• Full-duplex WebSockets handle client streaming without monopolizing backend compute threads.\n\nThe Architecture Comparison:\n• Monolithic Wrapper: 10-30s inference locks connection pools $\\rightarrow$ 504 timeouts\n• Serverless Primitives: Horizontal auto-scaling from 0 to 10,000 Lambda instances\n• Single-Table DynamoDB: Sub-10ms state persistence without relational bottlenecks\n• Idle Cost Footprint: Exactly $0.00 compute spend when request volume hits zero\n\nDon't build 2026 AI systems on 2012 server architectures.\n\nInspect our serverless systems blueprint & open-source tools:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nSchedule an architecture review for your enterprise AI systems:\nhttps://lumilore.ca/contact/?service=web-modernization&lens=corporate\n\n#SoftwareArchitecture #Serverless #CloudEngineering #AIInfrastructure #AWS #SystemDesign",
+          "content": "Most 'AI startups' are just fragile monolithic web servers wrapping someone else's API. Here is why that fails in production:\n\nWhen you build conversational or agentic AI on traditional stateful web servers (like a single long-running Node or Python process), you run into a brick wall:\n\n1. AI inference takes time.\n   Streaming tokens over 10-30 seconds ties up server connection threads. 100 concurrent users will exhaust your connection pool and spike memory.\n\n2. Idle compute costs destroy unit economics.\n   You pay 24/7 server hosting fees even when user activity drops to zero at night.\n\n3. Reliability is fragile.\n   When an external model provider experiences a transient latency spike, synchronous servers backlog and cascade into 504 Gateway Timeouts.\n\nAt LumiLore Technologies, we reject monolithic wrappers.\nWe architect autonomous systems with event-driven primitives:\n\n• AWS Lambda functions scale horizontally from 0 to 10,000 instances instantly, executing asynchronously.\n• Amazon EventBridge routes multi-agent tool loops with zero persistent memory leakage.\n• Amazon DynamoDB handles single-table state persistence with single-digit millisecond reads.\n• Full-duplex WebSockets handle client streaming without monopolizing backend compute threads.\n\nThe Architecture Comparison:\n• Monolithic Wrapper: 10-30s inference locks connection pools $\\rightarrow$ 504 timeouts\n• Serverless Primitives: Horizontal auto-scaling from 0 to 10,000 Lambda instances\n• Single-Table DynamoDB: Sub-10ms state persistence without relational bottlenecks\n• Idle Cost Footprint: Exactly $0.00 compute spend when request volume hits zero\n\nDon't build 2026 AI systems on 2012 server architectures.\n\nInspect our serverless systems blueprint & open-source tools:\nhttps://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nSchedule an architecture review for your enterprise AI systems:\nhttps://lumilore.ca/contact/?service=web-modernization&lens=corporate\n\n#SoftwareArchitecture #Serverless #CloudEngineering #AIInfrastructure #AWS #SystemDesign",
           "metrics": {
             "architecture": "EventBridge + Lambda + DynamoDB"
           },
@@ -100,9 +100,9 @@
             "#CloudEngineering",
             "#SystemDesign"
           ],
-          "canonicalUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+          "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "contactUrl": "https://lumilore.ca/contact/?service=web-modernization&lens=corporate",
-          "characterCount": 2057,
+          "characterCount": 2061,
           "wordCount": 260
         }
       ]
@@ -110,28 +110,28 @@
     "twitter": {
       "channel": "twitter",
       "success": true,
-      "dryRun": true,
+      "dryRun": false,
       "totalThreads": 2,
       "totalTweets": 16,
       "savedFiles": [
         {
           "id": "thread-aws-cloud-waste",
           "title": "Cutting AWS Cloud Waste by 68%: Serverless Architecture Breakdown",
-          "mdFile": "2026-10-26_01_thread-aws-cloud-waste.md",
-          "jsonFile": "2026-10-26_01_thread-aws-cloud-waste.json",
-          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\twitter\\2026-10-26_01_thread-aws-cloud-waste.md",
+          "mdFile": "2026-12-09_01_thread-aws-cloud-waste.md",
+          "jsonFile": "2026-12-09_01_thread-aws-cloud-waste.json",
+          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/twitter/2026-12-09_01_thread-aws-cloud-waste.md",
           "totalTweets": 8
         },
         {
           "id": "thread-voice-dispatch-trades",
           "title": "Autonomous 24/7 Voice Dispatch for Mechanical Trades",
-          "mdFile": "2026-10-26_02_thread-voice-dispatch-trades.md",
-          "jsonFile": "2026-10-26_02_thread-voice-dispatch-trades.json",
-          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\twitter\\2026-10-26_02_thread-voice-dispatch-trades.md",
+          "mdFile": "2026-12-09_02_thread-voice-dispatch-trades.md",
+          "jsonFile": "2026-12-09_02_thread-voice-dispatch-trades.json",
+          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/twitter/2026-12-09_02_thread-voice-dispatch-trades.md",
           "totalTweets": 8
         }
       ],
-      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\twitter\\latest_twitter_threads.json",
+      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/twitter/latest_twitter_threads.json",
       "threads": [
         {
           "id": "thread-aws-cloud-waste",
@@ -184,8 +184,8 @@
             },
             {
               "index": 8,
-              "text": "[8/8] Summary:\n• Cut monthly AWS bills by 68%\n• Sustained sub-150ms edge response\n• Ops overhead reduced by 85%\n\n🔖 Bookmark this thread.\n\nFull architecture blueprint:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-              "characterCount": 245,
+              "text": "[8/8] Summary:\n• Cut monthly AWS bills by 68%\n• Sustained sub-150ms edge response\n• Ops overhead reduced by 85%\n\n🔖 Bookmark this thread.\n\nFull architecture blueprint:\nhttps://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+              "characterCount": 249,
               "withinLimit": true
             }
           ]
@@ -241,8 +241,8 @@
             },
             {
               "index": 8,
-              "text": "[8/8] Summary:\n• Recovers estimated $295,750/yr in jobs\n• Replaces $4k/mo call center overhead\n• sub-800ms response on Ring 1\n\n🔖 Bookmark this thread.\n\nFull telephony architecture blueprint:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-              "characterCount": 272,
+              "text": "[8/8] Summary:\n• Recovers estimated $295,750/yr in jobs\n• Replaces $4k/mo call center overhead\n• sub-800ms response on Ring 1\n\n🔖 Bookmark this thread.\n\nFull telephony architecture blueprint:\nhttps://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+              "characterCount": 276,
               "withinLimit": true
             }
           ]
@@ -252,11 +252,11 @@
     "radar": {
       "channel": "radar",
       "success": true,
-      "dryRun": true,
-      "scannedCount": 6,
-      "highIntentCount": 6,
-      "draftedCount": 6,
-      "savedDraftsPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\community_radar_drafts.json",
+      "dryRun": false,
+      "scannedCount": 8,
+      "highIntentCount": 8,
+      "draftedCount": 8,
+      "savedDraftsPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/community_radar_drafts.json",
       "drafts": [
         {
           "inquiryId": "aws-query-001",
@@ -276,7 +276,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-10-26T18:54:09.311Z",
+          "generatedAt": "2026-12-09T00:10:51.011Z",
           "suggestedReply": "Hey! Running 24/7 over-provisioned EC2 clusters to survive 2-hour daily traffic spikes is the #1 cloud waste driver we see in enterprise audits.\n\nIf your overnight utilization is under 10%, you are paying full price for idle compute. Here is how we tackled this:\n\n1. Lambda on ARM64 Graviton3: Cold starts are under 180ms for modern Node/Python runtimes. Compute is billed to the millisecond. When traffic drops to zero overnight, your compute bill is literally $0.00.\n2. CloudFront Edge Caching: Route public GET requests through CloudFront with Brotli compression. That drops TTFB to sub-150ms and shields your backend from redundant executions.\n3. Event-Driven Queues: Use EventBridge or SQS to process heavy workloads asynchronously so your API returns an instant 202 without blocking client connections.\n\nIn our last client migration, this exact topology cut net monthly AWS spend by 68% while sustaining sub-150ms edge responsiveness.\n\nWe wrote up the complete architectural teardown with CloudFormation templates here:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHappy to answer any specific questions on your ALB or migration path!"
         },
         {
@@ -296,7 +296,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-10-26T18:54:09.311Z",
+          "generatedAt": "2026-12-09T00:10:51.011Z",
           "suggestedReply": "You are 100% right about human answering services. They charge $3,500–$5,000/month, put callers on hold, and worst of all: they lack mechanical triage acumen. They will wake up your on-call tech at 3 AM for a routine quote inquiry, while a real commercial boiler emergency hangs up and calls your competitor.\n\nIn Ontario, an average emergency ticket is $1,500+. Missing just 3 calls a week is roughly $295k in lost revenue per year.\n\nHere is the architecture we deployed to fix this for mechanical contractors:\n1. Sub-800ms Voice Telephony: Using Amazon Connect SIP trunks streaming over full-duplex WebSockets directly to an acoustic model. It answers on Ring 1.\n2. Semantic Emergency Triage: The agent actually understands the difference between a furnace pilot blowout and a filter change.\n3. Live CRM Injection: It extracts the caller address, validates it against municipal GIS records, and writes the ticket directly into ServiceTitan / Jobber via REST API.\n4. On-Call Tech Alert: The tech only gets paged if it meets the verified emergency criteria, complete with an audio recording and structured transcript.\n\nZero hold times and zero dropped calls.\n\nWe documented the entire telephony pipeline and field results here for reference:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/\n\nDefinitely worth exploring before you renew another year of call center fees."
         },
         {
@@ -316,8 +316,27 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-10-26T18:54:09.311Z",
+          "generatedAt": "2026-12-09T00:10:51.011Z",
           "suggestedReply": "Hey! Running 24/7 over-provisioned EC2 clusters to survive 2-hour daily traffic spikes is the #1 cloud waste driver we see in enterprise audits.\n\nIf your overnight utilization is under 10%, you are paying full price for idle compute. Here is how we tackled this:\n\n1. Lambda on ARM64 Graviton3: Cold starts are under 180ms for modern Node/Python runtimes. Compute is billed to the millisecond. When traffic drops to zero overnight, your compute bill is literally $0.00.\n2. CloudFront Edge Caching: Route public GET requests through CloudFront with Brotli compression. That drops TTFB to sub-150ms and shields your backend from redundant executions.\n3. Event-Driven Queues: Use EventBridge or SQS to process heavy workloads asynchronously so your API returns an instant 202 without blocking client connections.\n\nIn our last client migration, this exact topology cut net monthly AWS spend by 68% while sustaining sub-150ms edge responsiveness.\n\nWe wrote up the complete architectural teardown with CloudFormation templates here:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHappy to answer any specific questions on your ALB or migration path!"
+        },
+        {
+          "inquiryId": "electrical-query-001",
+          "community": "r/Electricians",
+          "postTitle": "Losing 200A panel upgrades and EV charger quotes to voicemails at night",
+          "postUrl": "https://reddit.com/r/Electricians/comments/mock_electrical_triage/",
+          "detectedLens": "trades",
+          "intentScore": 90,
+          "urgencyLevel": "high",
+          "matchedKeywords": [
+            "jobber",
+            "panel upgrade",
+            "ev charger"
+          ],
+          "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
+          "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
+          "status": "draft_pending_human_review",
+          "generatedAt": "2026-12-09T00:10:51.011Z",
+          "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         },
         {
           "inquiryId": "plumbing-query-001",
@@ -335,7 +354,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-10-26T18:54:09.311Z",
+          "generatedAt": "2026-12-09T00:10:51.012Z",
           "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         },
         {
@@ -354,7 +373,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-10-26T18:54:09.311Z",
+          "generatedAt": "2026-12-09T00:10:51.012Z",
           "suggestedReply": "Hey! Running into RDS connection pool exhaustion under spiky traffic is a very common failure mode with relational databases.\n\nHere is what we found in our production migrations:\n1. Connection Overhead: Each Postgres connection consumes ~5-10MB RAM. Under sudden 1,000+ concurrency spikes, your database is spending more CPU managing TLS handshakes and connection pools than executing queries.\n2. The DynamoDB Fix: Single-table design (PK=ENTITY#id, SK=METADATA#timestamp) completely removes connection pools because requests are stateless HTTP HTTPS calls to AWS managed endpoints.\n3. Latency: P95 read/write latency drops to single-digit milliseconds (under 8ms).\n\nIf you are evaluating the switch, start by mapping out your access patterns first. DynamoDB requires designing for access patterns rather than relational normalization.\n\nWe published our complete single-table schema and benchmark latency results here if you want to inspect the architecture:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHope that helps point you in the right direction!"
         },
         {
@@ -372,7 +391,24 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-10-26T18:54:09.311Z",
+          "generatedAt": "2026-12-09T00:10:51.012Z",
+          "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
+        },
+        {
+          "inquiryId": "roofing-query-001",
+          "community": "r/Roofing",
+          "postTitle": "How do you handle 50 calls in 30 minutes when a major hailstorm hits your city?",
+          "postUrl": "https://reddit.com/r/Roofing/comments/mock_roofing_triage/",
+          "detectedLens": "trades",
+          "intentScore": 25,
+          "urgencyLevel": "low",
+          "matchedKeywords": [
+            "emergency tarp"
+          ],
+          "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
+          "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
+          "status": "draft_pending_human_review",
+          "generatedAt": "2026-12-09T00:10:51.012Z",
           "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         }
       ]
@@ -380,14 +416,14 @@
     "syndication": {
       "channel": "syndication",
       "success": true,
-      "dryRun": true,
-      "totalArticles": 2,
-      "devtoCount": 2,
-      "mediumCount": 2,
+      "dryRun": false,
+      "totalArticles": 5,
+      "devtoCount": 5,
+      "mediumCount": 5,
       "manifest": {
-        "timestamp": "2026-10-26T18:54:09.313Z",
-        "mode": "DRY-RUN (SIMULATION)",
-        "totalArticles": 2,
+        "timestamp": "2026-12-09T00:10:51.018Z",
+        "mode": "LIVE-PUBLISHED",
+        "totalArticles": 5,
         "platforms": [
           "devto",
           "medium"
@@ -397,23 +433,56 @@
             "success": true,
             "platform": "devto",
             "slug": "autonomous-247-ai-voice-dispatch-mechanical-trades",
-            "title": "Autonomous 24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
-            "mode": "dry-run",
-            "canonicalUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-            "reason": "Executed in dry-run mode"
+            "title": "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+            "reason": "No DEVTO_API_KEY provided; saved to disk"
           },
           {
             "success": true,
             "platform": "devto",
             "slug": "cutting-aws-cloud-waste-serverless-architecture",
-            "title": "Cutting AWS Cloud Waste by 68%: An Enterprise Serverless Architecture Case Study",
-            "mode": "dry-run",
-            "canonicalUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_cutting-aws-cloud-waste-serverless-architecture.md",
-            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_cutting-aws-cloud-waste-serverless-architecture.md",
-            "reason": "Executed in dry-run mode"
+            "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_cutting-aws-cloud-waste-serverless-architecture.md",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_cutting-aws-cloud-waste-serverless-architecture.md",
+            "reason": "No DEVTO_API_KEY provided; saved to disk"
+          },
+          {
+            "success": true,
+            "platform": "devto",
+            "slug": "generative-engine-optimization-enterprise-guide",
+            "title": "GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_generative-engine-optimization-enterprise-guide.md",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_generative-engine-optimization-enterprise-guide.md",
+            "reason": "No DEVTO_API_KEY provided; saved to disk"
+          },
+          {
+            "success": true,
+            "platform": "devto",
+            "slug": "gta-trades-stop-losing-after-hours-emergency-calls",
+            "title": "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
+            "reason": "No DEVTO_API_KEY provided; saved to disk"
+          },
+          {
+            "success": true,
+            "platform": "devto",
+            "slug": "index",
+            "title": "LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://lumilore.ca/insights/index/",
+            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_index.md",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_index.md",
+            "reason": "No DEVTO_API_KEY provided; saved to disk"
           }
         ],
         "medium": [
@@ -421,25 +490,61 @@
             "success": true,
             "platform": "medium",
             "slug": "autonomous-247-ai-voice-dispatch-mechanical-trades",
-            "title": "Autonomous 24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
-            "mode": "dry-run",
-            "canonicalUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+            "title": "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
             "publishStatus": "draft",
-            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_autonomous-247-ai-voice-dispatch-mechanical-trades.json",
-            "reason": "Executed in dry-run mode"
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_autonomous-247-ai-voice-dispatch-mechanical-trades.json",
+            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
           },
           {
             "success": true,
             "platform": "medium",
             "slug": "cutting-aws-cloud-waste-serverless-architecture",
-            "title": "Cutting AWS Cloud Waste by 68%: An Enterprise Serverless Architecture Case Study",
-            "mode": "dry-run",
-            "canonicalUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+            "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
             "publishStatus": "draft",
-            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_cutting-aws-cloud-waste-serverless-architecture.md",
-            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_cutting-aws-cloud-waste-serverless-architecture.json",
-            "reason": "Executed in dry-run mode"
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_cutting-aws-cloud-waste-serverless-architecture.md",
+            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_cutting-aws-cloud-waste-serverless-architecture.json",
+            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+          },
+          {
+            "success": true,
+            "platform": "medium",
+            "slug": "generative-engine-optimization-enterprise-guide",
+            "title": "GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+            "publishStatus": "draft",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_generative-engine-optimization-enterprise-guide.md",
+            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_generative-engine-optimization-enterprise-guide.json",
+            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+          },
+          {
+            "success": true,
+            "platform": "medium",
+            "slug": "gta-trades-stop-losing-after-hours-emergency-calls",
+            "title": "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+            "publishStatus": "draft",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_gta-trades-stop-losing-after-hours-emergency-calls.md",
+            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_gta-trades-stop-losing-after-hours-emergency-calls.json",
+            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+          },
+          {
+            "success": true,
+            "platform": "medium",
+            "slug": "index",
+            "title": "LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides",
+            "mode": "offline-saved",
+            "canonicalUrl": "https://lumilore.ca/insights/index/",
+            "publishStatus": "draft",
+            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_index.md",
+            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_index.json",
+            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
           }
         ]
       }
@@ -447,14 +552,14 @@
     "gbp": {
       "channel": "gbp",
       "success": true,
-      "dryRun": true,
+      "dryRun": false,
       "totalPosts": 4,
-      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\latest_gbp_batch.json",
+      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/latest_gbp_batch.json",
       "savedFiles": [
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\01_gbp-trades-after_hours_recovery-on.md",
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\02_gbp-corporate-aws_finops_cut-on.md",
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\03_gbp-trades-voice_receptionist_missed_calls-on.md",
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\04_gbp-corporate-speed_jamstack_modernization-on.md"
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/01_gbp-trades-after_hours_recovery-on.md",
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/02_gbp-corporate-aws_finops_cut-on.md",
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/03_gbp-trades-voice_receptionist_missed_calls-on.md",
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/04_gbp-corporate-speed_jamstack_modernization-on.md"
       ],
       "posts": [
         {
@@ -466,7 +571,7 @@
           "body": "Are emergency HVAC and commercial plumbing calls slipping through to voicemail after 5:00 PM in Markham & York Region?\n\nField service contractors lose an average of $295,750 annually to missed calls. LumiLore's Autonomous AI Voice Receptionist answers on the 1st ring, triages emergency water leaks or furnace failures with sub-800ms natural conversational speed, and books the dispatch directly into your CRM before competitors even check their messages.\n\n📍 Local Service: Markham & York Region, ON\n📞 Direct Line: 437-786-5864\n⚡ Setup: Seamless integration with ServiceTitan, Jobber & Housecall Pro.\n\nEliminate answering service bills and never miss a high-ticket repair call again.",
           "actionType": "BOOK_APPOINTMENT",
           "actionUrl": "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades",
-          "citationLink": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+          "citationLink": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "geotarget": {
             "location": "Markham & York Region",
             "region": "ON",
@@ -501,7 +606,7 @@
           "body": "Is your enterprise running over-provisioned EC2 clusters that sit at 4% utilization across weekends in Greater Toronto Area (GTA)?\n\nLumiLore Technologies helps GTA software companies and mid-market enterprises transition from bloated cloud monoliths to event-driven serverless architectures. In our latest architectural case study, we slashed monthly cloud infrastructure costs by 68% while achieving sub-150ms global latency using ARM64 Graviton3 Lambda and DynamoDB on-demand.\n\n📍 Headquartered in Markham, serving the Greater Toronto Technology Corridor.\n👨‍💻 Led by Saad Sayed, Principal Systems Architect.\n\nStop subsidizing cloud compute idle time.",
           "actionType": "LEARN_MORE",
           "actionUrl": "https://lumilore.ca/contact/?service=web-modernization&lens=corporate",
-          "citationLink": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+          "citationLink": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "geotarget": {
             "location": "Greater Toronto Area (GTA)",
             "region": "ON",
@@ -536,7 +641,7 @@
           "body": "Managing an on-call technician rotation in Mississauga & Peel Region?\n\nHuman call centers charge $3,500–$5,000/month, yet drop urgent calls during peak heat waves and deep freezes. LumiLore Technologies deploys autonomous voice dispatch agents built specifically for Ontario mechanical contractors. \n\n• Zero dropped calls during peak call surges\n• Instant caller verification & emergency dispatch triage\n• Live sync with technician availability\n\n📍 Proudly serving commercial and residential contractors across Mississauga & Peel Region.",
           "actionType": "BOOK_APPOINTMENT",
           "actionUrl": "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades",
-          "citationLink": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+          "citationLink": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "geotarget": {
             "location": "Mississauga & Peel Region",
             "region": "ON",
@@ -571,7 +676,7 @@
           "body": "Does your corporate website take 3+ seconds to load in Richmond Hill & Vaughan?\n\nBloated PHP plugins and unoptimized hosting destroy Google Core Web Vitals and cost you B2B leads. LumiLore builds ultra-fast, serverless Jamstack web applications with sub-150ms TTFB edge caching, zero maintenance databases, and automated Generative Engine Optimization (GEO).\n\n📍 Local Technical Consulting: Richmond Hill & Vaughan, Ontario.\n⚡ Verified 99+ Google PageSpeed scores on mobile.",
           "actionType": "LEARN_MORE",
           "actionUrl": "https://lumilore.ca/contact/?service=web-modernization&lens=corporate",
-          "citationLink": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+          "citationLink": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "geotarget": {
             "location": "Richmond Hill & Vaughan",
             "region": "ON",
@@ -602,14 +707,14 @@
     "outreach": {
       "channel": "outreach",
       "success": true,
-      "dryRun": true,
+      "dryRun": false,
       "totalSequences": 4,
-      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\latest_outreach_batch.json",
+      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/latest_outreach_batch.json",
       "savedFiles": [
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\01_outreach_trades_apex_mechanical_contractors.md",
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\02_outreach_corporate_dataflow_systems.md",
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\03_outreach_trades_superior_plumbing_heating.md",
-        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\04_outreach_corporate_kinetix_media_cloud.md"
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/01_outreach_trades_apex_mechanical_contractors.md",
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/02_outreach_corporate_dataflow_systems.md",
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/03_outreach_trades_superior_plumbing_heating.md",
+        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/04_outreach_corporate_kinetix_media_cloud.md"
       ],
       "sequences": [
         {
@@ -789,13 +894,13 @@
     "audit": {
       "channel": "audit",
       "success": true,
-      "dryRun": true,
+      "dryRun": false,
       "domain": "apexmechanical.com",
       "overallScore": 48,
       "overallGrade": "D+",
       "estimatedAnnualLeak": "$180,000 – $295,750 / year",
-      "markdownPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\audit\\diagnostic_audit_trades_apexmechanical_com.md",
-      "jsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\audit\\latest_trojan_audit.json",
+      "markdownPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/audit/diagnostic_audit_trades_apexmechanical_com.md",
+      "jsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/audit/latest_trojan_audit.json",
       "report": {
         "domain": "apexmechanical.com",
         "company": "Apexmechanical",
@@ -827,16 +932,16 @@
           "Migrate static contact form to real-time calendar & technician dispatch booking."
         ],
         "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=apexmechanical.com",
-        "generatedAt": "2026-10-26T18:54:09.327Z"
+        "generatedAt": "2026-12-09T00:10:51.343Z"
       }
     },
     "scout": {
       "channel": "scout",
       "success": true,
-      "dryRun": true,
-      "totalLeads": 6,
-      "scoutFile": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\scout\\latest_lead_scout.json",
-      "markdownFile": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\scout\\latest_scouted_leads.md",
+      "dryRun": false,
+      "totalLeads": 7,
+      "scoutFile": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/scout/latest_lead_scout.json",
+      "markdownFile": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/scout/latest_scouted_leads.md",
       "leads": [
         {
           "leadId": "lead-001-aws-devops_lead_to",
@@ -960,9 +1065,29 @@
           "distressSignal": "Our on-call rotation is hell. Half the calls are people asking for rough estimates on water heaters, while real basement flooding emergencies get mixed in. Need a triage system that filters out non-em...",
           "directBookingLink": "https://lumilore.ca/contact/?service=voice-dispatch&lens=undefined&lead=toronto_plumber_mike",
           "consultativeDraft": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
+        },
+        {
+          "leadId": "lead-007-Electricians-sparky_boss_ontario",
+          "prospectHandle": "sparky_boss_ontario",
+          "platform": "reddit",
+          "community": "r/Electricians",
+          "threadTitle": "Losing 200A panel upgrades and EV charger quotes to voicemails at night",
+          "threadUrl": "https://reddit.com/r/Electricians/comments/mock_electrical_triage/",
+          "intentScore": 90,
+          "urgencyLevel": "high",
+          "matchedKeywords": [
+            "jobber",
+            "panel upgrade",
+            "ev charger"
+          ],
+          "recommendedService": "voice-dispatch",
+          "serviceName": "Autonomous AI Voice Dispatch & Inbound Receptionist",
+          "distressSignal": "We are a 4-van electrical contracting outfit in Ontario. Most homeowners call about Level 2 EV chargers or upgrading 100A panels after 7 PM. By the time our office calls back next morning, they alread...",
+          "directBookingLink": "https://lumilore.ca/contact/?service=voice-dispatch&lens=undefined&lead=sparky_boss_ontario",
+          "consultativeDraft": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         }
       ]
     }
   },
-  "elapsedMs": 21
+  "elapsedMs": 350
 }
