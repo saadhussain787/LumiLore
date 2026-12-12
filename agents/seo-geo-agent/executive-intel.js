@@ -57,9 +57,10 @@ export class ExecutiveIntelEngine {
   /**
    * Build the complete dark-glassmorphic HTML briefing template
    * @param {object} [metrics]
+   * @param {object} [prInfo]
    * @returns {string} HTML email string
    */
-  buildBriefingHtml(metrics) {
+  buildBriefingHtml(metrics, prInfo = null) {
     const radar = new CitationRadar(this.config);
     const data = metrics || radar.loadPersistedMetrics() || {
       overallCitationScore: 98,
@@ -73,6 +74,35 @@ export class ExecutiveIntelEngine {
       month: 'short',
       day: 'numeric'
     });
+
+    const prSectionHtml = prInfo && (prInfo.prUrl || prInfo.status === 'DRY_RUN_VALIDATED' || prInfo.status === 'VERIFICATION_FAILED' || prInfo.status === 'PR_CREATION_FAILED') ? `
+          <!-- Section 3: Phase 3 Auto-PR SEO/GEO Improvement -->
+          <tr>
+            <td style="padding: 24px 30px; border-bottom: 1px solid #1e293b; background-color: #061224;">
+              <div style="font-size: 11px; font-family: monospace; font-weight: 700; color: #34d399; text-transform: uppercase; margin-bottom: 10px;">
+                03 // AUTONOMOUS SEO &amp; GEO PULL REQUEST
+              </div>
+              ${prInfo.prUrl ? `
+              <p style="font-size: 13px; color: #e2e8f0; line-height: 1.6; margin: 0 0 12px 0;">
+                <strong style="color: #ffffff;">${prInfo.title || 'SEO/GEO Improvement Ready'}</strong><br/>
+                <span style="color: #94a3b8;">${prInfo.reason || ''}</span>
+              </p>
+              <div style="font-size: 11px; font-family: monospace; color: #34d399; margin-bottom: 16px;">
+                ✓ Verified: npm run build • verify_sprint47 • audit_links
+              </div>
+              <a href="${prInfo.prUrl}" style="display: inline-block; padding: 10px 20px; border-radius: 9999px; background: linear-gradient(135deg, #34d399 0%, #059669 100%); color: #022c22; font-weight: 800; font-size: 12px; text-decoration: none; font-family: monospace;">
+                Review &amp; Merge Pull Request →
+              </a>
+              ` : `
+              <p style="font-size: 13px; color: #cbd5e1; line-height: 1.6; margin: 0;">
+                Status: <strong style="color: #ffffff;">${prInfo.status}</strong><br/>
+                ${prInfo.plannedTitle ? `Planned: ${prInfo.plannedTitle}<br/>` : ''}
+                ${prInfo.reason ? `<span style="color: #94a3b8;">${prInfo.reason}</span>` : ''}
+                ${prInfo.error ? `<br/><span style="color: #f87171;">Notice: ${prInfo.error}</span>` : ''}
+              </p>
+              `}
+            </td>
+          </tr>` : '';
 
     return `<!DOCTYPE html>
 <html lang="en">
@@ -191,7 +221,7 @@ export class ExecutiveIntelEngine {
               </ul>
             </td>
           </tr>
-
+${prSectionHtml}
           <!-- Footer Action Bar -->
           <tr>
             <td style="padding: 24px 30px; background-color: #030712; text-align: center;">
@@ -224,8 +254,10 @@ export class ExecutiveIntelEngine {
     let dryRun = options.dryRun || false;
     const recipient = options.recipient || process.env.FOUNDER_SAAD_EMAIL || 'info@lumilore.ca';
     const sourceEmail = process.env.SES_SOURCE_EMAIL || 'info@lumilore.ca';
-    const htmlBody = this.buildBriefingHtml();
-    const subject = `[LumiLore Executive Intel] Weekly GEO Radar & Citation Dominance Briefing`;
+    const prInfo = options.pr || null;
+    const htmlBody = this.buildBriefingHtml(options.metrics || null, prInfo);
+    const prTag = prInfo?.prUrl ? ' [PR Ready for Review]' : '';
+    const subject = `[LumiLore Executive Intel] Weekly GEO Radar & Citation Dominance Briefing${prTag}`;
 
     if (!dryRun && (!this.hasCredentials || !this.sesClient || !SendEmailCommand)) {
       console.warn('  ⚠ [WARN] AWS SES credentials absent in runner environment. Falling back to dry-run simulation mode for Executive Intel briefing.');

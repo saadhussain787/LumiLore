@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
   id-token: write
 
 jobs:
@@ -27,6 +28,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Install Root Build Dependencies (Eleventy)
+        run: npm ci
 
       - name: Install Backend Dependencies (SES & Google Auth)
         run: npm ci --prefix backend/src
@@ -60,7 +64,11 @@ jobs:
           PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY || 'AIzaSyABXJTWhxQmaAPXUyrk9LAaTewEFf295CA' }}
           FOUNDER_SAAD_EMAIL: info@lumilore.ca
           SES_SOURCE_EMAIL: info@lumilore.ca
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LINKEDIN_COMPANY_URL: ${{ vars.LINKEDIN_COMPANY_URL || '' }}
         run: |
+          git config user.name "LumiLore Autonomous Agent"
+          git config user.email "bot@lumilore.ca"
           node agents/seo-geo-agent/run.js --cron --all
 
       - name: Commit and Push Updated GEO Metrics

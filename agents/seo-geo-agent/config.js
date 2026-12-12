@@ -123,6 +123,16 @@ export const CONFIG = {
       url: 'https://www.lumilore.ca',
       logo: 'https://www.lumilore.ca/public/logo.webp'
     }
+  },
+
+  // Phase 3: Autonomous SEO/GEO Pull Request Engine
+  autoPr: {
+    enabled: true,
+    branchPrefix: 'auto-seo/',
+    baseBranch: 'main',
+    maxImprovementsPerRun: 1,
+    githubRepo: process.env.GITHUB_REPOSITORY || 'saadhussain787/LumiLore',
+    linkedinCompanyUrl: process.env.LINKEDIN_COMPANY_URL || ''
   }
 };
 

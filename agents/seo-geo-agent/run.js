@@ -14,6 +14,7 @@ import { CONFIG } from './config.js';
 import { CitationRadar } from './citation-radar.js';
 import { GoogleIndexer } from './indexer.js';
 import { CommunitySeeder } from './community-seeder.js';
+import { AutoPrEngine } from './auto-pr.js';
 import { ExecutiveIntelEngine } from './executive-intel.js';
 
 const args = process.argv.slice(2);
@@ -22,6 +23,7 @@ const isCron = args.includes('--cron') || args.includes('--weekly');
 const runRadarOnly = args.includes('--radar');
 const runIndexOnly = args.includes('--index');
 const runBriefingOnly = args.includes('--briefing');
+const skipPr = args.includes('--no-pr');
 const runAll = isCron || args.includes('--all') || (!runRadarOnly && !runIndexOnly && !runBriefingOnly);
 
 export async function runMasterPipeline(options = {}) {
@@ -42,6 +44,7 @@ export async function runMasterPipeline(options = {}) {
     radar: null,
     indexer: null,
     seeder: null,
+    pr: null,
     briefing: null
   };
 
@@ -95,18 +98,38 @@ export async function runMasterPipeline(options = {}) {
     }
   }
 
-  // 4. Executive Intelligence Briefing
+  // 4. Phase 3: Autonomous SEO/GEO Auto-PR Engine
+  if (runAll && !skipPr) {
+    console.log('\n[Step 4/5] Evaluating SEO/GEO Improvements & Auto-PR Gate...');
+    try {
+      const autoPr = new AutoPrEngine();
+      summary.pr = await autoPr.runAutoPr({ radarReport: summary.radar, dryRun });
+      console.log(`  ✓ Auto-PR Status: ${summary.pr.status}`);
+      if (summary.pr.prUrl) {
+        console.log(`  ✓ Pull Request Opened: ${summary.pr.prUrl}`);
+      } else if (summary.pr.plannedTitle) {
+        console.log(`  ✓ Dry-Run Validated: ${summary.pr.plannedTitle}`);
+      } else if (summary.pr.summary || summary.pr.reason) {
+        console.log(`  ✓ Note: ${summary.pr.summary || summary.pr.reason}`);
+      }
+    } catch (err) {
+      console.warn('  ⚠ [WARN] Auto-PR Notice (Non-fatal, continuing):', err.message);
+      summary.pr = { status: 'ERROR', dryRun, prUrl: null, error: err.message };
+    }
+  }
+
+  // 5. Executive Intelligence Briefing
   if (runAll || runBriefingOnly) {
-    console.log('\n[Step 4/4] Generating Executive Intelligence Briefing...');
+    console.log('\n[Step 5/5] Generating Executive Intelligence Briefing...');
     try {
       const intel = new ExecutiveIntelEngine();
-      summary.briefing = await intel.sendBriefing({ dryRun });
+      summary.briefing = await intel.sendBriefing({ dryRun, metrics: summary.radar, pr: summary.pr });
       console.log(`  ✓ Briefing prepared for ${summary.briefing.recipient}`);
       console.log(`  ✓ Status: ${summary.briefing.dryRun ? 'Dry-Run Validated' : 'Dispatched via SES'}`);
 
       // Persist artifact for review
       const briefHtmlPath = path.join(CONFIG.paths.memoryDir, 'latest_executive_briefing.html');
-      fs.writeFileSync(briefHtmlPath, intel.buildBriefingHtml(summary.radar), 'utf8');
+      fs.writeFileSync(briefHtmlPath, intel.buildBriefingHtml(summary.radar, summary.pr), 'utf8');
       console.log(`  ✓ Saved briefing HTML artifact to ${briefHtmlPath}`);
     } catch (err) {
       console.warn('  ⚠ [WARN] Executive Intel Notice (Non-fatal, continuing):', err.message);
