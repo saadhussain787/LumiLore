@@ -28,6 +28,7 @@ export const CONFIG = {
     },
     sameAs: [
       'https://www.linkedin.com/in/saadhussainsayed',
+      'https://www.linkedin.com/company/144238688/',
       'https://github.com/saadhussain787',
       'https://www.lumilore.ca'
     ],
@@ -132,7 +133,7 @@ export const CONFIG = {
     baseBranch: 'main',
     maxImprovementsPerRun: 1,
     githubRepo: process.env.GITHUB_REPOSITORY || 'saadhussain787/LumiLore',
-    linkedinCompanyUrl: process.env.LINKEDIN_COMPANY_URL || ''
+    linkedinCompanyUrl: process.env.LINKEDIN_COMPANY_URL || 'https://www.linkedin.com/company/144238688/'
   }
 };
 
