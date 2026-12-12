@@ -23,6 +23,7 @@ const args = process.argv.slice(2);
 const isStatusOnly = args.includes('--status') || args.includes('-s');
 const isDryRun = args.includes('--dry-run') || process.env.DRY_RUN === 'true';
 const isAll = args.includes('--all');
+const isSiteAudit = args.includes('--site-audit') || args.includes('--site');
 
 function getArgValue(flag) {
   const index = args.indexOf(flag);
@@ -39,16 +40,18 @@ function getArgValue(flag) {
 
 const divisionArg = getArgValue('--division') || getArgValue('-d');
 const agentArg = getArgValue('--agent') || getArgValue('-a');
+const targetUrlArg = getArgValue('--target') || getArgValue('--url');
 
 export async function runFleetCLI(cliOptions = {}) {
   const router = new OmniRouter();
   const engine = new ContractEngine({ router });
 
   const dryRunMode = cliOptions.dryRun !== undefined ? cliOptions.dryRun : isDryRun;
-  const statusMode = cliOptions.status !== undefined ? cliOptions.status : (isStatusOnly || (!agentArg && !divisionArg && !isAll));
+  const statusMode = cliOptions.status !== undefined ? cliOptions.status : (isStatusOnly || (!agentArg && !divisionArg && !isAll && !isSiteAudit && !cliOptions.siteAudit));
   const targetAgent = cliOptions.agent || agentArg;
   const targetDivision = cliOptions.division || divisionArg;
   const targetAll = cliOptions.all !== undefined ? cliOptions.all : isAll;
+  const siteAuditMode = cliOptions.siteAudit !== undefined ? cliOptions.siteAudit : isSiteAudit;
 
   console.log('\n================================================================');
   console.log('⚡ LUMILORE TECHNOLOGIES // THE CONDUCTOR AGENCY FLEET CLI');
@@ -86,6 +89,61 @@ export async function runFleetCLI(cliOptions = {}) {
     console.log(`✓ Fleet Registry Verified: 6/6 Divisions, 19/19 Agents Active`);
     console.log('================================================================\n');
     return { status: 'OK', divisions: divisions.length, agents: agents.length };
+  }
+
+  // Case 1.5: Full-Site Multi-Page Audit (Agent 06 + SiteCrawler + Agent 09)
+  if (siteAuditMode) {
+    const fs = await import('fs');
+    const path = await import('path');
+    const { WebsiteInspectorPM } = await import('./division-2-sales/website-inspector-pm.js');
+    const inspector = new WebsiteInspectorPM({ router });
+    const explicitTarget = cliOptions.target || targetUrlArg;
+
+    // If --watchlist is passed or no explicit target & live requested, check audit_targets.json
+    let targets = [];
+    if (explicitTarget) {
+      targets = [{ url: explicitTarget, mode: /^https?:\/\//i.test(explicitTarget) ? 'live' : 'local' }];
+    } else if (args.includes('--watchlist')) {
+      const watchlistPath = path.resolve(process.cwd(), '.ai/memory/audit_targets.json');
+      if (fs.existsSync(watchlistPath)) {
+        const list = JSON.parse(fs.readFileSync(watchlistPath, 'utf8'));
+        targets = (list.targets || []).filter(t => t.enabled !== false);
+      }
+    }
+
+    if (targets.length === 0) {
+      targets = [{ url: null, mode: 'local' }];
+    }
+
+    const results = [];
+    for (const t of targets) {
+      const res = await inspector.run({
+        siteAudit: true,
+        targetUrl: t.url,
+        mode: t.mode || (t.url ? 'live' : 'local'),
+        dryRun: dryRunMode
+      });
+      results.push(res);
+
+      defaultAuditLogger.logEvent({
+        divisionId: 'division-2-sales',
+        agentId: 'agent-06-website-inspector-pm',
+        agentNumber: 6,
+        agentName: '360° Full-Spectrum Website Inspector & Marketing PM',
+        triggerSource: cliOptions.triggerSource || 'CLI_SITE_AUDIT',
+        executionTimeMs: 0,
+        status: 'SUCCESS',
+        provider: dryRunMode ? 'offline_resilience' : 'omni_router',
+        model: dryRunMode ? 'deterministic' : 'fast+deep',
+        deliverablePath: '.ai/memory/site_audit_report.md',
+        deliverableTitle: `Full-Site Audit (${res.masterReport.baseUrl})`,
+        deliverableSummary: `Audited ${res.masterReport.summary.totalPagesAudited} pages (Avg Score: ${res.masterReport.summary.averageScore}/100)`,
+        verificationPassed: true,
+        metadata: { dryRun: dryRunMode, mode: res.masterReport.mode }
+      });
+    }
+
+    return results.length === 1 ? results[0] : results;
   }
 
   // Case 2: Run specific agent

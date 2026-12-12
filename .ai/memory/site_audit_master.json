@@ -1,0 +1,898 @@
+{
+  "inspectedAt": "2026-12-12T01:33:38.126Z",
+  "mode": "local",
+  "baseUrl": "https://www.lumilore.ca",
+  "dryRun": true,
+  "summary": {
+    "totalPagesAudited": 21,
+    "averageScore": 97,
+    "brokenPagesCount": 0,
+    "duplicateTitlesCount": 0,
+    "duplicateMetasCount": 0,
+    "lowestScoringPages": [
+      {
+        "route": "/contact/",
+        "score": 94
+      },
+      {
+        "route": "/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+        "score": 95
+      },
+      {
+        "route": "/insights/generative-engine-optimization-enterprise-guide/",
+        "score": 95
+      }
+    ]
+  },
+  "crossPageDiagnostics": {
+    "brokenPages": [],
+    "duplicateTitles": [],
+    "duplicateMetas": []
+  },
+  "pages": [
+    {
+      "url": "https://www.lumilore.ca/",
+      "route": "/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "LumiLore | Serverless Cloud & Autonomous AI Swarms",
+        "metaDescriptionLength": 153,
+        "h1Count": 1,
+        "wordCount": 2881,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "AutoRepair",
+          "Review",
+          "WebSite"
+        ],
+        "proofCount": 46,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.077Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/) and give 2-3 specific, high-impact improvements for copy, CRO, and SEO/GEO...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/about/",
+      "route": "/about/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "About LumiLore | Cloud & Autonomous AI Engineering",
+        "metaDescriptionLength": 163,
+        "h1Count": 1,
+        "wordCount": 1306,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 3,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.079Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/about/) and give 2-3 specific, high-impact improvements for copy, CRO, and S...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/contact/",
+      "route": "/contact/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 94,
+        "seo": 100,
+        "content": 100,
+        "cro": 85,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Book Architecture Discovery | LumiLore Technologies",
+        "metaDescriptionLength": 162,
+        "h1Count": 1,
+        "wordCount": 735,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 11,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "High form friction (27 input fields)"
+      ],
+      "recommendations": [
+        "Trim non-essential form fields or split into a progressive 2-step flow."
+      ],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.082Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/contact/) and give 2-3 specific, high-impact improvements for copy, CRO, and...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/success-stories/",
+      "route": "/success-stories/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Client Success Stories & ROI Teardowns — LumiLore Technologies",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 1303,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "ItemList",
+          "AutoRepair",
+          "Review"
+        ],
+        "proofCount": 41,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.084Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/success-stories/) and give 2-3 specific, high-impact improvements for copy, ...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/geo-engine/",
+      "route": "/products/geo-engine/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Autonomous GEO Engine | Rank in ChatGPT & Claude",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 2024,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 9,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.086Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/geo-engine/) and give 2-3 specific, high-impact improvements for co...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+      "route": "/insights/cutting-aws-cloud-waste-serverless-architecture/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 914,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 21,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.088Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/) and give 2-3 spec...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+      "route": "/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Voice Dispatch for Trades | Architecture",
+        "metaDescriptionLength": 197,
+        "h1Count": 1,
+        "wordCount": 928,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 6,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (197 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.090Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/) and give 2-3 s...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/privacy/",
+      "route": "/privacy/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Privacy Policy | LumiLore Canadian PIPEDA Shield",
+        "metaDescriptionLength": 21,
+        "h1Count": 1,
+        "wordCount": 1058,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "WebPage"
+        ],
+        "proofCount": 0,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (21 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.093Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/privacy/) and give 2-3 specific, high-impact improvements for copy, CRO, and...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/terms/",
+      "route": "/terms/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Terms & Conditions | LumiLore Systems Agreement",
+        "metaDescriptionLength": 170,
+        "h1Count": 1,
+        "wordCount": 1197,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "WebPage"
+        ],
+        "proofCount": 2,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (170 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.095Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/terms/) and give 2-3 specific, high-impact improvements for copy, CRO, and S...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/autonomous-booking/",
+      "route": "/products/autonomous-booking/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Autonomous AI Booking Agent | 24/7 Calendar Sync",
+        "metaDescriptionLength": 164,
+        "h1Count": 1,
+        "wordCount": 2584,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 7,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.098Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/autonomous-booking/) and give 2-3 specific, high-impact improvement...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/voice-dispatch/",
+      "route": "/products/voice-dispatch/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Voice Dispatch for Contractors | LumiLore",
+        "metaDescriptionLength": 162,
+        "h1Count": 1,
+        "wordCount": 2286,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 26,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.101Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/voice-dispatch/) and give 2-3 specific, high-impact improvements fo...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/web-modernization/",
+      "route": "/products/web-modernization/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Sub-150ms Web Modernization | LumiLore Jamstack",
+        "metaDescriptionLength": 162,
+        "h1Count": 1,
+        "wordCount": 3105,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 24,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.104Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/web-modernization/) and give 2-3 specific, high-impact improvements...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/content-engine/",
+      "route": "/products/content-engine/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Autonomous B2B Content Engine | AI Visibility",
+        "metaDescriptionLength": 156,
+        "h1Count": 1,
+        "wordCount": 2552,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 10,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.107Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/content-engine/) and give 2-3 specific, high-impact improvements fo...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/enterprise-catalog/",
+      "route": "/products/enterprise-catalog/",
+      "status": 200,
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Enterprise AI Catalog | Sovereign Swarms & FinOps",
+        "metaDescriptionLength": 158,
+        "h1Count": 1,
+        "wordCount": 1964,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 12,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.109Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/enterprise-catalog/) and give 2-3 specific, high-impact improvement...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+      "route": "/insights/generative-engine-optimization-enterprise-guide/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "GEO Guide (2026): Rank in ChatGPT & Perplexity",
+        "metaDescriptionLength": 168,
+        "h1Count": 1,
+        "wordCount": 2550,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 17,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (168 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.112Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/) and give 2-3 spec...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/",
+      "route": "/insights/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "LumiLore Insights | Cloud, AI Swarms & GEO Guides",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 389,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "CollectionPage"
+        ],
+        "proofCount": 9,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.115Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/) and give 2-3 specific, high-impact improvements for copy, CRO, an...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+      "route": "/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "How GTA Trades Capture $500+ After-Hours Calls",
+        "metaDescriptionLength": 218,
+        "h1Count": 1,
+        "wordCount": 998,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 7,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (218 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.118Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/) and give 2-3 s...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/",
+      "route": "/gta/toronto-hvac-answering-dispatch/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Answering for Toronto HVAC | LumiLore",
+        "metaDescriptionLength": 177,
+        "h1Count": 1,
+        "wordCount": 520,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 6,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (177 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.120Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/) and give 2-3 specific, high-impact imp...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/",
+      "route": "/gta/markham-plumbing-answering-dispatch/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Answering for Markham Plumbers | LumiLore",
+        "metaDescriptionLength": 176,
+        "h1Count": 1,
+        "wordCount": 510,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 4,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (176 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.122Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/) and give 2-3 specific, high-impact...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/",
+      "route": "/gta/mississauga-electrical-answering-dispatch/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Answering for Mississauga Electricians",
+        "metaDescriptionLength": 181,
+        "h1Count": 1,
+        "wordCount": 540,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 4,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (181 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.123Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/) and give 2-3 specific, high-...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/",
+      "route": "/gta/trades-website-google-ai-visibility/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Fast Websites & AI Visibility for GTA Trades",
+        "metaDescriptionLength": 163,
+        "h1Count": 1,
+        "wordCount": 555,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 3,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-12T01:33:38.125Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/trades-website-google-ai-visibility/) and give 2-3 specific, high-impact...\"\n  }\n}"
+      }
+    }
+  ],
+  "prioritizedFixes": [
+    {
+      "route": "/contact/",
+      "score": 94,
+      "recommendation": "Trim non-essential form fields or split into a progressive 2-step flow."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Statement of Work (SOW): Systems Architecture & Growth Modernization
-**Agreement Reference:** `SOW-LL-8344`  
-**Date of Issuance:** 2026-10-30  
+**Agreement Reference:** `SOW-LL-5282`  
+**Date of Issuance:** 2026-12-12  
 **Prepared For:** Apex Mechanical & HVAC (frontend/contact.html)  
 **Architectural Authority:** LumiLore Technologies // Saad Sayed (Lead Systems Architect)  
 

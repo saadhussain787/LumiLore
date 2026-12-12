@@ -1,9 +1,9 @@
 # 360° Full-Spectrum Website Teardown & Solutions Architecture Audit
 **Client / Target:** Apex Mechanical & HVAC (frontend/contact.html)  
 **Data Inspection Source:** `LOCAL_FILE`  
-**Phone Discovered:** 4377865864  
+**Phone Discovered:** 4169154636  
 **Audit Conducted By:** LumiLore Technologies // Senior Marketing PM & Solutions Architect  
-**Audit Date:** 2026-10-30  
+**Audit Date:** 2026-12-12  
 **Overall System Health Score:** **41/100**
 
 ---
@@ -20,7 +20,7 @@
 ## The 6 Diagnostic Inspection Layers
 
 ### Layer 1: Speed & Core Web Vitals
-- **Current TTFB:** 0ms *(Target: Sub-150ms)*
+- **Current TTFB:** 2ms *(Target: Sub-150ms)*
 - **Mobile LCP:** 1.4s *(Target: < 1.2s)*
 - **Cumulative Layout Shift (CLS):** 0.04
 - **Identified Render-Blocking Assets (3):**
@@ -40,7 +40,7 @@
 
 ### Layer 3: Conversion Rate Optimization (CRO) & Funnel Leaks
 - **CRO Readiness Score:** 38/100
-- **Primary Above-the-Fold CTA:** Static call link: 4377865864
+- **Primary Above-the-Fold CTA:** Static call link: 4169154636
 - **Form Fields Count:** 25 fields (Estimated Abandonment: 85%)
 - **1-Tap Interactive Booking:** ✕ Not Implemented
 
@@ -51,21 +51,21 @@
 - **Local Map Pack Position:** Rank #11 (Outside Local 3-Pack)
 
 ### Layer 5: Inbound Telephony & After-Hours Revenue Bleed
-- **Hotline Detected:** 4377865864
+- **Hotline Detected:** 4169154636
 - **Automated Technician SMS Text-Back:** ✕ Disabled
 - **Financial Impact:** **$27,300 lost each month**
 
 ### Layer 6: 30-Day Marketing PM Action Roadmap
 #### Week 1: Speed & Edge Core Web Vitals Foundation
 - **Deliverables:**
-  - ✓ Migrate from current 0ms TTFB to sub-150ms Jamstack architecture
+  - ✓ Migrate from current 2ms TTFB to sub-150ms Jamstack architecture
   - ✓ Deploy 1-tap instant calendar booking widget on hero and sticky header
   - ✓ Enforce 48px touch targets and full 320px mobile viewport compliance
 - **Mapped LumiLore Commercial Pillar:** `Sub-150ms Web Modernization & Instant Booking ($1,800)`
 
 #### Week 2: 24/7 AI Voice Dispatch Receptionist
 - **Deliverables:**
-  - ✓ Deploy dedicated AWS Connect AI voice receptionist on 4377865864
+  - ✓ Deploy dedicated AWS Connect AI voice receptionist on 4169154636
   - ✓ Implement instant on-call technician SMS dispatch and CRM synchronization
   - ✓ Recapture estimated 14 lost bookings/mo from voicemail drops
 - **Mapped LumiLore Commercial Pillar:** `24/7 AI Voice Dispatch & Inbound Receptionist ($2,500)`

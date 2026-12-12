@@ -1,19 +1,19 @@
 {
   "agentId": "agent-06-website-inspector-pm",
   "agentNumber": 6,
-  "inspectedAt": "2026-10-30T17:52:09.303Z",
+  "inspectedAt": "2026-12-12T01:21:02.915Z",
   "dataSource": "LOCAL_FILE",
   "target": {
     "url": "frontend/contact.html",
     "companyName": "Apex Mechanical & HVAC",
     "businessType": "trades",
-    "detectedPhone": "4377865864"
+    "detectedPhone": "4169154636"
   },
   "overallHealthScore": 41,
   "layers": [
     {
       "layerName": "Speed & Core Web Vitals",
-      "measuredTTFBMs": 0,
+      "measuredTTFBMs": 2,
       "targetTTFBMs": 140,
       "mobileLcpSeconds": 1.4,
       "targetLcpSeconds": 1.2,
@@ -51,7 +51,7 @@
     {
       "layerName": "Conversion Rate Optimization (CRO) & Funnel Leaks",
       "croScore": 38,
-      "aboveFoldCta": "Static call link: 4377865864",
+      "aboveFoldCta": "Static call link: 4169154636",
       "formFriction": {
         "totalFields": 25,
         "completionAbandonmentEstimate": "85%"
@@ -77,7 +77,7 @@
     },
     {
       "layerName": "Inbound Telephony & After-Hours Revenue Bleed",
-      "detectedPhone": "4377865864",
+      "detectedPhone": "4169154636",
       "smsAutoTextBackEnabled": false,
       "quantifiedLoss": {
         "monthlyCallsEstimated": 180,
@@ -98,7 +98,7 @@
           "week": "Week 1",
           "focus": "Speed & Edge Core Web Vitals Foundation",
           "deliverables": [
-            "Migrate from current 0ms TTFB to sub-150ms Jamstack architecture",
+            "Migrate from current 2ms TTFB to sub-150ms Jamstack architecture",
             "Deploy 1-tap instant calendar booking widget on hero and sticky header",
             "Enforce 48px touch targets and full 320px mobile viewport compliance"
           ],
@@ -108,7 +108,7 @@
           "week": "Week 2",
           "focus": "24/7 AI Voice Dispatch Receptionist",
           "deliverables": [
-            "Deploy dedicated AWS Connect AI voice receptionist on 4377865864",
+            "Deploy dedicated AWS Connect AI voice receptionist on 4169154636",
             "Implement instant on-call technician SMS dispatch and CRM synchronization",
             "Recapture estimated 14 lost bookings/mo from voicemail drops"
           ],

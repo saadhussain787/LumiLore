@@ -165,3 +165,39 @@ When emergency freeze-ups or plumbing leaks strike, homeowners won't leave a voi
 
 ---
 *Generated autonomously by Agent 02 (Founder Thought Leader & 10-Minute Weekly Publisher) — Division 1.*
+
+## Automated Full-Site Audit (2026-12-12) — https://www.lumilore.ca
+- **Pages Audited:** 21 | **Average Score:** 92/100
+- [ ] **[/gta/markham-plumbing-answering-dispatch/]** Tighten <title> to 50–60 characters (currently 74).
+- [ ] **[/gta/markham-plumbing-answering-dispatch/]** Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.
+- [ ] **[/gta/mississauga-electrical-answering-dispatch/]** Tighten <title> to 50–60 characters (currently 75).
+- [ ] **[/gta/mississauga-electrical-answering-dispatch/]** Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.
+- [ ] **[/contact/]** Tighten <title> to 50–60 characters (currently 68).
+
+## Automated Full-Site Audit (2026-12-12) — https://www.lumilore.ca
+- **Pages Audited:** 1 | **Average Score:** 50/100
+- [ ] **[/]** Add a unique, benefit-driven <title> (50–60 chars).
+- [ ] **[/]** Add a compelling meta description (140–160 chars) with primary keyword + CTA.
+- [ ] **[/]** Add exactly one clear <h1> above the fold.
+- [ ] **[/]** Inject Schema.org JSON-LD (WebPage, Service/Product, FAQPage) for AI & Google rich snippets.
+- [ ] **[/]** Expand copy with concrete outcomes, proof metrics, and FAQ answers (target 400+ words).
+
+## Automated Full-Site Audit (2026-12-12) — https://www.lumilore.ca
+- **Pages Audited:** 21 | **Average Score:** 92/100
+- [ ] **[/gta/markham-plumbing-answering-dispatch/]** Tighten <title> to 50–60 characters (currently 74).
+- [ ] **[/gta/markham-plumbing-answering-dispatch/]** Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.
+- [ ] **[/gta/mississauga-electrical-answering-dispatch/]** Tighten <title> to 50–60 characters (currently 75).
+- [ ] **[/gta/mississauga-electrical-answering-dispatch/]** Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.
+- [ ] **[/contact/]** Tighten <title> to 50–60 characters (currently 68).
+
+## Automated Full-Site Audit (2026-12-12) — https://www.lumilore.ca
+- **Pages Audited:** 21 | **Average Score:** 92/100
+- [ ] **[/gta/markham-plumbing-answering-dispatch/]** Tighten <title> to 50–60 characters (currently 74).
+- [ ] **[/gta/markham-plumbing-answering-dispatch/]** Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.
+- [ ] **[/gta/mississauga-electrical-answering-dispatch/]** Tighten <title> to 50–60 characters (currently 75).
+- [ ] **[/gta/mississauga-electrical-answering-dispatch/]** Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.
+- [ ] **[/contact/]** Tighten <title> to 50–60 characters (currently 68).
+
+## Automated Full-Site Audit (2026-12-12) — https://www.lumilore.ca
+- **Pages Audited:** 21 | **Average Score:** 97/100
+- [ ] **[/contact/]** Trim non-essential form fields or split into a progressive 2-step flow.

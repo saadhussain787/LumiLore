@@ -1,8 +1,8 @@
 {
   "agentId": "agent-05-voice-concierge",
   "agentNumber": 5,
-  "timestamp": "2026-10-30T17:52:09.297Z",
-  "channel": "1-800-LUMILORE-SALES",
+  "timestamp": "2026-12-12T01:21:02.810Z",
+  "channel": "416-915-4636",
   "acousticProfile": {
     "engine": "VoiceStudio-DSP",
     "frequencyRange": "300Hz-3400Hz (Telecom Bandpass)",
@@ -62,29 +62,29 @@
       "triageClassification": "Enterprise Serverless Cloud & AI Agent Modernization"
     },
     "calendarSlotReservationRecord": {
-      "date": "2026-10-31",
+      "date": "2026-12-13",
       "timeSlot": "10:00 AM EDT",
       "lens": "corporate",
       "host": "Saad Sayed (Principal Systems Architect)"
     },
     "intakeRecord": {
-      "intakeId": "LUMI-VOICE-770655",
+      "intakeId": "LUMI-VOICE-468464",
       "channel": "DEDICATED_SALES_VOICE_CONCIERGE",
-      "carrierNumber": "1-800-LUMILORE-SALES",
+      "carrierNumber": "416-915-4636",
       "callerPhone": "+1-416-555-0192",
       "callerName": "Elena Rostova (VP Engineering, FinCore)",
       "lens": "corporate",
       "status": "CONFIRMED",
       "projectScope": "Hello, our enterprise AWS infrastructure is burning $45k a month and our latency is terrible.",
       "booking": {
-        "date": "2026-10-31",
+        "date": "2026-12-13",
         "timeSlot": "10:00 AM EDT",
         "lens": "corporate",
         "host": "Saad Sayed (Principal Systems Architect)"
       },
       "pipedaCompliant": true,
       "zeroModelTrainingGuarantee": true,
-      "createdAt": "2026-10-30T17:52:09.297Z"
+      "createdAt": "2026-12-12T01:21:02.810Z"
     }
   }
 }

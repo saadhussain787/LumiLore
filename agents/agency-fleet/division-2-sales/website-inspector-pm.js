@@ -17,6 +17,8 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { OmniRouter } from '../core/omni-router.js';
+import { SiteCrawler } from '../core/site-crawler.js';
+import { TasteEnforcer } from '../division-3-engineering/taste-enforcer.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -32,6 +34,11 @@ export class WebsiteInspectorPM {
     this.outputDir = options.outputDir || path.join(rootDir, '.ai/memory');
     this.auditJsonPath = path.join(this.outputDir, 'website_inspector_pm_audit.json');
     this.reportMdPath = path.join(this.outputDir, 'website_inspector_pm_report.md');
+    this.siteAuditJsonPath = path.join(this.outputDir, 'site_audit_master.json');
+    this.siteAuditMdPath = path.join(this.outputDir, 'site_audit_report.md');
+    this.founderQueuePath = path.join(this.outputDir, 'weekly_founder_queue.md');
+    this.crawler = options.crawler || new SiteCrawler(options.crawlerOptions || {});
+    this.tasteEnforcer = options.tasteEnforcer || new TasteEnforcer({ router: this.router });
   }
 
   /**
@@ -538,13 +545,344 @@ ${m.deliverables.map(d => `  - ✓ ${d}`).join('\n')}
   }
 
   /**
+   * Critique a single crawled page for content quality, CRO, SEO/GEO, and UX
+   * @param {Object} page
+   * @param {Object} [options]
+   * @returns {Promise<Object>}
+   */
+  async critiquePageContent(page, options = {}) {
+    const ext = page.extracted || {};
+    const dryRun = Boolean(options.dryRun);
+    const issues = [];
+    const recommendations = [];
+
+    // 1. SEO & Meta checks
+    let seoScore = 100;
+    if (!ext.title) {
+      seoScore -= 25;
+      issues.push('Missing <title> tag');
+      recommendations.push('Add a unique, benefit-driven <title> (50–60 chars).');
+    } else if (ext.title.length > 65 || ext.title.length < 20) {
+      seoScore -= 10;
+      issues.push(`Suboptimal title length (${ext.title.length} chars)`);
+      recommendations.push(`Tighten <title> to 50–60 characters (currently ${ext.title.length}).`);
+    }
+
+    if (!ext.metaDescription) {
+      seoScore -= 20;
+      issues.push('Missing meta description');
+      recommendations.push('Add a compelling meta description (140–160 chars) with primary keyword + CTA.');
+    } else if (ext.metaDescription.length > 165 || ext.metaDescription.length < 70) {
+      seoScore -= 8;
+      issues.push(`Meta description length out of range (${ext.metaDescription.length} chars)`);
+    }
+
+    if ((ext.h1s || []).length === 0) {
+      seoScore -= 20;
+      issues.push('Missing <h1> headline');
+      recommendations.push('Add exactly one clear <h1> above the fold.');
+    } else if (ext.h1s.length > 1) {
+      seoScore -= 10;
+      issues.push(`Multiple <h1> tags (${ext.h1s.length})`);
+      recommendations.push('Consolidate to a single <h1> and demote secondary headlines to <h2>.');
+    }
+
+    if ((ext.schemas || []).length === 0) {
+      seoScore -= 15;
+      issues.push('No Schema.org JSON-LD detected');
+      recommendations.push('Inject Schema.org JSON-LD (WebPage, Service/Product, FAQPage) for AI & Google rich snippets.');
+    }
+
+    if ((ext.imagesMissingAlt || 0) > 0) {
+      seoScore -= Math.min(15, ext.imagesMissingAlt * 5);
+      issues.push(`${ext.imagesMissingAlt} image(s) missing alt text`);
+      recommendations.push(`Add descriptive alt attributes to ${ext.imagesMissingAlt} image(s) for accessibility & SEO.`);
+    }
+
+    // 2. Content & Proof Density checks
+    let contentScore = 100;
+    const wordCount = ext.wordCount || 0;
+    if (wordCount < 200) {
+      contentScore -= 30;
+      issues.push(`Thin page content (${wordCount} words)`);
+      recommendations.push('Expand copy with concrete outcomes, proof metrics, and FAQ answers (target 400+ words).');
+    }
+
+    const proofMatches = (ext.cleanText || '').match(/(\d+%|\$\d[\d,]*|\d+ms|\d+x)/g) || [];
+    if (proofMatches.length < 2 && page.route !== '/privacy/' && page.route !== '/terms/') {
+      contentScore -= 15;
+      issues.push('Low empirical proof density (<2 quantified metrics)');
+      recommendations.push('Add verifiable numbers (latency, ROI $, % savings, or turnaround time) near the top.');
+    }
+
+    // 3. CRO & CTA checks
+    let croScore = 100;
+    const ctaCount = (ext.ctas || []).length;
+    if (ctaCount === 0 && page.route !== '/privacy/' && page.route !== '/terms/') {
+      croScore -= 35;
+      issues.push('No clear Call-to-Action button/link detected');
+      recommendations.push('Add a high-contrast primary CTA (e.g., Instant AI Audit or Book Strategy Call) above the fold.');
+    }
+    if ((ext.inputsCount || 0) > 8) {
+      croScore -= 15;
+      issues.push(`High form friction (${ext.inputsCount} input fields)`);
+      recommendations.push('Trim non-essential form fields or split into a progressive 2-step flow.');
+    }
+
+    // 4. Anti-Slop Taste Check (Agent 09)
+    const tasteAudit = page.html ? this.tasteEnforcer.auditHtml(page.html, { pageName: page.route }) : { score: 85, violations: [] };
+    const tasteScore = typeof tasteAudit.score === 'number' ? tasteAudit.score : 85;
+
+    // 5. Fast-Tier LLM Content Critique via OmniRouter
+    let aiCritique = null;
+    try {
+      const prompt = [
+        `Audit this webpage (${page.url}) and give 2-3 specific, high-impact improvements for copy, CRO, and SEO/GEO.`,
+        `Title: ${ext.title || 'None'}`,
+        `H1: ${(ext.h1s || []).join(' | ') || 'None'}`,
+        `WordCount: ${wordCount} | CTAs: ${(ext.ctas || []).map(c => c.text).slice(0, 5).join(', ') || 'None'}`,
+        `Excerpt: ${(ext.cleanText || '').slice(0, 1400)}`
+      ].join('\n');
+
+      const llmRes = await this.router.routePrompt({
+        prompt,
+        system: 'You are a Principal CRO & Technical SEO/GEO Strategist. Return concise, concrete page-specific improvements.',
+        tier: options.tier || 'fast',
+        taskType: options.tier === 'deep' ? 'audit' : 'fast',
+        maxTokens: options.tier === 'deep' ? 1200 : 450,
+        preferredProvider: dryRun ? 'offline_resilience' : undefined
+      });
+      aiCritique = {
+        provider: llmRes.provider,
+        model: llmRes.model,
+        tier: options.tier || 'fast',
+        summary: llmRes.reply || llmRes.text || llmRes.output || ''
+      };
+    } catch (err) {
+      aiCritique = { provider: 'fallback', model: 'deterministic', tier: 'fast', summary: err.message };
+    }
+
+    const overallScore = Math.max(
+      0,
+      Math.round((Math.max(0, seoScore) * 0.35) + (Math.max(0, contentScore) * 0.25) + (Math.max(0, croScore) * 0.25) + (tasteScore * 0.15))
+    );
+
+    return {
+      url: page.url,
+      route: page.route,
+      status: page.status,
+      ttfbMs: page.ttfbMs,
+      source: page.source,
+      scores: {
+        overall: overallScore,
+        seo: Math.max(0, seoScore),
+        content: Math.max(0, contentScore),
+        cro: Math.max(0, croScore),
+        taste: tasteScore
+      },
+      metrics: {
+        title: ext.title || '',
+        metaDescriptionLength: (ext.metaDescription || '').length,
+        h1Count: (ext.h1s || []).length,
+        wordCount,
+        ctaCount,
+        schemas: ext.schemas || [],
+        proofCount: proofMatches.length,
+        imagesMissingAlt: ext.imagesMissingAlt || 0
+      },
+      issues,
+      recommendations: [...new Set(recommendations)],
+      aiCritique
+    };
+  }
+
+  /**
+   * Crawl and analyze every single page of a site (local `_site/` or live URL)
+   * @param {Object} [params]
+   * @returns {Promise<Object>}
+   */
+  async inspectSite(params = {}) {
+    if (!fs.existsSync(this.outputDir)) {
+      fs.mkdirSync(this.outputDir, { recursive: true });
+    }
+
+    const dryRun = Boolean(params.dryRun);
+    const mode = params.mode || (params.targetUrl && /^https?:\/\//i.test(params.targetUrl) ? 'live' : 'local');
+    const crawlResult = await this.crawler.crawl({
+      mode,
+      targetUrl: params.targetUrl
+    });
+
+    // Pass 1: Fast per-page analysis across every discovered page
+    const pageReports = [];
+    for (const page of crawlResult.pages) {
+      const report = await this.critiquePageContent(page, { dryRun, tier: 'fast' });
+      pageReports.push(report);
+    }
+
+    // Pass 2: Deep synthesis on the top 3 lowest-scoring non-legal pages (when not dryRun)
+    const rankedLowest = [...pageReports]
+      .filter(p => p.route !== '/privacy/' && p.route !== '/terms/')
+      .sort((a, b) => a.scores.overall - b.scores.overall)
+      .slice(0, 3);
+
+    if (!dryRun) {
+      for (const weakPage of rankedLowest) {
+        const rawPage = crawlResult.pages.find(p => p.url === weakPage.url);
+        if (rawPage) {
+          const deepRes = await this.critiquePageContent(rawPage, { dryRun: false, tier: 'deep' });
+          weakPage.deepRewriteBrief = deepRes.aiCritique;
+        }
+      }
+    }
+
+    // Cross-page diagnostics
+    const titleMap = new Map();
+    const metaMap = new Map();
+    for (const p of pageReports) {
+      if (p.metrics.title) {
+        titleMap.set(p.metrics.title, [...(titleMap.get(p.metrics.title) || []), p.route]);
+      }
+      const raw = crawlResult.pages.find(cp => cp.url === p.url)?.extracted?.metaDescription;
+      if (raw) {
+        metaMap.set(raw, [...(metaMap.get(raw) || []), p.route]);
+      }
+    }
+
+    const duplicateTitles = [...titleMap.entries()].filter(([, routes]) => routes.length > 1).map(([title, routes]) => ({ title, routes }));
+    const duplicateMetas = [...metaMap.entries()].filter(([, routes]) => routes.length > 1).map(([description, routes]) => ({ description, routes }));
+    const brokenPages = pageReports.filter(p => p.status >= 400 || p.status === 0);
+
+    const avgScore = pageReports.length
+      ? Math.round(pageReports.reduce((sum, p) => sum + p.scores.overall, 0) / pageReports.length)
+      : 0;
+
+    // Prioritized site-wide action items
+    const topFixes = [];
+    for (const p of [...pageReports].sort((a, b) => a.scores.overall - b.scores.overall)) {
+      for (const rec of p.recommendations) {
+        topFixes.push({ route: p.route, score: p.scores.overall, recommendation: rec });
+      }
+    }
+
+    const masterReport = {
+      inspectedAt: new Date().toISOString(),
+      mode: crawlResult.mode,
+      baseUrl: params.targetUrl || crawlResult.baseUrl,
+      dryRun,
+      summary: {
+        totalPagesAudited: pageReports.length,
+        averageScore: avgScore,
+        brokenPagesCount: brokenPages.length,
+        duplicateTitlesCount: duplicateTitles.length,
+        duplicateMetasCount: duplicateMetas.length,
+        lowestScoringPages: rankedLowest.map(p => ({ route: p.route, score: p.scores.overall }))
+      },
+      crossPageDiagnostics: {
+        brokenPages: brokenPages.map(p => ({ url: p.url, status: p.status })),
+        duplicateTitles,
+        duplicateMetas
+      },
+      pages: pageReports,
+      prioritizedFixes: topFixes.slice(0, 25)
+    };
+
+    fs.writeFileSync(this.siteAuditJsonPath, JSON.stringify(masterReport, null, 2), 'utf8');
+    fs.writeFileSync(this.siteAuditMdPath, this.formatSiteAuditMarkdown(masterReport), 'utf8');
+
+    if (params.updateFounderQueue !== false) {
+      this.appendToFounderQueue(masterReport);
+    }
+
+    return {
+      masterReport,
+      filesWritten: [this.siteAuditJsonPath, this.siteAuditMdPath]
+    };
+  }
+
+  /**
+   * Format site-wide multi-page audit into an executive Markdown report
+   * @param {Object} report
+   * @returns {string}
+   */
+  formatSiteAuditMarkdown(report) {
+    const { summary, crossPageDiagnostics, pages, prioritizedFixes } = report;
+    return `# LumiLore Multi-Agent Full-Site Audit Report
+**Target:** ${report.baseUrl} (${report.mode.toUpperCase()})
+**Inspected At:** ${report.inspectedAt}
+**Pages Audited:** ${summary.totalPagesAudited} | **Average Health Score:** ${summary.averageScore}/100
+
+---
+
+## Cross-Page Site Diagnostics
+- **Broken/Unreachable Pages:** ${summary.brokenPagesCount}
+- **Duplicate Titles:** ${summary.duplicateTitlesCount}
+- **Duplicate Meta Descriptions:** ${summary.duplicateMetasCount}
+- **Lowest Scoring Pages:** ${summary.lowestScoringPages.map(p => `\`${p.route}\` (${p.score}/100)`).join(', ') || 'None'}
+
+${crossPageDiagnostics.duplicateTitles.length ? `### Duplicate Title Tags\n${crossPageDiagnostics.duplicateTitles.map(d => `- "${d.title}" -> ${d.routes.join(', ')}`).join('\n')}\n` : ''}
+
+---
+
+## Top Prioritized Fixes Across All Pages
+${prioritizedFixes.slice(0, 15).map((f, i) => `${i + 1}. **[${f.route}]** *(Score: ${f.score}/100)* — ${f.recommendation}`).join('\n') || 'No critical issues detected.'}
+
+---
+
+## Page-by-Page Breakdown
+| Route | Overall | SEO | Content | CRO | Taste | Words | Top Issue |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+${pages.map(p => `| \`${p.route}\` | **${p.scores.overall}** | ${p.scores.seo} | ${p.scores.content} | ${p.scores.cro} | ${p.scores.taste} | ${p.metrics.wordCount} | ${p.issues[0] || 'Healthy'} |`).join('\n')}
+
+---
+
+## AI Content & Conversion Critiques (Lowest Scoring & Key Pages)
+${pages.filter(p => p.deepRewriteBrief?.summary || p.aiCritique?.summary).slice(0, 8).map(p => `### \`${p.route}\` (Score: ${p.scores.overall}/100)
+${p.deepRewriteBrief?.summary ? `**Deep Synthesis (${p.deepRewriteBrief.provider}/${p.deepRewriteBrief.model}):**\n${p.deepRewriteBrief.summary}\n` : `**AI Critique (${p.aiCritique.provider}/${p.aiCritique.model}):**\n${p.aiCritique.summary}\n`}`).join('\n')}
+
+---
+*Generated autonomously by Agent 06 (WebsiteInspectorPM) + SiteCrawler + OmniRouter + Agent 09 (TasteEnforcer).*
+`;
+  }
+
+  /**
+   * Append top site-wide fixes to `.ai/memory/weekly_founder_queue.md`
+   * @param {Object} report
+   */
+  appendToFounderQueue(report) {
+    const section = `\n## Automated Full-Site Audit (${report.inspectedAt.split('T')[0]}) — ${report.baseUrl}\n- **Pages Audited:** ${report.summary.totalPagesAudited} | **Average Score:** ${report.summary.averageScore}/100\n${report.prioritizedFixes.slice(0, 5).map(f => `- [ ] **[${f.route}]** ${f.recommendation}`).join('\n')}\n`;
+    const existing = fs.existsSync(this.founderQueuePath) ? fs.readFileSync(this.founderQueuePath, 'utf8') : '# Weekly Founder Queue\n';
+    fs.writeFileSync(this.founderQueuePath, existing + section, 'utf8');
+  }
+
+  /**
    * Standard run wrapper for Conductor Event Bus
    */
   async run(options = {}) {
     const args = process.argv.slice(2);
+    const isSiteAudit = Boolean(options.siteAudit) || args.includes('--site-audit') || args.includes('--site') || args.includes('--sitemap');
+    const isDryRun = Boolean(options.dryRun) || args.includes('--dry-run') || process.env.DRY_RUN === 'true';
+    const cliTarget = args.find(a => a.startsWith('--target='))?.split('=')[1];
     const cliUrl = args.find(a => a.startsWith('--url='))?.split('=')[1];
     const cliFile = args.find(a => a.startsWith('--file='))?.split('=')[1];
     const cliType = args.find(a => a.startsWith('--type='))?.split('=')[1];
+
+    if (isSiteAudit) {
+      const targetUrl = cliTarget || cliUrl || options.targetUrl || null;
+      const mode = targetUrl && /^https?:\/\//i.test(targetUrl) ? 'live' : (options.mode || 'local');
+      console.log('\n================================================================');
+      console.log('🕷️  AGENT 06 // MULTI-AGENT FULL-SITE SCRAPE & CONTENT CRITIQUE');
+      console.log(`Mode: ${mode.toUpperCase()} | Target: ${targetUrl || '_site/sitemap.xml'} | DryRun: ${isDryRun}`);
+      console.log('================================================================\n');
+
+      const siteResult = await this.inspectSite({ targetUrl, mode, dryRun: isDryRun });
+      console.log(`✓ Pages Audited: ${siteResult.masterReport.summary.totalPagesAudited}`);
+      console.log(`✓ Average Score: ${siteResult.masterReport.summary.averageScore}/100`);
+      console.log(`✓ Artifacts persisted to:`);
+      console.log(`    • ${siteResult.filesWritten[0]}`);
+      console.log(`    • ${siteResult.filesWritten[1]}\n`);
+      return siteResult;
+    }
     
     const target = cliFile || cliUrl || options.targetUrl || options.url || options.file || 'frontend/contact.html';
 

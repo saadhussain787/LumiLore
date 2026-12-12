@@ -1,0 +1,11 @@
+{
+  "description": "Target websites for automated weekly or on-demand full-site multi-agent audits.",
+  "targets": [
+    {
+      "name": "LumiLore Production",
+      "url": "https://www.lumilore.ca",
+      "mode": "live",
+      "enabled": true
+    }
+  ]
+}
