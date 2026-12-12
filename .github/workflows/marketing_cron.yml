@@ -2,8 +2,8 @@ name: Autonomous Marketing Super-Agent Weekly Digest
 
 on:
   schedule:
-    # Run every Monday at 8:15 AM UTC (3:15 AM EST)
-    - cron: '15 8 * * 1'
+    # Run every Tuesday at 1:00 PM UTC (8:00 AM EST / 9:00 AM EDT)
+    - cron: '0 13 * * 2'
   workflow_dispatch:
     inputs:
       dry_run:
