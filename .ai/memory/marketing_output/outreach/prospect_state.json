@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T04:00:00.000Z",
+  "suppressed": [],
+  "prospects": [
+    {
+      "id": "edplumbing-ca",
+      "company": "ED Plumbing",
+      "domain": "edplumbing.ca",
+      "email": "info@edplumbing.ca",
+      "contactName": "Team",
+      "city": "Greater Toronto Area",
+      "trade": "Plumbing",
+      "pitch": "geo_booking_web",
+      "status": "sent",
+      "sendCount": 1,
+      "lastSentAt": "2026-12-01T14:00:00.000Z",
+      "notes": "First manual cold email already sent; never re-email without explicit reply."
+    },
+    {
+      "id": "jtlelectric-ca",
+      "company": "JTL Electric Ltd.",
+      "domain": "jtlelectric.ca",
+      "email": "info@jtlelectric.ca",
+      "contactName": "Team",
+      "city": "Scarborough",
+      "trade": "Electrical",
+      "pitch": "geo_booking_web",
+      "auditScore": 20,
+      "status": "queued",
+      "sendCount": 0,
+      "customNotes": "it took over 3 seconds to load and is missing Google/AI search tags and an online booking link"
+    },
+    {
+      "id": "maxtrust-ca",
+      "company": "Max Trust Plumbing",
+      "domain": "maxtrust.ca",
+      "email": "info@maxtrust.ca",
+      "contactName": "Team",
+      "city": "Markham",
+      "trade": "Plumbing",
+      "pitch": "geo_booking_web",
+      "auditScore": 40,
+      "status": "queued",
+      "sendCount": 0,
+      "customNotes": "it took around 2.4 seconds to load and is missing Google/AI search tags and an online booking link"
+    },
+    {
+      "id": "access-plumbing-ca",
+      "company": "Access Plumbing Services Inc.",
+      "domain": "access-plumbing.ca",
+      "email": "info@access-plumbing.ca",
+      "contactName": "Team",
+      "city": "Markham",
+      "trade": "Plumbing",
+      "pitch": "geo_booking_web",
+      "auditScore": 40,
+      "status": "queued",
+      "sendCount": 0,
+      "customNotes": "it is missing Google/AI search tags, a page summary for Google, and an online booking link"
+    },
+    {
+      "id": "dimaplumbing-com",
+      "company": "Dima Plumbing",
+      "domain": "dimaplumbing.com",
+      "email": "dimaplumbing@gmail.com",
+      "contactName": "Team",
+      "city": "Markham",
+      "trade": "Plumbing",
+      "pitch": "geo_booking_web",
+      "auditScore": 60,
+      "status": "queued",
+      "sendCount": 0,
+      "customNotes": "it is missing Google/AI search tags and a simple online booking link so customers can book without waiting for a callback"
+    },
+    {
+      "id": "rooterbrothers-ca",
+      "company": "Rooter Brothers Drains & Plumbing",
+      "domain": "rooterbrothers.ca",
+      "email": "rooterbrothersgta@gmail.com",
+      "contactName": "Team",
+      "city": "Markham",
+      "trade": "Plumbing",
+      "pitch": "voice_dispatch",
+      "auditScore": 70,
+      "status": "queued",
+      "sendCount": 0,
+      "customNotes": "your site already has online booking, so I was curious how you handle emergency calls that come in after 5 PM or when your crew is on a job"
+    }
+  ],
+  "sendHistory": [
+    {
+      "email": "info@edplumbing.ca",
+      "domain": "edplumbing.ca",
+      "company": "ED Plumbing",
+      "pitch": "geo_booking_web",
+      "sentAt": "2026-12-01T14:00:00.000Z",
+      "mode": "manual",
+      "messageId": "manual-initial-send"
+    }
+  ]
+}

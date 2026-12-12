@@ -1,16 +1,47 @@
 /**
- * LumiLore Technologies // Autonomous Marketing & Acquisition Super-Agent
- * Personalized Cold Outreach Sequence Generator (Direct Outreach)
- * 
- * Generates 3-stage, high-converting B2B cold email and LinkedIn DM outreach sequences
- * in the Saad Sayed persona, citing verified empirical metrics, zero generic fluff,
- * and direct 1-click calendar reservation links.
+ * LumiLore Technologies // Cold Outreach Engine
+ *
+ * Writes short, human-sounding B2B emails from Saad Sayed (Markham, ON)
+ * matched to each prospect's pitch angle:
+ *   - geo_booking_web: Google/AI Search + Instant Online Booking + Mobile Speed
+ *   - voice_dispatch:  After-Hours Call Answering & Job Booking
+ *   - corporate:       Cloud Cost & Site Modernization
+ *
+ * Enforces deduplication, cooldowns, opt-out/bounce suppression, daily send caps,
+ * Reply-To: info@lumilore.ca, and CASL/CAN-SPAM contact & opt-out footers.
  */
 
 import fs from 'fs';
 import path from 'path';
+import { createRequire } from 'module';
 import { CONFIG } from './config.js';
 import { ContentExtractor } from './content-extractor.js';
+import { OutreachStateStore } from './outreach-state.js';
+
+const require = createRequire(import.meta.url);
+let SESClient = null;
+let SendEmailCommand = null;
+let nodemailer = null;
+
+try {
+  const sesModule = require('../../backend/src/node_modules/@aws-sdk/client-ses');
+  SESClient = sesModule.SESClient;
+  SendEmailCommand = sesModule.SendEmailCommand;
+} catch {
+  try {
+    const sesModule = require('@aws-sdk/client-ses');
+    SESClient = sesModule.SESClient;
+    SendEmailCommand = sesModule.SendEmailCommand;
+  } catch {
+    // SES SDK not available; live send will check Gmail or report missing SDK
+  }
+}
+
+try {
+  nodemailer = require('nodemailer');
+} catch {
+  // nodemailer not installed; will use SES if available
+}
 
 export class OutreachGenerator {
   constructor(options = {}) {
@@ -18,292 +49,513 @@ export class OutreachGenerator {
     this.extractor = options.extractor || new ContentExtractor();
     this.outputDir = options.outputDir || this.config.paths.outreachDir;
     this.persona = this.config.persona;
-    this.lenses = this.config.lenses;
+    this.stateStore = options.stateStore || new OutreachStateStore({ config: this.config });
+    this.region = process.env.AWS_REGION || 'ca-central-1';
+  }
+
+  _getComplianceFooter() {
+    const phone = this.persona.phone || '(437) 848-7066';
+    const website = this.persona.canonicalDomain || 'https://www.lumilore.ca';
+    const email = this.persona.contactEmail || 'info@lumilore.ca';
+    return [
+      '--',
+      'Saad Sayed | LumiLore Technologies',
+      `Markham, ON | ${phone} | ${email} | ${website}`,
+      'Not interested? Just reply "stop" and I won\'t follow up again.'
+    ].join('\n');
+  }
+
+  _resolvePitch(prospect = {}) {
+    const raw = (prospect.pitch || prospect.industry || '').toLowerCase().trim();
+    if (raw === 'voice_dispatch' || raw === 'voice' || raw === 'trades_voice') return 'voice_dispatch';
+    if (raw === 'corporate') return 'corporate';
+    return 'geo_booking_web';
   }
 
   /**
-   * Generate a complete 3-stage outreach sequence for a target prospect
-   * @param {Object} prospect
-   * @param {string} prospect.prospectCompany - Company name
-   * @param {string} [prospect.industry] - 'trades' | 'corporate'
-   * @param {string} [prospect.decisionMakerName] - Contact name
-   * @param {string} [prospect.decisionMakerTitle] - Contact title
-   * @param {string} [prospect.primaryBottleneck] - Specific problem
-   * @param {string} [prospect.customNotes] - Context
-   * @returns {Object} 3-Stage Cold Email Sequence + LinkedIn DM variants
+   * Generate a human-sounding 3-stage outreach sequence for a prospect.
    */
   generateSequence(prospect = {}) {
-    const company = prospect.prospectCompany || 'Your Team';
-    const industry = prospect.industry === 'trades' ? 'trades' : 'corporate';
-    const name = prospect.decisionMakerName || 'there';
-    const title = prospect.decisionMakerTitle || (industry === 'trades' ? 'Operations Director' : 'Engineering Lead');
-    const bottleneck = prospect.primaryBottleneck || (
-      industry === 'trades' 
-        ? 'missed after-hours emergency repair calls' 
-        : 'idle AWS EC2 infrastructure and cloud waste'
-    );
+    const company = prospect.company || prospect.prospectCompany || 'your team';
+    const name = prospect.contactName || prospect.decisionMakerName || 'there';
+    const city = prospect.city || 'the GTA';
+    const trade = prospect.trade || 'service';
+    const pitch = this._resolvePitch(prospect);
+    const domain = prospect.domain || '';
+    const customObservation = prospect.customNotes || prospect.primaryBottleneck || '';
 
-    if (industry === 'trades') {
-      return this._buildTradesSequence({ company, name, title, bottleneck, customNotes: prospect.customNotes });
-    } else {
-      return this._buildCorporateSequence({ company, name, title, bottleneck, customNotes: prospect.customNotes });
+    if (pitch === 'voice_dispatch') {
+      return this._buildVoiceDispatchSequence({ company, name, city, trade, domain, customObservation });
     }
+    if (pitch === 'corporate') {
+      return this._buildCorporateSequence({ company, name, city, domain, customObservation });
+    }
+    return this._buildGeoBookingWebSequence({ company, name, city, trade, domain, customObservation });
   }
 
-  /**
-   * Build 3-Stage Mechanical Trades Sequence
-   */
-  _buildTradesSequence({ company, name, title, bottleneck }) {
-    const calendarLink = `https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=${encodeURIComponent(company)}`;
-    const caseStudyLink = 'https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/';
+  _buildGeoBookingWebSequence({ company, name, city, trade, customObservation }) {
+    const calendarLink = `https://www.lumilore.ca/contact/?service=web-modernization&prospect=${encodeURIComponent(company)}`;
+    const footer = this._getComplianceFooter();
+    const observationLine = customObservation
+      ? `I was looking at ${company}'s website earlier and noticed ${customObservation}.`
+      : `I was looking at ${company}'s website earlier and noticed a couple of quick wins—mainly making it load faster on phones and adding a simple online booking link so ${city} customers can lock in a job without waiting for a callback.`;
 
-    // Stage 1: The Pain Point Hook (empirical benchmark)
     const stage1 = {
       stage: 1,
-      name: 'The Pain Point Hook',
+      name: 'Local Intro & Quick Wins',
       subjectLineCandidates: [
-        `quick question regarding ${company}'s after-hours dispatch`,
-        `missed emergency calls at ${company} ($1,500/call leak)`,
-        `${name} - after-hours call triage for ${company}`
+        `quick question about ${company}'s website`,
+        `${company} online booking`,
+        `quick note from Markham`
       ],
-      selectedSubject: `quick question regarding ${company}'s after-hours dispatch`,
+      selectedSubject: `quick question about ${company}'s website`,
       body: `Hi ${name},
 
-Most commercial HVAC and mechanical contractors lose between $180,000 and $295,750 per year not from poor field work, but simply because emergency calls between 5:00 PM and 7:00 AM hit voicemail or a slow third-party answering service.
+I'm Saad, I run a small web and automation shop here in Markham. ${observationLine}
 
-When a facilities manager has a burst boiler or chilled water leak, they don't wait for a callback—they dial the next contractor on Google.
+We also help local ${trade.toLowerCase()} companies show up better when people search Google or ask ChatGPT for a reliable shop in ${city}.
 
-We built an autonomous AI voice dispatch receptionist specifically for mechanical fleet contractors that answers on the 1st ring, triages emergency severity in sub-800ms natural conversational audio, and books the technician directly into ServiceTitan or Jobber.
-
-Are you currently relying on an on-call tech or a call center to field after-hours calls at ${company}?
-
-Best regards,
-
-Saad Sayed
-Principal Systems Architect | LumiLore Technologies
-Direct: 437-786-5864 | https://lumilore.ca`
-    };
-
-    // Stage 2: The 2-minute Architecture Solution & Diagnostic Proof
-    const stage2 = {
-      stage: 2,
-      name: 'The 2-Minute Architecture Proof',
-      delayDays: 3,
-      selectedSubject: `Re: quick question regarding ${company}'s after-hours dispatch`,
-      caseStudyLink,
-      body: `Hi ${name},
-
-Following up on my note from earlier this week.
-
-When contractors look at automated dispatch, the primary objection is usually: *"Will this sound like a robotic IVR tree that infuriates our commercial customers?"*
-
-We published the verified architecture and latency logs here:
-${caseStudyLink}
-
-The key distinction:
-1. Sub-800ms conversational turn-around (faster than human call centers).
-2. Direct CRM dispatch logic: validates caller address, verifies service agreement status, and pages only the designated on-call tech for true emergencies.
-3. Zero dropped calls during seasonal weather spikes.
-
-Would you be open to a 2-minute audio demo of the agent handling an emergency commercial pipe freeze scenario?
+Happy to send over a quick 2-minute breakdown of what I spotted on your site—no strings attached. Want me to send it over?
 
 Best,
+Saad
 
-Saad Sayed
-LumiLore Technologies`
+${footer}`
     };
 
-    // Stage 3: The 1-click Calendar Reservation Link
+    const stage2 = {
+      stage: 2,
+      name: 'Follow-Up (2-Min Breakdown)',
+      delayDays: 3,
+      selectedSubject: `Re: quick question about ${company}'s website`,
+      body: `Hi ${name},
+
+Just bumping this up in case it got buried during the week.
+
+No sales pitch—if you're curious, I can send over a 1-page look at how ${company} is showing up on mobile and local Google/AI search right now, plus how an instant booking calendar could sit right on your homepage.
+
+Worth a look?
+
+Best,
+Saad
+
+${footer}`
+    };
+
     const stage3 = {
       stage: 3,
-      name: 'The 1-Click Calendar Reservation',
+      name: 'Closing the Loop',
       delayDays: 4,
-      selectedSubject: `${company}'s after-hours call audit (closing the loop)`,
+      selectedSubject: `closing the loop — ${company}`,
       calendarLink,
       body: `Hi ${name},
 
-I know you're busy running operations at ${company}, so I'll be brief.
+I know things get busy out in the field, so this is my last note.
 
-If your after-hours answering setup is already capturing 100% of emergency revenue, feel free to disregard this.
-
-If you'd like to test your numbers against our Ontario mechanical fleet benchmark, you can reserve a 15-minute diagnostic call directly on my calendar here:
+If you ever want a hand speeding up your site or letting customers book online directly, my calendar is always open here:
 ${calendarLink}
 
-No sales pitch—just a 1-page breakdown of how much revenue ${company} is potentially leaving on the table after 5:00 PM and how to capture it autonomously.
+Wishing you and the team a great week.
 
-Cheers,
+Saad
 
-Saad Sayed
-Principal Systems Architect | LumiLore Technologies
-https://lumilore.ca`
+${footer}`
     };
 
-    // Short LinkedIn DM Variant
     const linkedInDM = {
       platform: 'LinkedIn DM',
-      characterCount: 260,
-      text: `Hi ${name} — saw your work leading operations at ${company}. Curious: how are you currently handling emergency after-hours dispatch? We built an AI voice agent for mechanical contractors answering on the 1st ring with direct ServiceTitan sync. Worth a 2-min demo?`
+      characterCount: 220,
+      text: `Hey ${name} — I'm Saad, based here in Markham. Took a quick look at ${company}'s site and spotted a couple of easy wins for mobile speed and online booking. Happy to share the 2-minute notes if you're open to it.`
     };
 
     return {
       company,
+      pitch: 'geo_booking_web',
       industry: 'trades',
       targetName: name,
-      targetTitle: title,
-      bottleneck,
       stages: [stage1, stage2, stage3],
       linkedInDM,
-      calendarLink,
-      caseStudyLink
+      calendarLink
     };
   }
 
-  /**
-   * Build 3-Stage Corporate Cloud Architecture Sequence
-   */
-  _buildCorporateSequence({ company, name, title, bottleneck }) {
-    const calendarLink = `https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=${encodeURIComponent(company)}`;
-    const caseStudyLink = 'https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/';
+  _buildVoiceDispatchSequence({ company, name, city, trade, customObservation }) {
+    const calendarLink = `https://www.lumilore.ca/contact/?service=voice-dispatch&prospect=${encodeURIComponent(company)}`;
+    const footer = this._getComplianceFooter();
+    const hookLine = customObservation
+      ? `I noticed ${company} ${customObservation}.`
+      : `Quick question—how are you handling calls that come in after 5 PM or when your team is already on a job?`;
 
-    // Stage 1: The Pain Point Hook (empirical benchmark)
     const stage1 = {
       stage: 1,
-      name: 'The Pain Point Hook',
+      name: 'After-Hours Call Question',
       subjectLineCandidates: [
-        `cutting ${company}'s AWS compute waste by 50%+`,
-        `serverless migration & idle cloud costs at ${company}`,
-        `${name} - quick architecture question for ${company}`
+        `quick question about ${company}'s after-hours calls`,
+        `${company} — evening & weekend calls`,
+        `quick note from Markham`
       ],
-      selectedSubject: `cutting ${company}'s AWS compute waste by 50%+`,
+      selectedSubject: `quick question about ${company}'s after-hours calls`,
       body: `Hi ${name},
 
-Most cloud infrastructure budgets we audit carry 40% to 68% in pure idle waste—usually over-provisioned EC2 instances, RDS connection exhaustion, and bloated container clusters provisioned for peak traffic that only occurs 5% of the time.
+I'm Saad, I run a small software shop here in Markham. ${hookLine}
 
-We recently published an engineering case study detailing how we slashed monthly cloud infrastructure spend by 68% while dropping edge latency to sub-150ms globally:
-${caseStudyLink}
+Most ${trade.toLowerCase()} owners I talk to in ${city} hate sending good jobs to voicemail—or paying a fortune for a call center that just takes a message anyway. We built a simple phone assistant that picks up on the first ring, sounds natural, and books the job straight onto your schedule.
 
-The stack: ARM64 Graviton3 Lambda, DynamoDB on-demand single-table design, and CloudFront edge caching.
-
-Are you actively looking to reduce infrastructure overhead or modernize legacy services at ${company} this quarter?
-
-Best regards,
-
-Saad Sayed
-Principal Cloud & Systems Architect | LumiLore Technologies
-https://lumilore.ca`
-    };
-
-    // Stage 2: The 2-minute Architecture Solution & Diagnostic Proof
-    const stage2 = {
-      stage: 2,
-      name: 'The 2-Minute Architecture Proof',
-      delayDays: 3,
-      selectedSubject: `Re: cutting ${company}'s AWS compute waste by 50%+`,
-      caseStudyLink,
-      body: `Hi ${name},
-
-Following up on my note regarding ${company}'s cloud architecture.
-
-A quick technical detail on why the 68% reduction worked without sacrificing reliability:
-- Zero idle billing: We eliminated provisioned compute instances for asynchronous tasks and migrated to event-driven EventBridge pipes.
-- Sub-150ms TTFB: Replaced monolithic backend routing with localized edge responses.
-- Single-digit millisecond queries: Eliminated SQL connection contention via DynamoDB inverted GSI indexes.
-
-If you have a 1-page architectural diagram or a top-level AWS cost breakdown you'd like a second pair of eyes on, I'd be glad to share our diagnostic findings.
+Would you be open to hearing a 60-second sample call to see what it sounds like?
 
 Best,
+Saad
 
-Saad Sayed
-Principal Systems Architect | LumiLore Technologies`
+${footer}`
     };
 
-    // Stage 3: The 1-click Calendar Reservation Link
+    const stage2 = {
+      stage: 2,
+      name: 'Follow-Up (60-Sec Sample)',
+      delayDays: 3,
+      selectedSubject: `Re: quick question about ${company}'s after-hours calls`,
+      body: `Hi ${name},
+
+Following up briefly on my note from a few days ago.
+
+If you're wondering whether an AI phone assistant sounds robotic to customers—that's the #1 thing owners ask us too. Happy to send over a quick recording of it handling an urgent ${trade.toLowerCase()} call so you can judge for yourself.
+
+Want me to send that link?
+
+Best,
+Saad
+
+${footer}`
+    };
+
     const stage3 = {
       stage: 3,
-      name: 'The 1-Click Calendar Reservation',
+      name: 'Closing the Loop',
       delayDays: 4,
-      selectedSubject: `${company}'s cloud architecture review (closing the loop)`,
+      selectedSubject: `closing the loop — ${company}`,
       calendarLink,
       body: `Hi ${name},
 
-Understood you're focused on engineering delivery at ${company}.
+I'll keep this short so I'm not clogging your inbox.
 
-If cloud optimization isn't an active priority right now, no problem at all.
-
-If you'd like a confidential 20-minute architecture review to identify where ${company}'s highest compute leaks are, feel free to pick a time directly on my calendar here:
+If your current setup is already catching every evening and weekend job, feel free to ignore this. If you'd ever like to test a live call or chat for 10 minutes, you can grab a spot here:
 ${calendarLink}
 
-No sales pitch—just a direct peer review between systems engineers.
+Have a great week!
 
-Regards,
+Saad
 
-Saad Sayed
-Principal Cloud & Systems Architect | LumiLore Technologies
-https://lumilore.ca`
+${footer}`
     };
 
-    // Short LinkedIn DM Variant
     const linkedInDM = {
       platform: 'LinkedIn DM',
-      characterCount: 275,
-      text: `Hi ${name} — loved your team's engineering updates at ${company}. Question: is reducing AWS compute waste or sub-150ms edge latency on your roadmap? We just open-sourced our blueprint cutting cloud spend by 68% via ARM64 serverless. Would love to swap notes if relevant!`
+      characterCount: 215,
+      text: `Hey ${name} — I'm Saad in Markham. Quick question: how is ${company} handling after-hours or overflow calls right now? We built a natural-sounding phone assistant that books jobs directly. Happy to share a 60-sec sample.`
     };
 
     return {
       company,
-      industry: 'corporate',
+      pitch: 'voice_dispatch',
+      industry: 'trades',
       targetName: name,
-      targetTitle: title,
-      bottleneck,
       stages: [stage1, stage2, stage3],
       linkedInDM,
+      calendarLink
+    };
+  }
+
+  _buildCorporateSequence({ company, name, customObservation }) {
+    const calendarLink = `https://www.lumilore.ca/contact/?service=web-modernization&prospect=${encodeURIComponent(company)}`;
+    const footer = this._getComplianceFooter();
+    const note = customObservation || 'your team is scaling cloud workloads';
+
+    const stage1 = {
+      stage: 1,
+      name: 'Peer Cloud Note',
+      subjectLineCandidates: [
+        `quick question about ${company}'s AWS setup`,
+        `${company} — site speed & cloud bill`
+      ],
+      selectedSubject: `quick question about ${company}'s AWS setup`,
+      body: `Hi ${name},
+
+I'm Saad, a cloud architect here in Markham. I noticed ${note} and thought I'd reach out.
+
+Most teams we talk to end up paying for idle servers they don't need—we recently helped cut a client's AWS bill by more than half while speeding up page loads.
+
+Are you looking at trimming cloud costs or speeding up your web stack this quarter? Happy to swap notes over a quick 15-minute call.
+
+Best,
+Saad
+
+${footer}`
+    };
+
+    const stage2 = {
+      stage: 2,
+      name: 'Follow-Up',
+      delayDays: 3,
+      selectedSubject: `Re: quick question about ${company}'s AWS setup`,
+      body: `Hi ${name},
+
+Just checking in once more—if you'd ever like a second pair of eyes on your AWS bill or frontend speed, I'm happy to share a quick checklist of what we usually check first.
+
+Best,
+Saad
+
+${footer}`
+    };
+
+    const stage3 = {
+      stage: 3,
+      name: 'Closing the Loop',
+      delayDays: 4,
+      selectedSubject: `closing the loop — ${company}`,
       calendarLink,
-      caseStudyLink
+      body: `Hi ${name},
+
+I'll leave it here so I don't clutter your inbox. If cloud cost or site speed comes up later this year, you can always grab 15 minutes with me here:
+${calendarLink}
+
+Best,
+Saad
+
+${footer}`
+    };
+
+    const linkedInDM = {
+      platform: 'LinkedIn DM',
+      characterCount: 195,
+      text: `Hey ${name} — I'm Saad, a cloud architect in Markham. Curious if trimming AWS spend or speeding up your web stack is on ${company}'s radar this quarter? Happy to swap notes.`
+    };
+
+    return {
+      company,
+      pitch: 'corporate',
+      industry: 'corporate',
+      targetName: name,
+      stages: [stage1, stage2, stage3],
+      linkedInDM,
+      calendarLink
     };
   }
 
   /**
-   * Generate default batch of sample outreach sequences across both lenses
-   * @returns {Array<Object>}
+   * Process prospect_state.json: evaluate deduplication, suppression, cooldowns,
+   * daily send cap, and either preview (dryRun) or send via AWS SES (live).
+   */
+  async runOutreachBatch(options = {}) {
+    const dryRun = options.dryRun ?? true;
+    const dailyCap = options.dailyCap ?? this.config.outreach.dailySendCap;
+    const cooldownDays = options.cooldownDays ?? this.config.outreach.cooldownDays;
+    const blockedDomains = this.config.outreach.blockedDomains || [];
+
+    const state = this.stateStore.load();
+    const sentTodayBefore = this.stateStore.getSendsTodayCount(state);
+    let remainingCap = Math.max(0, dailyCap - sentTodayBefore);
+
+    const emailed = [];
+    const skipped = [];
+    const queued = [];
+    const generatedSequences = [];
+
+    let smtpTransporter = null;
+    let transportType = 'ses-live';
+
+    const smtpPass = process.env.SMTP_PASS || '';
+    const smtpUser = process.env.SMTP_USER || this.config.outreach.sourceEmail;
+    const smtpHost = process.env.SMTP_HOST || 'mail.spacemail.com';
+    const smtpPort = Number(process.env.SMTP_PORT || 465);
+
+    const gmailUser = process.env.GMAIL_USER || this.config.outreach.sourceEmail;
+    const gmailAppPass = (process.env.GMAIL_APP_PASSWORD || '').replace(/\s+/g, '');
+
+    if (!dryRun && nodemailer && smtpPass && smtpUser) {
+      smtpTransporter = nodemailer.createTransport({
+        host: smtpHost,
+        port: smtpPort,
+        secure: smtpPort === 465,
+        auth: { user: smtpUser, pass: smtpPass }
+      });
+      transportType = 'spacemail-smtp';
+    } else if (!dryRun && nodemailer && gmailUser && gmailAppPass) {
+      smtpTransporter = nodemailer.createTransport({
+        service: 'gmail',
+        auth: { user: gmailUser, pass: gmailAppPass }
+      });
+      transportType = 'gmail-smtp';
+    }
+
+    let sesClient = null;
+    if (!dryRun && !smtpTransporter && SESClient && SendEmailCommand && process.env.AWS_ACCESS_KEY_ID && process.env.AWS_SECRET_ACCESS_KEY) {
+      sesClient = new SESClient({ region: this.region });
+    }
+
+    for (const prospect of state.prospects) {
+      const check = this.stateStore.evaluateProspect(state, prospect, {
+        cooldownDays,
+        blockedDomains
+      });
+
+      if (!check.eligible) {
+        skipped.push({
+          company: prospect.company || check.domain,
+          email: check.email,
+          domain: check.domain,
+          pitch: this._resolvePitch(prospect),
+          reason: check.reason
+        });
+        continue;
+      }
+
+      if (remainingCap <= 0) {
+        queued.push({
+          company: prospect.company || check.domain,
+          email: check.email,
+          domain: check.domain,
+          pitch: this._resolvePitch(prospect),
+          reason: `daily_cap_reached (${dailyCap}/day)`
+        });
+        continue;
+      }
+
+      const seq = this.generateSequence(prospect);
+      generatedSequences.push(seq);
+      const emailStage = seq.stages[0];
+
+      if (dryRun) {
+        queued.push({
+          company: seq.company,
+          email: check.email,
+          domain: check.domain,
+          pitch: seq.pitch,
+          subject: emailStage.selectedSubject,
+          reason: 'dry_run_ready_to_send'
+        });
+        remainingCap--;
+      } else if (!smtpTransporter && !sesClient) {
+        queued.push({
+          company: seq.company,
+          email: check.email,
+          domain: check.domain,
+          pitch: seq.pitch,
+          subject: emailStage.selectedSubject,
+          reason: 'email_credentials_or_sdk_missing'
+        });
+      } else {
+        try {
+          let messageId = null;
+          let transportMode = transportType;
+
+          if (smtpTransporter) {
+            const fromEmail = transportType === 'spacemail-smtp' ? smtpUser : gmailUser;
+            const info = await smtpTransporter.sendMail({
+              from: `${this.config.outreach.sourceName} <${fromEmail}>`,
+              to: check.email,
+              replyTo: this.config.outreach.replyTo,
+              subject: emailStage.selectedSubject,
+              text: emailStage.body
+            });
+            messageId = info.messageId;
+          } else {
+            const source = `${this.config.outreach.sourceName} <${this.config.outreach.sourceEmail}>`;
+            const command = new SendEmailCommand({
+              Source: source,
+              Destination: { ToAddresses: [check.email] },
+              ReplyToAddresses: [this.config.outreach.replyTo],
+              Message: {
+                Subject: { Data: emailStage.selectedSubject, Charset: 'UTF-8' },
+                Body: { Text: { Data: emailStage.body, Charset: 'UTF-8' } }
+              }
+            });
+            const res = await sesClient.send(command);
+            messageId = res.MessageId;
+          }
+
+          this.stateStore.recordSend(state, prospect, {
+            pitch: seq.pitch,
+            subject: emailStage.selectedSubject,
+            messageId,
+            mode: transportMode
+          });
+          this.stateStore.save(state);
+          emailed.push({
+            company: seq.company,
+            email: check.email,
+            domain: check.domain,
+            pitch: seq.pitch,
+            subject: emailStage.selectedSubject,
+            messageId,
+            transport: transportMode
+          });
+          remainingCap--;
+        } catch (err) {
+          skipped.push({
+            company: seq.company,
+            email: check.email,
+            domain: check.domain,
+            pitch: seq.pitch,
+            reason: `send_error: ${err.message}`
+          });
+        }
+      }
+    }
+
+    // If no queued prospects exist yet, generate a clean preview sample for the digest
+    if (generatedSequences.length === 0) {
+      generatedSequences.push(
+        this.generateSequence({
+          company: 'GTA Plumbing & Heating (Sample Preview)',
+          contactName: 'Mark',
+          city: 'Markham',
+          trade: 'Plumbing',
+          pitch: 'geo_booking_web'
+        })
+      );
+    }
+
+    const saved = this.saveSequences(generatedSequences, { outputDir: this.outputDir });
+
+    return {
+      dryRun,
+      dailyCap,
+      cooldownDays,
+      sentTodayCount: sentTodayBefore + emailed.length,
+      emailed,
+      skipped,
+      queued,
+      stateFile: this.stateStore.stateFile,
+      sequences: generatedSequences,
+      manifestPath: saved.manifestPath,
+      savedFiles: saved.savedFiles
+    };
+  }
+
+  /**
+   * Generate sample outreach previews across pitches
    */
   generateSampleBatch() {
     return [
       this.generateSequence({
-        prospectCompany: 'Apex Mechanical Contractors',
-        industry: 'trades',
-        decisionMakerName: 'Dave Miller',
-        decisionMakerTitle: 'VP of Field Operations',
-        primaryBottleneck: 'after-hours emergency calls going to voicemail'
+        company: 'GTA Plumbing & Heating',
+        contactName: 'Mark',
+        city: 'Markham',
+        trade: 'Plumbing',
+        pitch: 'geo_booking_web'
       }),
       this.generateSequence({
-        prospectCompany: 'DataFlow Systems',
-        industry: 'corporate',
-        decisionMakerName: 'Sarah Chen',
-        decisionMakerTitle: 'VP of Engineering',
-        primaryBottleneck: 'over-provisioned EC2 clusters and high monthly AWS bills'
-      }),
-      this.generateSequence({
-        prospectCompany: 'Superior Plumbing & Heating',
-        industry: 'trades',
-        decisionMakerName: 'Mark Robertson',
-        decisionMakerTitle: 'Managing Partner',
-        primaryBottleneck: 'dropped calls during peak technician on-call shifts'
-      }),
-      this.generateSequence({
-        prospectCompany: 'Kinetix Media Cloud',
-        industry: 'corporate',
-        decisionMakerName: 'Alex Mercer',
-        decisionMakerTitle: 'Head of Infrastructure',
-        primaryBottleneck: '3.4s slow WordPress TTFB and legacy server hosting'
+        company: 'Northside Mechanical',
+        contactName: 'Dave',
+        city: 'Vaughan',
+        trade: 'HVAC',
+        pitch: 'voice_dispatch'
       })
     ];
   }
 
   /**
    * Save generated sequences to disk
-   * @param {Array<Object>} sequences 
-   * @param {Object} [options]
-   * @returns {Object} Manifest & files
    */
   saveSequences(sequences, options = {}) {
     const targetDir = options.outputDir || this.outputDir;
@@ -315,43 +567,36 @@ https://lumilore.ca`
 
     sequences.forEach((seq, index) => {
       const sanitizedCompany = seq.company.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-      const fileName = `${String(index + 1).padStart(2, '0')}_outreach_${seq.industry}_${sanitizedCompany}.md`;
+      const fileName = `${String(index + 1).padStart(2, '0')}_outreach_${seq.pitch}_${sanitizedCompany}.md`;
       const filePath = path.join(targetDir, fileName);
 
       let content = `---
 company: "${seq.company}"
-industry: "${seq.industry}"
+pitch: "${seq.pitch}"
 targetName: "${seq.targetName}"
-targetTitle: "${seq.targetTitle}"
-bottleneck: "${seq.bottleneck}"
 calendarLink: "${seq.calendarLink}"
-caseStudyLink: "${seq.caseStudyLink}"
 generatedAt: "${new Date().toISOString()}"
 ---
 
-# B2B Cold Outreach Campaign // ${seq.company} (${seq.industry.toUpperCase()})
+# Cold Outreach Sequence // ${seq.company} (${seq.pitch})
 
-**Target Prospect:** ${seq.targetName} (${seq.targetTitle})  
-**Primary Bottleneck Identified:** ${seq.bottleneck}  
-**1-Click Calendar Booking:** [${seq.calendarLink}](${seq.calendarLink})  
-**Author Persona:** ${this.persona.author} (${this.persona.authorTitle})
+**Target:** ${seq.targetName}  
+**Booking Link:** [${seq.calendarLink}](${seq.calendarLink})
 
 ---
 
-## 📱 LinkedIn Direct Message (Quick Intro // Under 300 Chars)
+## LinkedIn DM (Optional)
 > ${seq.linkedInDM.text}
-
-*(Characters: ${seq.linkedInDM.characterCount})*
 
 ---
 
 `;
 
       seq.stages.forEach(st => {
-        content += `## ✉️ Stage ${st.stage}: ${st.name} ${st.delayDays ? `(Send after ${st.delayDays} days)` : '(Initial Outreach)'}
+        content += `## Stage ${st.stage}: ${st.name} ${st.delayDays ? `(After ${st.delayDays} days)` : '(Initial Email)'}
 
-**Subject Line:** \`${st.selectedSubject}\`  
-${st.subjectLineCandidates ? `**Alternative Subject Lines:**\n${st.subjectLineCandidates.map(s => `- ${s}`).join('\n')}\n` : ''}
+**Subject:** \`${st.selectedSubject}\`
+
 \`\`\`text
 ${st.body}
 \`\`\`
@@ -365,7 +610,6 @@ ${st.body}
       savedFiles.push(filePath);
     });
 
-    // Write manifest
     const manifestPath = path.join(targetDir, 'latest_outreach_batch.json');
     const manifest = {
       generatedAt: new Date().toISOString(),
@@ -373,9 +617,8 @@ ${st.body}
       author: this.persona.author,
       sequences: sequences.map(s => ({
         company: s.company,
-        industry: s.industry,
+        pitch: s.pitch,
         targetName: s.targetName,
-        targetTitle: s.targetTitle,
         stagesCount: s.stages.length,
         calendarLink: s.calendarLink
       }))

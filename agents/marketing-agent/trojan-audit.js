@@ -37,6 +37,7 @@ export class TrojanAuditGenerator {
     const domain = this._sanitizeDomain(rawUrl);
     const company = options.companyName || this._guessCompanyName(domain);
     const lens = options.lens === 'corporate' ? 'corporate' : 'trades';
+    const pitch = options.pitch || (lens === 'corporate' ? 'corporate' : 'geo_booking_web');
 
     // Diagnostic Metrics Evaluation (Grounded Heuristics)
     const metrics = options.metricsOverride || this._evaluateHeuristicMetrics(domain, lens);
@@ -61,9 +62,10 @@ export class TrojanAuditGenerator {
       conversionPillar: metrics.conversion,
       estimatedAnnualLeak: metrics.estimatedAnnualLeak,
       recommendations: metrics.recommendations,
-      calendarLink: lens === 'trades' 
-        ? `https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=${encodeURIComponent(domain)}`
-        : `https://lumilore.ca/contact/?service=web-modernization&lens=corporate&audit_domain=${encodeURIComponent(domain)}`,
+      pitch,
+      calendarLink: pitch === 'voice_dispatch'
+        ? `https://www.lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=${encodeURIComponent(domain)}`
+        : `https://www.lumilore.ca/contact/?service=web-modernization&lens=${lens}&audit_domain=${encodeURIComponent(domain)}`,
       generatedAt: new Date().toISOString()
     };
 
@@ -142,8 +144,8 @@ export class TrojanAuditGenerator {
    */
   _renderExecutiveMarkdown({ domain, company, lens, metrics, generatedAt }) {
     const calendarLink = lens === 'trades' 
-      ? `https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=${encodeURIComponent(domain)}`
-      : `https://lumilore.ca/contact/?service=web-modernization&lens=corporate&audit_domain=${encodeURIComponent(domain)}` ;
+      ? `https://www.lumilore.ca/contact/?service=web-modernization&lens=trades&audit_domain=${encodeURIComponent(domain)}`
+      : `https://www.lumilore.ca/contact/?service=web-modernization&lens=corporate&audit_domain=${encodeURIComponent(domain)}`;
 
     return `---
 title: "Executive Diagnostic Teardown // ${company}"
@@ -212,7 +214,7 @@ We prepared this diagnostic teardown without generic sales jargon. If you would 
 
 👉 **[Click Here to Reserve a Time on Saad Sayed's Calendar](${calendarLink})**
 
-*Prepared by LumiLore Technologies // Markham, Ontario // https://lumilore.ca*
+*Prepared by LumiLore Technologies // Markham, ON // (437) 848-7066 // info@lumilore.ca // https://www.lumilore.ca*
 `;
   }
 

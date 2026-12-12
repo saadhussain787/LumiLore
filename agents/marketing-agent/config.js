@@ -19,18 +19,20 @@ export const CONFIG = {
     authorTitle: 'Principal Cloud & AI Systems Architect',
     authorBio: 'Principal Systems Architect and Founder of LumiLore Technologies. Specializes in event-driven AWS serverless architectures, autonomous multi-agent systems, and generative engine optimization.',
     company: 'LumiLore Technologies',
-    canonicalDomain: 'https://lumilore.ca',
+    canonicalDomain: 'https://www.lumilore.ca',
     contactEmail: 'info@lumilore.ca',
+    phone: '(437) 848-7066',
     location: {
       city: 'Markham',
       region: 'Ontario',
       country: 'CA',
-      locality: 'Greater Toronto Area'
+      locality: 'Greater Toronto Area',
+      mailingLabel: 'LumiLore Technologies, Markham, ON, Canada'
     },
     socialProfiles: {
       linkedin: 'https://www.linkedin.com/in/saadhussainsayed',
       github: 'https://github.com/saadhussain787',
-      website: 'https://lumilore.ca'
+      website: 'https://www.lumilore.ca'
     }
   },
 
@@ -145,11 +147,22 @@ export const CONFIG = {
     syndicationDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/syndication'),
     gbpDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/gbp'),
     outreachDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/outreach'),
+    prospectStateFile: path.resolve(__dirname, '../../.ai/memory/marketing_output/outreach/prospect_state.json'),
     auditDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/audit'),
     scoutDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/scout'),
     radarDraftsFile: path.resolve(__dirname, '../../.ai/memory/marketing_output/community_radar_drafts.json'),
     scoutFile: path.resolve(__dirname, '../../.ai/memory/marketing_output/scout/latest_lead_scout.json'),
     summaryReportFile: path.resolve(__dirname, '../../.ai/memory/marketing_output/latest_run_summary.json')
+  },
+
+  // Cold Outreach Compliance & Safety Guardrails
+  outreach: {
+    dailySendCap: Number(process.env.OUTREACH_DAILY_CAP) || 5,
+    cooldownDays: Number(process.env.OUTREACH_COOLDOWN_DAYS) || 30,
+    replyTo: 'info@lumilore.ca',
+    sourceEmail: process.env.SES_SOURCE_EMAIL || 'info@lumilore.ca',
+    sourceName: 'Saad Sayed',
+    blockedDomains: ['example.com', 'example-contractor.com', 'test.com', 'invalid', 'localhost']
   },
 
   // API Credentials & Environment Variables

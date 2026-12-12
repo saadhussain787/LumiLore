@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-09T00:10:50.996Z",
-  "mode": "live",
+  "timestamp": "2026-12-12T03:56:38.102Z",
+  "mode": "dry-run",
   "founder": "Saad Sayed",
-  "canonicalDomain": "https://lumilore.ca",
+  "canonicalDomain": "https://www.lumilore.ca",
   "channels": {
     "linkedin": {
       "channel": "linkedin",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "totalGenerated": 3,
       "savedFiles": [
         {
           "id": "story-a-cto-cloud-waste",
           "title": "Story A: Cutting AWS Cloud Waste by 68%",
-          "fileName": "2026-12-09_01_story-a-cto-cloud-waste.md",
-          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_01_story-a-cto-cloud-waste.md",
+          "fileName": "2026-12-12_01_story-a-cto-cloud-waste.md",
+          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-12-12_01_story-a-cto-cloud-waste.md",
           "wordCount": 246,
           "characterCount": 1828
         },
         {
           "id": "story-b-trades-revenue-leak",
           "title": "Story B: The $295k/yr After-Hours Revenue Leak",
-          "fileName": "2026-12-09_02_story-b-trades-revenue-leak.md",
-          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_02_story-b-trades-revenue-leak.md",
+          "fileName": "2026-12-12_02_story-b-trades-revenue-leak.md",
+          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-12-12_02_story-b-trades-revenue-leak.md",
           "wordCount": 254,
           "characterCount": 1869
         },
         {
           "id": "story-c-serverless-vs-monolith",
           "title": "Story C: Why Event-Driven Serverless Defeats AI Wrappers",
-          "fileName": "2026-12-09_03_story-c-serverless-vs-monolith.md",
-          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/2026-12-09_03_story-c-serverless-vs-monolith.md",
+          "fileName": "2026-12-12_03_story-c-serverless-vs-monolith.md",
+          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\2026-12-12_03_story-c-serverless-vs-monolith.md",
           "wordCount": 260,
           "characterCount": 2061
         }
       ],
-      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/linkedin/latest_linkedin_batch.json",
+      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\linkedin\\latest_linkedin_batch.json",
       "posts": [
         {
           "id": "story-a-cto-cloud-waste",
@@ -110,28 +110,28 @@
     "twitter": {
       "channel": "twitter",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "totalThreads": 2,
       "totalTweets": 16,
       "savedFiles": [
         {
           "id": "thread-aws-cloud-waste",
           "title": "Cutting AWS Cloud Waste by 68%: Serverless Architecture Breakdown",
-          "mdFile": "2026-12-09_01_thread-aws-cloud-waste.md",
-          "jsonFile": "2026-12-09_01_thread-aws-cloud-waste.json",
-          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/twitter/2026-12-09_01_thread-aws-cloud-waste.md",
+          "mdFile": "2026-12-12_01_thread-aws-cloud-waste.md",
+          "jsonFile": "2026-12-12_01_thread-aws-cloud-waste.json",
+          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\twitter\\2026-12-12_01_thread-aws-cloud-waste.md",
           "totalTweets": 8
         },
         {
           "id": "thread-voice-dispatch-trades",
           "title": "Autonomous 24/7 Voice Dispatch for Mechanical Trades",
-          "mdFile": "2026-12-09_02_thread-voice-dispatch-trades.md",
-          "jsonFile": "2026-12-09_02_thread-voice-dispatch-trades.json",
-          "filePath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/twitter/2026-12-09_02_thread-voice-dispatch-trades.md",
+          "mdFile": "2026-12-12_02_thread-voice-dispatch-trades.md",
+          "jsonFile": "2026-12-12_02_thread-voice-dispatch-trades.json",
+          "filePath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\twitter\\2026-12-12_02_thread-voice-dispatch-trades.md",
           "totalTweets": 8
         }
       ],
-      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/twitter/latest_twitter_threads.json",
+      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\twitter\\latest_twitter_threads.json",
       "threads": [
         {
           "id": "thread-aws-cloud-waste",
@@ -252,11 +252,11 @@
     "radar": {
       "channel": "radar",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "scannedCount": 8,
       "highIntentCount": 8,
       "draftedCount": 8,
-      "savedDraftsPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/community_radar_drafts.json",
+      "savedDraftsPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\community_radar_drafts.json",
       "drafts": [
         {
           "inquiryId": "aws-query-001",
@@ -276,7 +276,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.011Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Running 24/7 over-provisioned EC2 clusters to survive 2-hour daily traffic spikes is the #1 cloud waste driver we see in enterprise audits.\n\nIf your overnight utilization is under 10%, you are paying full price for idle compute. Here is how we tackled this:\n\n1. Lambda on ARM64 Graviton3: Cold starts are under 180ms for modern Node/Python runtimes. Compute is billed to the millisecond. When traffic drops to zero overnight, your compute bill is literally $0.00.\n2. CloudFront Edge Caching: Route public GET requests through CloudFront with Brotli compression. That drops TTFB to sub-150ms and shields your backend from redundant executions.\n3. Event-Driven Queues: Use EventBridge or SQS to process heavy workloads asynchronously so your API returns an instant 202 without blocking client connections.\n\nIn our last client migration, this exact topology cut net monthly AWS spend by 68% while sustaining sub-150ms edge responsiveness.\n\nWe wrote up the complete architectural teardown with CloudFormation templates here:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHappy to answer any specific questions on your ALB or migration path!"
         },
         {
@@ -296,7 +296,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.011Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "You are 100% right about human answering services. They charge $3,500–$5,000/month, put callers on hold, and worst of all: they lack mechanical triage acumen. They will wake up your on-call tech at 3 AM for a routine quote inquiry, while a real commercial boiler emergency hangs up and calls your competitor.\n\nIn Ontario, an average emergency ticket is $1,500+. Missing just 3 calls a week is roughly $295k in lost revenue per year.\n\nHere is the architecture we deployed to fix this for mechanical contractors:\n1. Sub-800ms Voice Telephony: Using Amazon Connect SIP trunks streaming over full-duplex WebSockets directly to an acoustic model. It answers on Ring 1.\n2. Semantic Emergency Triage: The agent actually understands the difference between a furnace pilot blowout and a filter change.\n3. Live CRM Injection: It extracts the caller address, validates it against municipal GIS records, and writes the ticket directly into ServiceTitan / Jobber via REST API.\n4. On-Call Tech Alert: The tech only gets paged if it meets the verified emergency criteria, complete with an audio recording and structured transcript.\n\nZero hold times and zero dropped calls.\n\nWe documented the entire telephony pipeline and field results here for reference:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/\n\nDefinitely worth exploring before you renew another year of call center fees."
         },
         {
@@ -316,7 +316,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.011Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Running 24/7 over-provisioned EC2 clusters to survive 2-hour daily traffic spikes is the #1 cloud waste driver we see in enterprise audits.\n\nIf your overnight utilization is under 10%, you are paying full price for idle compute. Here is how we tackled this:\n\n1. Lambda on ARM64 Graviton3: Cold starts are under 180ms for modern Node/Python runtimes. Compute is billed to the millisecond. When traffic drops to zero overnight, your compute bill is literally $0.00.\n2. CloudFront Edge Caching: Route public GET requests through CloudFront with Brotli compression. That drops TTFB to sub-150ms and shields your backend from redundant executions.\n3. Event-Driven Queues: Use EventBridge or SQS to process heavy workloads asynchronously so your API returns an instant 202 without blocking client connections.\n\nIn our last client migration, this exact topology cut net monthly AWS spend by 68% while sustaining sub-150ms edge responsiveness.\n\nWe wrote up the complete architectural teardown with CloudFormation templates here:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHappy to answer any specific questions on your ALB or migration path!"
         },
         {
@@ -335,7 +335,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.011Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         },
         {
@@ -354,7 +354,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.012Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         },
         {
@@ -373,7 +373,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.012Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Running into RDS connection pool exhaustion under spiky traffic is a very common failure mode with relational databases.\n\nHere is what we found in our production migrations:\n1. Connection Overhead: Each Postgres connection consumes ~5-10MB RAM. Under sudden 1,000+ concurrency spikes, your database is spending more CPU managing TLS handshakes and connection pools than executing queries.\n2. The DynamoDB Fix: Single-table design (PK=ENTITY#id, SK=METADATA#timestamp) completely removes connection pools because requests are stateless HTTP HTTPS calls to AWS managed endpoints.\n3. Latency: P95 read/write latency drops to single-digit milliseconds (under 8ms).\n\nIf you are evaluating the switch, start by mapping out your access patterns first. DynamoDB requires designing for access patterns rather than relational normalization.\n\nWe published our complete single-table schema and benchmark latency results here if you want to inspect the architecture:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHope that helps point you in the right direction!"
         },
         {
@@ -391,7 +391,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.012Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         },
         {
@@ -408,7 +408,7 @@
           "authorPersona": "Saad Sayed (Principal Cloud & AI Systems Architect)",
           "citationUrl": "https://lumilore.ca/products/autonomous-booking/",
           "status": "draft_pending_human_review",
-          "generatedAt": "2026-12-09T00:10:51.012Z",
+          "generatedAt": "2026-12-12T03:56:38.122Z",
           "suggestedReply": "Hey! Transitioning from manual phone intake to automated voice and calendar dispatch is one of the highest-ROI moves a small business can make.\n\nThe key things you need to ensure before deploying:\n1. Sub-Second Latency: If the caller hears more than 800ms of silence, they assume it's a broken robot and hang up.\n2. Real-Time Anti-Double-Booking: The system must query your calendar's freebusy API live and enforce a 15-minute buffer so meetings never collide.\n3. Natural Triage: It should qualify what the caller needs before scheduling, so you only take high-value consultations.\n\nWe built an autonomous system that handles this with zero SaaS subscription fees (runs serverless on AWS). You can see the architecture and test how the availability slots work here:\nhttps://lumilore.ca/products/autonomous-booking/\n\nGood luck with the transition!"
         }
       ]
@@ -416,13 +416,13 @@
     "syndication": {
       "channel": "syndication",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "totalArticles": 5,
       "devtoCount": 5,
       "mediumCount": 5,
       "manifest": {
-        "timestamp": "2026-12-09T00:10:51.018Z",
-        "mode": "LIVE-PUBLISHED",
+        "timestamp": "2026-12-12T03:56:38.144Z",
+        "mode": "DRY-RUN (SIMULATION)",
         "totalArticles": 5,
         "platforms": [
           "devto",
@@ -433,56 +433,56 @@
             "success": true,
             "platform": "devto",
             "slug": "autonomous-247-ai-voice-dispatch-mechanical-trades",
-            "title": "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
-            "mode": "offline-saved",
+            "title": "24/7 AI Voice Dispatch for Trades | Architecture",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-            "reason": "No DEVTO_API_KEY provided; saved to disk"
+            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "devto",
             "slug": "cutting-aws-cloud-waste-serverless-architecture",
             "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
-            "mode": "offline-saved",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_cutting-aws-cloud-waste-serverless-architecture.md",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_cutting-aws-cloud-waste-serverless-architecture.md",
-            "reason": "No DEVTO_API_KEY provided; saved to disk"
+            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_cutting-aws-cloud-waste-serverless-architecture.md",
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_cutting-aws-cloud-waste-serverless-architecture.md",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "devto",
             "slug": "generative-engine-optimization-enterprise-guide",
-            "title": "GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search",
-            "mode": "offline-saved",
+            "title": "GEO Guide (2026): Rank in ChatGPT & Perplexity",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
-            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_generative-engine-optimization-enterprise-guide.md",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_generative-engine-optimization-enterprise-guide.md",
-            "reason": "No DEVTO_API_KEY provided; saved to disk"
+            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_generative-engine-optimization-enterprise-guide.md",
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_generative-engine-optimization-enterprise-guide.md",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "devto",
             "slug": "gta-trades-stop-losing-after-hours-emergency-calls",
-            "title": "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM",
-            "mode": "offline-saved",
+            "title": "How GTA Trades Capture $500+ After-Hours Calls",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
-            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
-            "reason": "No DEVTO_API_KEY provided; saved to disk"
+            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_gta-trades-stop-losing-after-hours-emergency-calls.md",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "devto",
             "slug": "index",
-            "title": "LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides",
-            "mode": "offline-saved",
+            "title": "LumiLore Insights | Cloud, AI Swarms & GEO Guides",
+            "mode": "dry-run",
             "canonicalUrl": "https://lumilore.ca/insights/index/",
-            "savedPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_index.md",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/devto_index.md",
-            "reason": "No DEVTO_API_KEY provided; saved to disk"
+            "savedPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_index.md",
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\devto_index.md",
+            "reason": "Executed in dry-run mode"
           }
         ],
         "medium": [
@@ -490,61 +490,61 @@
             "success": true,
             "platform": "medium",
             "slug": "autonomous-247-ai-voice-dispatch-mechanical-trades",
-            "title": "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage",
-            "mode": "offline-saved",
+            "title": "24/7 AI Voice Dispatch for Trades | Architecture",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
             "publishStatus": "draft",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
-            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_autonomous-247-ai-voice-dispatch-mechanical-trades.json",
-            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_autonomous-247-ai-voice-dispatch-mechanical-trades.md",
+            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_autonomous-247-ai-voice-dispatch-mechanical-trades.json",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "medium",
             "slug": "cutting-aws-cloud-waste-serverless-architecture",
             "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
-            "mode": "offline-saved",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
             "publishStatus": "draft",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_cutting-aws-cloud-waste-serverless-architecture.md",
-            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_cutting-aws-cloud-waste-serverless-architecture.json",
-            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_cutting-aws-cloud-waste-serverless-architecture.md",
+            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_cutting-aws-cloud-waste-serverless-architecture.json",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "medium",
             "slug": "generative-engine-optimization-enterprise-guide",
-            "title": "GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search",
-            "mode": "offline-saved",
+            "title": "GEO Guide (2026): Rank in ChatGPT & Perplexity",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
             "publishStatus": "draft",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_generative-engine-optimization-enterprise-guide.md",
-            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_generative-engine-optimization-enterprise-guide.json",
-            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_generative-engine-optimization-enterprise-guide.md",
+            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_generative-engine-optimization-enterprise-guide.json",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "medium",
             "slug": "gta-trades-stop-losing-after-hours-emergency-calls",
-            "title": "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM",
-            "mode": "offline-saved",
+            "title": "How GTA Trades Capture $500+ After-Hours Calls",
+            "mode": "dry-run",
             "canonicalUrl": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
             "publishStatus": "draft",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_gta-trades-stop-losing-after-hours-emergency-calls.md",
-            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_gta-trades-stop-losing-after-hours-emergency-calls.json",
-            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_gta-trades-stop-losing-after-hours-emergency-calls.md",
+            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_gta-trades-stop-losing-after-hours-emergency-calls.json",
+            "reason": "Executed in dry-run mode"
           },
           {
             "success": true,
             "platform": "medium",
             "slug": "index",
-            "title": "LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides",
-            "mode": "offline-saved",
+            "title": "LumiLore Insights | Cloud, AI Swarms & GEO Guides",
+            "mode": "dry-run",
             "canonicalUrl": "https://lumilore.ca/insights/index/",
             "publishStatus": "draft",
-            "savedMdPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_index.md",
-            "savedJsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/syndication/medium_index.json",
-            "reason": "No MEDIUM_INTEGRATION_TOKEN provided; saved to disk"
+            "savedMdPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_index.md",
+            "savedJsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\syndication\\medium_index.json",
+            "reason": "Executed in dry-run mode"
           }
         ]
       }
@@ -552,14 +552,14 @@
     "gbp": {
       "channel": "gbp",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "totalPosts": 4,
-      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/latest_gbp_batch.json",
+      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\latest_gbp_batch.json",
       "savedFiles": [
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/01_gbp-trades-after_hours_recovery-on.md",
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/02_gbp-corporate-aws_finops_cut-on.md",
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/03_gbp-trades-voice_receptionist_missed_calls-on.md",
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/gbp/04_gbp-corporate-speed_jamstack_modernization-on.md"
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\01_gbp-trades-after_hours_recovery-on.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\02_gbp-corporate-aws_finops_cut-on.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\03_gbp-trades-voice_receptionist_missed_calls-on.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\gbp\\04_gbp-corporate-speed_jamstack_modernization-on.md"
       ],
       "posts": [
         {
@@ -707,200 +707,284 @@
     "outreach": {
       "channel": "outreach",
       "success": true,
-      "dryRun": false,
-      "totalSequences": 4,
-      "manifestPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/latest_outreach_batch.json",
+      "dryRun": true,
+      "dailyCap": 5,
+      "sentTodayCount": 0,
+      "emailed": [],
+      "skipped": [
+        {
+          "company": "ED Plumbing",
+          "email": "info@edplumbing.ca",
+          "domain": "edplumbing.ca",
+          "pitch": "geo_booking_web",
+          "reason": "status_sent"
+        }
+      ],
+      "queued": [
+        {
+          "company": "JTL Electric Ltd.",
+          "email": "info@jtlelectric.ca",
+          "domain": "jtlelectric.ca",
+          "pitch": "geo_booking_web",
+          "subject": "quick question about JTL Electric Ltd.'s website",
+          "reason": "dry_run_ready_to_send"
+        },
+        {
+          "company": "Max Trust Plumbing",
+          "email": "info@maxtrust.ca",
+          "domain": "maxtrust.ca",
+          "pitch": "geo_booking_web",
+          "subject": "quick question about Max Trust Plumbing's website",
+          "reason": "dry_run_ready_to_send"
+        },
+        {
+          "company": "Access Plumbing Services Inc.",
+          "email": "info@access-plumbing.ca",
+          "domain": "access-plumbing.ca",
+          "pitch": "geo_booking_web",
+          "subject": "quick question about Access Plumbing Services Inc.'s website",
+          "reason": "dry_run_ready_to_send"
+        },
+        {
+          "company": "Dima Plumbing",
+          "email": "dimaplumbing@gmail.com",
+          "domain": "dimaplumbing.com",
+          "pitch": "geo_booking_web",
+          "subject": "quick question about Dima Plumbing's website",
+          "reason": "dry_run_ready_to_send"
+        },
+        {
+          "company": "Rooter Brothers Drains & Plumbing",
+          "email": "rooterbrothersgta@gmail.com",
+          "domain": "rooterbrothers.ca",
+          "pitch": "voice_dispatch",
+          "subject": "quick question about Rooter Brothers Drains & Plumbing's after-hours calls",
+          "reason": "dry_run_ready_to_send"
+        }
+      ],
+      "stateFile": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\prospect_state.json",
+      "totalSequences": 5,
+      "manifestPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\latest_outreach_batch.json",
       "savedFiles": [
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/01_outreach_trades_apex_mechanical_contractors.md",
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/02_outreach_corporate_dataflow_systems.md",
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/03_outreach_trades_superior_plumbing_heating.md",
-        "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/outreach/04_outreach_corporate_kinetix_media_cloud.md"
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\01_outreach_geo_booking_web_jtl_electric_ltd_.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\02_outreach_geo_booking_web_max_trust_plumbing.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\03_outreach_geo_booking_web_access_plumbing_services_inc_.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\04_outreach_geo_booking_web_dima_plumbing.md",
+        "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\outreach\\05_outreach_voice_dispatch_rooter_brothers_drains_plumbing.md"
       ],
       "sequences": [
         {
-          "company": "Apex Mechanical Contractors",
+          "company": "JTL Electric Ltd.",
+          "pitch": "geo_booking_web",
           "industry": "trades",
-          "targetName": "Dave Miller",
-          "targetTitle": "VP of Field Operations",
-          "bottleneck": "after-hours emergency calls going to voicemail",
+          "targetName": "Team",
           "stages": [
             {
               "stage": 1,
-              "name": "The Pain Point Hook",
+              "name": "Local Intro & Quick Wins",
               "subjectLineCandidates": [
-                "quick question regarding Apex Mechanical Contractors's after-hours dispatch",
-                "missed emergency calls at Apex Mechanical Contractors ($1,500/call leak)",
-                "Dave Miller - after-hours call triage for Apex Mechanical Contractors"
+                "quick question about JTL Electric Ltd.'s website",
+                "JTL Electric Ltd. online booking",
+                "quick note from Markham"
               ],
-              "selectedSubject": "quick question regarding Apex Mechanical Contractors's after-hours dispatch",
-              "body": "Hi Dave Miller,\n\nMost commercial HVAC and mechanical contractors lose between $180,000 and $295,750 per year not from poor field work, but simply because emergency calls between 5:00 PM and 7:00 AM hit voicemail or a slow third-party answering service.\n\nWhen a facilities manager has a burst boiler or chilled water leak, they don't wait for a callback—they dial the next contractor on Google.\n\nWe built an autonomous AI voice dispatch receptionist specifically for mechanical fleet contractors that answers on the 1st ring, triages emergency severity in sub-800ms natural conversational audio, and books the technician directly into ServiceTitan or Jobber.\n\nAre you currently relying on an on-call tech or a call center to field after-hours calls at Apex Mechanical Contractors?\n\nBest regards,\n\nSaad Sayed\nPrincipal Systems Architect | LumiLore Technologies\nDirect: 437-786-5864 | https://lumilore.ca"
+              "selectedSubject": "quick question about JTL Electric Ltd.'s website",
+              "body": "Hi Team,\n\nI'm Saad, I run a small web and automation shop here in Markham. I was looking at JTL Electric Ltd.'s website earlier and noticed it took over 3 seconds to load and is missing Google/AI search tags and an online booking link.\n\nWe also help local electrical companies show up better when people search Google or ask ChatGPT for a reliable shop in Scarborough.\n\nHappy to send over a quick 2-minute breakdown of what I spotted on your site—no strings attached. Want me to send it over?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             },
             {
               "stage": 2,
-              "name": "The 2-Minute Architecture Proof",
+              "name": "Follow-Up (2-Min Breakdown)",
               "delayDays": 3,
-              "selectedSubject": "Re: quick question regarding Apex Mechanical Contractors's after-hours dispatch",
-              "caseStudyLink": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-              "body": "Hi Dave Miller,\n\nFollowing up on my note from earlier this week.\n\nWhen contractors look at automated dispatch, the primary objection is usually: *\"Will this sound like a robotic IVR tree that infuriates our commercial customers?\"*\n\nWe published the verified architecture and latency logs here:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/\n\nThe key distinction:\n1. Sub-800ms conversational turn-around (faster than human call centers).\n2. Direct CRM dispatch logic: validates caller address, verifies service agreement status, and pages only the designated on-call tech for true emergencies.\n3. Zero dropped calls during seasonal weather spikes.\n\nWould you be open to a 2-minute audio demo of the agent handling an emergency commercial pipe freeze scenario?\n\nBest,\n\nSaad Sayed\nLumiLore Technologies"
+              "selectedSubject": "Re: quick question about JTL Electric Ltd.'s website",
+              "body": "Hi Team,\n\nJust bumping this up in case it got buried during the week.\n\nNo sales pitch—if you're curious, I can send over a 1-page look at how JTL Electric Ltd. is showing up on mobile and local Google/AI search right now, plus how an instant booking calendar could sit right on your homepage.\n\nWorth a look?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             },
             {
               "stage": 3,
-              "name": "The 1-Click Calendar Reservation",
+              "name": "Closing the Loop",
               "delayDays": 4,
-              "selectedSubject": "Apex Mechanical Contractors's after-hours call audit (closing the loop)",
-              "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Apex%20Mechanical%20Contractors",
-              "body": "Hi Dave Miller,\n\nI know you're busy running operations at Apex Mechanical Contractors, so I'll be brief.\n\nIf your after-hours answering setup is already capturing 100% of emergency revenue, feel free to disregard this.\n\nIf you'd like to test your numbers against our Ontario mechanical fleet benchmark, you can reserve a 15-minute diagnostic call directly on my calendar here:\nhttps://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Apex%20Mechanical%20Contractors\n\nNo sales pitch—just a 1-page breakdown of how much revenue Apex Mechanical Contractors is potentially leaving on the table after 5:00 PM and how to capture it autonomously.\n\nCheers,\n\nSaad Sayed\nPrincipal Systems Architect | LumiLore Technologies\nhttps://lumilore.ca"
+              "selectedSubject": "closing the loop — JTL Electric Ltd.",
+              "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=JTL%20Electric%20Ltd.",
+              "body": "Hi Team,\n\nI know things get busy out in the field, so this is my last note.\n\nIf you ever want a hand speeding up your site or letting customers book online directly, my calendar is always open here:\nhttps://www.lumilore.ca/contact/?service=web-modernization&prospect=JTL%20Electric%20Ltd.\n\nWishing you and the team a great week.\n\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             }
           ],
           "linkedInDM": {
             "platform": "LinkedIn DM",
-            "characterCount": 260,
-            "text": "Hi Dave Miller — saw your work leading operations at Apex Mechanical Contractors. Curious: how are you currently handling emergency after-hours dispatch? We built an AI voice agent for mechanical contractors answering on the 1st ring with direct ServiceTitan sync. Worth a 2-min demo?"
+            "characterCount": 220,
+            "text": "Hey Team — I'm Saad, based here in Markham. Took a quick look at JTL Electric Ltd.'s site and spotted a couple of easy wins for mobile speed and online booking. Happy to share the 2-minute notes if you're open to it."
           },
-          "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Apex%20Mechanical%20Contractors",
-          "caseStudyLink": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+          "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=JTL%20Electric%20Ltd."
         },
         {
-          "company": "DataFlow Systems",
-          "industry": "corporate",
-          "targetName": "Sarah Chen",
-          "targetTitle": "VP of Engineering",
-          "bottleneck": "over-provisioned EC2 clusters and high monthly AWS bills",
-          "stages": [
-            {
-              "stage": 1,
-              "name": "The Pain Point Hook",
-              "subjectLineCandidates": [
-                "cutting DataFlow Systems's AWS compute waste by 50%+",
-                "serverless migration & idle cloud costs at DataFlow Systems",
-                "Sarah Chen - quick architecture question for DataFlow Systems"
-              ],
-              "selectedSubject": "cutting DataFlow Systems's AWS compute waste by 50%+",
-              "body": "Hi Sarah Chen,\n\nMost cloud infrastructure budgets we audit carry 40% to 68% in pure idle waste—usually over-provisioned EC2 instances, RDS connection exhaustion, and bloated container clusters provisioned for peak traffic that only occurs 5% of the time.\n\nWe recently published an engineering case study detailing how we slashed monthly cloud infrastructure spend by 68% while dropping edge latency to sub-150ms globally:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nThe stack: ARM64 Graviton3 Lambda, DynamoDB on-demand single-table design, and CloudFront edge caching.\n\nAre you actively looking to reduce infrastructure overhead or modernize legacy services at DataFlow Systems this quarter?\n\nBest regards,\n\nSaad Sayed\nPrincipal Cloud & Systems Architect | LumiLore Technologies\nhttps://lumilore.ca"
-            },
-            {
-              "stage": 2,
-              "name": "The 2-Minute Architecture Proof",
-              "delayDays": 3,
-              "selectedSubject": "Re: cutting DataFlow Systems's AWS compute waste by 50%+",
-              "caseStudyLink": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-              "body": "Hi Sarah Chen,\n\nFollowing up on my note regarding DataFlow Systems's cloud architecture.\n\nA quick technical detail on why the 68% reduction worked without sacrificing reliability:\n- Zero idle billing: We eliminated provisioned compute instances for asynchronous tasks and migrated to event-driven EventBridge pipes.\n- Sub-150ms TTFB: Replaced monolithic backend routing with localized edge responses.\n- Single-digit millisecond queries: Eliminated SQL connection contention via DynamoDB inverted GSI indexes.\n\nIf you have a 1-page architectural diagram or a top-level AWS cost breakdown you'd like a second pair of eyes on, I'd be glad to share our diagnostic findings.\n\nBest,\n\nSaad Sayed\nPrincipal Systems Architect | LumiLore Technologies"
-            },
-            {
-              "stage": 3,
-              "name": "The 1-Click Calendar Reservation",
-              "delayDays": 4,
-              "selectedSubject": "DataFlow Systems's cloud architecture review (closing the loop)",
-              "calendarLink": "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=DataFlow%20Systems",
-              "body": "Hi Sarah Chen,\n\nUnderstood you're focused on engineering delivery at DataFlow Systems.\n\nIf cloud optimization isn't an active priority right now, no problem at all.\n\nIf you'd like a confidential 20-minute architecture review to identify where DataFlow Systems's highest compute leaks are, feel free to pick a time directly on my calendar here:\nhttps://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=DataFlow%20Systems\n\nNo sales pitch—just a direct peer review between systems engineers.\n\nRegards,\n\nSaad Sayed\nPrincipal Cloud & Systems Architect | LumiLore Technologies\nhttps://lumilore.ca"
-            }
-          ],
-          "linkedInDM": {
-            "platform": "LinkedIn DM",
-            "characterCount": 275,
-            "text": "Hi Sarah Chen — loved your team's engineering updates at DataFlow Systems. Question: is reducing AWS compute waste or sub-150ms edge latency on your roadmap? We just open-sourced our blueprint cutting cloud spend by 68% via ARM64 serverless. Would love to swap notes if relevant!"
-          },
-          "calendarLink": "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=DataFlow%20Systems",
-          "caseStudyLink": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
-        },
-        {
-          "company": "Superior Plumbing & Heating",
+          "company": "Max Trust Plumbing",
+          "pitch": "geo_booking_web",
           "industry": "trades",
-          "targetName": "Mark Robertson",
-          "targetTitle": "Managing Partner",
-          "bottleneck": "dropped calls during peak technician on-call shifts",
+          "targetName": "Team",
           "stages": [
             {
               "stage": 1,
-              "name": "The Pain Point Hook",
+              "name": "Local Intro & Quick Wins",
               "subjectLineCandidates": [
-                "quick question regarding Superior Plumbing & Heating's after-hours dispatch",
-                "missed emergency calls at Superior Plumbing & Heating ($1,500/call leak)",
-                "Mark Robertson - after-hours call triage for Superior Plumbing & Heating"
+                "quick question about Max Trust Plumbing's website",
+                "Max Trust Plumbing online booking",
+                "quick note from Markham"
               ],
-              "selectedSubject": "quick question regarding Superior Plumbing & Heating's after-hours dispatch",
-              "body": "Hi Mark Robertson,\n\nMost commercial HVAC and mechanical contractors lose between $180,000 and $295,750 per year not from poor field work, but simply because emergency calls between 5:00 PM and 7:00 AM hit voicemail or a slow third-party answering service.\n\nWhen a facilities manager has a burst boiler or chilled water leak, they don't wait for a callback—they dial the next contractor on Google.\n\nWe built an autonomous AI voice dispatch receptionist specifically for mechanical fleet contractors that answers on the 1st ring, triages emergency severity in sub-800ms natural conversational audio, and books the technician directly into ServiceTitan or Jobber.\n\nAre you currently relying on an on-call tech or a call center to field after-hours calls at Superior Plumbing & Heating?\n\nBest regards,\n\nSaad Sayed\nPrincipal Systems Architect | LumiLore Technologies\nDirect: 437-786-5864 | https://lumilore.ca"
+              "selectedSubject": "quick question about Max Trust Plumbing's website",
+              "body": "Hi Team,\n\nI'm Saad, I run a small web and automation shop here in Markham. I was looking at Max Trust Plumbing's website earlier and noticed it took around 2.4 seconds to load and is missing Google/AI search tags and an online booking link.\n\nWe also help local plumbing companies show up better when people search Google or ask ChatGPT for a reliable shop in Markham.\n\nHappy to send over a quick 2-minute breakdown of what I spotted on your site—no strings attached. Want me to send it over?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             },
             {
               "stage": 2,
-              "name": "The 2-Minute Architecture Proof",
+              "name": "Follow-Up (2-Min Breakdown)",
               "delayDays": 3,
-              "selectedSubject": "Re: quick question regarding Superior Plumbing & Heating's after-hours dispatch",
-              "caseStudyLink": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-              "body": "Hi Mark Robertson,\n\nFollowing up on my note from earlier this week.\n\nWhen contractors look at automated dispatch, the primary objection is usually: *\"Will this sound like a robotic IVR tree that infuriates our commercial customers?\"*\n\nWe published the verified architecture and latency logs here:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/\n\nThe key distinction:\n1. Sub-800ms conversational turn-around (faster than human call centers).\n2. Direct CRM dispatch logic: validates caller address, verifies service agreement status, and pages only the designated on-call tech for true emergencies.\n3. Zero dropped calls during seasonal weather spikes.\n\nWould you be open to a 2-minute audio demo of the agent handling an emergency commercial pipe freeze scenario?\n\nBest,\n\nSaad Sayed\nLumiLore Technologies"
+              "selectedSubject": "Re: quick question about Max Trust Plumbing's website",
+              "body": "Hi Team,\n\nJust bumping this up in case it got buried during the week.\n\nNo sales pitch—if you're curious, I can send over a 1-page look at how Max Trust Plumbing is showing up on mobile and local Google/AI search right now, plus how an instant booking calendar could sit right on your homepage.\n\nWorth a look?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             },
             {
               "stage": 3,
-              "name": "The 1-Click Calendar Reservation",
+              "name": "Closing the Loop",
               "delayDays": 4,
-              "selectedSubject": "Superior Plumbing & Heating's after-hours call audit (closing the loop)",
-              "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Superior%20Plumbing%20%26%20Heating",
-              "body": "Hi Mark Robertson,\n\nI know you're busy running operations at Superior Plumbing & Heating, so I'll be brief.\n\nIf your after-hours answering setup is already capturing 100% of emergency revenue, feel free to disregard this.\n\nIf you'd like to test your numbers against our Ontario mechanical fleet benchmark, you can reserve a 15-minute diagnostic call directly on my calendar here:\nhttps://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Superior%20Plumbing%20%26%20Heating\n\nNo sales pitch—just a 1-page breakdown of how much revenue Superior Plumbing & Heating is potentially leaving on the table after 5:00 PM and how to capture it autonomously.\n\nCheers,\n\nSaad Sayed\nPrincipal Systems Architect | LumiLore Technologies\nhttps://lumilore.ca"
+              "selectedSubject": "closing the loop — Max Trust Plumbing",
+              "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Max%20Trust%20Plumbing",
+              "body": "Hi Team,\n\nI know things get busy out in the field, so this is my last note.\n\nIf you ever want a hand speeding up your site or letting customers book online directly, my calendar is always open here:\nhttps://www.lumilore.ca/contact/?service=web-modernization&prospect=Max%20Trust%20Plumbing\n\nWishing you and the team a great week.\n\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             }
           ],
           "linkedInDM": {
             "platform": "LinkedIn DM",
-            "characterCount": 260,
-            "text": "Hi Mark Robertson — saw your work leading operations at Superior Plumbing & Heating. Curious: how are you currently handling emergency after-hours dispatch? We built an AI voice agent for mechanical contractors answering on the 1st ring with direct ServiceTitan sync. Worth a 2-min demo?"
+            "characterCount": 220,
+            "text": "Hey Team — I'm Saad, based here in Markham. Took a quick look at Max Trust Plumbing's site and spotted a couple of easy wins for mobile speed and online booking. Happy to share the 2-minute notes if you're open to it."
           },
-          "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Superior%20Plumbing%20%26%20Heating",
-          "caseStudyLink": "https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+          "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Max%20Trust%20Plumbing"
         },
         {
-          "company": "Kinetix Media Cloud",
-          "industry": "corporate",
-          "targetName": "Alex Mercer",
-          "targetTitle": "Head of Infrastructure",
-          "bottleneck": "3.4s slow WordPress TTFB and legacy server hosting",
+          "company": "Access Plumbing Services Inc.",
+          "pitch": "geo_booking_web",
+          "industry": "trades",
+          "targetName": "Team",
           "stages": [
             {
               "stage": 1,
-              "name": "The Pain Point Hook",
+              "name": "Local Intro & Quick Wins",
               "subjectLineCandidates": [
-                "cutting Kinetix Media Cloud's AWS compute waste by 50%+",
-                "serverless migration & idle cloud costs at Kinetix Media Cloud",
-                "Alex Mercer - quick architecture question for Kinetix Media Cloud"
+                "quick question about Access Plumbing Services Inc.'s website",
+                "Access Plumbing Services Inc. online booking",
+                "quick note from Markham"
               ],
-              "selectedSubject": "cutting Kinetix Media Cloud's AWS compute waste by 50%+",
-              "body": "Hi Alex Mercer,\n\nMost cloud infrastructure budgets we audit carry 40% to 68% in pure idle waste—usually over-provisioned EC2 instances, RDS connection exhaustion, and bloated container clusters provisioned for peak traffic that only occurs 5% of the time.\n\nWe recently published an engineering case study detailing how we slashed monthly cloud infrastructure spend by 68% while dropping edge latency to sub-150ms globally:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nThe stack: ARM64 Graviton3 Lambda, DynamoDB on-demand single-table design, and CloudFront edge caching.\n\nAre you actively looking to reduce infrastructure overhead or modernize legacy services at Kinetix Media Cloud this quarter?\n\nBest regards,\n\nSaad Sayed\nPrincipal Cloud & Systems Architect | LumiLore Technologies\nhttps://lumilore.ca"
+              "selectedSubject": "quick question about Access Plumbing Services Inc.'s website",
+              "body": "Hi Team,\n\nI'm Saad, I run a small web and automation shop here in Markham. I was looking at Access Plumbing Services Inc.'s website earlier and noticed it is missing Google/AI search tags, a page summary for Google, and an online booking link.\n\nWe also help local plumbing companies show up better when people search Google or ask ChatGPT for a reliable shop in Markham.\n\nHappy to send over a quick 2-minute breakdown of what I spotted on your site—no strings attached. Want me to send it over?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             },
             {
               "stage": 2,
-              "name": "The 2-Minute Architecture Proof",
+              "name": "Follow-Up (2-Min Breakdown)",
               "delayDays": 3,
-              "selectedSubject": "Re: cutting Kinetix Media Cloud's AWS compute waste by 50%+",
-              "caseStudyLink": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-              "body": "Hi Alex Mercer,\n\nFollowing up on my note regarding Kinetix Media Cloud's cloud architecture.\n\nA quick technical detail on why the 68% reduction worked without sacrificing reliability:\n- Zero idle billing: We eliminated provisioned compute instances for asynchronous tasks and migrated to event-driven EventBridge pipes.\n- Sub-150ms TTFB: Replaced monolithic backend routing with localized edge responses.\n- Single-digit millisecond queries: Eliminated SQL connection contention via DynamoDB inverted GSI indexes.\n\nIf you have a 1-page architectural diagram or a top-level AWS cost breakdown you'd like a second pair of eyes on, I'd be glad to share our diagnostic findings.\n\nBest,\n\nSaad Sayed\nPrincipal Systems Architect | LumiLore Technologies"
+              "selectedSubject": "Re: quick question about Access Plumbing Services Inc.'s website",
+              "body": "Hi Team,\n\nJust bumping this up in case it got buried during the week.\n\nNo sales pitch—if you're curious, I can send over a 1-page look at how Access Plumbing Services Inc. is showing up on mobile and local Google/AI search right now, plus how an instant booking calendar could sit right on your homepage.\n\nWorth a look?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             },
             {
               "stage": 3,
-              "name": "The 1-Click Calendar Reservation",
+              "name": "Closing the Loop",
               "delayDays": 4,
-              "selectedSubject": "Kinetix Media Cloud's cloud architecture review (closing the loop)",
-              "calendarLink": "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=Kinetix%20Media%20Cloud",
-              "body": "Hi Alex Mercer,\n\nUnderstood you're focused on engineering delivery at Kinetix Media Cloud.\n\nIf cloud optimization isn't an active priority right now, no problem at all.\n\nIf you'd like a confidential 20-minute architecture review to identify where Kinetix Media Cloud's highest compute leaks are, feel free to pick a time directly on my calendar here:\nhttps://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=Kinetix%20Media%20Cloud\n\nNo sales pitch—just a direct peer review between systems engineers.\n\nRegards,\n\nSaad Sayed\nPrincipal Cloud & Systems Architect | LumiLore Technologies\nhttps://lumilore.ca"
+              "selectedSubject": "closing the loop — Access Plumbing Services Inc.",
+              "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Access%20Plumbing%20Services%20Inc.",
+              "body": "Hi Team,\n\nI know things get busy out in the field, so this is my last note.\n\nIf you ever want a hand speeding up your site or letting customers book online directly, my calendar is always open here:\nhttps://www.lumilore.ca/contact/?service=web-modernization&prospect=Access%20Plumbing%20Services%20Inc.\n\nWishing you and the team a great week.\n\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
             }
           ],
           "linkedInDM": {
             "platform": "LinkedIn DM",
-            "characterCount": 275,
-            "text": "Hi Alex Mercer — loved your team's engineering updates at Kinetix Media Cloud. Question: is reducing AWS compute waste or sub-150ms edge latency on your roadmap? We just open-sourced our blueprint cutting cloud spend by 68% via ARM64 serverless. Would love to swap notes if relevant!"
+            "characterCount": 220,
+            "text": "Hey Team — I'm Saad, based here in Markham. Took a quick look at Access Plumbing Services Inc.'s site and spotted a couple of easy wins for mobile speed and online booking. Happy to share the 2-minute notes if you're open to it."
           },
-          "calendarLink": "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=Kinetix%20Media%20Cloud",
-          "caseStudyLink": "https://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
+          "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Access%20Plumbing%20Services%20Inc."
+        },
+        {
+          "company": "Dima Plumbing",
+          "pitch": "geo_booking_web",
+          "industry": "trades",
+          "targetName": "Team",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Local Intro & Quick Wins",
+              "subjectLineCandidates": [
+                "quick question about Dima Plumbing's website",
+                "Dima Plumbing online booking",
+                "quick note from Markham"
+              ],
+              "selectedSubject": "quick question about Dima Plumbing's website",
+              "body": "Hi Team,\n\nI'm Saad, I run a small web and automation shop here in Markham. I was looking at Dima Plumbing's website earlier and noticed it is missing Google/AI search tags and a simple online booking link so customers can book without waiting for a callback.\n\nWe also help local plumbing companies show up better when people search Google or ask ChatGPT for a reliable shop in Markham.\n\nHappy to send over a quick 2-minute breakdown of what I spotted on your site—no strings attached. Want me to send it over?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
+            },
+            {
+              "stage": 2,
+              "name": "Follow-Up (2-Min Breakdown)",
+              "delayDays": 3,
+              "selectedSubject": "Re: quick question about Dima Plumbing's website",
+              "body": "Hi Team,\n\nJust bumping this up in case it got buried during the week.\n\nNo sales pitch—if you're curious, I can send over a 1-page look at how Dima Plumbing is showing up on mobile and local Google/AI search right now, plus how an instant booking calendar could sit right on your homepage.\n\nWorth a look?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
+            },
+            {
+              "stage": 3,
+              "name": "Closing the Loop",
+              "delayDays": 4,
+              "selectedSubject": "closing the loop — Dima Plumbing",
+              "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Dima%20Plumbing",
+              "body": "Hi Team,\n\nI know things get busy out in the field, so this is my last note.\n\nIf you ever want a hand speeding up your site or letting customers book online directly, my calendar is always open here:\nhttps://www.lumilore.ca/contact/?service=web-modernization&prospect=Dima%20Plumbing\n\nWishing you and the team a great week.\n\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
+            }
+          ],
+          "linkedInDM": {
+            "platform": "LinkedIn DM",
+            "characterCount": 220,
+            "text": "Hey Team — I'm Saad, based here in Markham. Took a quick look at Dima Plumbing's site and spotted a couple of easy wins for mobile speed and online booking. Happy to share the 2-minute notes if you're open to it."
+          },
+          "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Dima%20Plumbing"
+        },
+        {
+          "company": "Rooter Brothers Drains & Plumbing",
+          "pitch": "voice_dispatch",
+          "industry": "trades",
+          "targetName": "Team",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "After-Hours Call Question",
+              "subjectLineCandidates": [
+                "quick question about Rooter Brothers Drains & Plumbing's after-hours calls",
+                "Rooter Brothers Drains & Plumbing — evening & weekend calls",
+                "quick note from Markham"
+              ],
+              "selectedSubject": "quick question about Rooter Brothers Drains & Plumbing's after-hours calls",
+              "body": "Hi Team,\n\nI'm Saad, I run a small software shop here in Markham. I noticed Rooter Brothers Drains & Plumbing your site already has online booking, so I was curious how you handle emergency calls that come in after 5 PM or when your crew is on a job.\n\nMost plumbing owners I talk to in Markham hate sending good jobs to voicemail—or paying a fortune for a call center that just takes a message anyway. We built a simple phone assistant that picks up on the first ring, sounds natural, and books the job straight onto your schedule.\n\nWould you be open to hearing a 60-second sample call to see what it sounds like?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
+            },
+            {
+              "stage": 2,
+              "name": "Follow-Up (60-Sec Sample)",
+              "delayDays": 3,
+              "selectedSubject": "Re: quick question about Rooter Brothers Drains & Plumbing's after-hours calls",
+              "body": "Hi Team,\n\nFollowing up briefly on my note from a few days ago.\n\nIf you're wondering whether an AI phone assistant sounds robotic to customers—that's the #1 thing owners ask us too. Happy to send over a quick recording of it handling an urgent plumbing call so you can judge for yourself.\n\nWant me to send that link?\n\nBest,\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
+            },
+            {
+              "stage": 3,
+              "name": "Closing the Loop",
+              "delayDays": 4,
+              "selectedSubject": "closing the loop — Rooter Brothers Drains & Plumbing",
+              "calendarLink": "https://www.lumilore.ca/contact/?service=voice-dispatch&prospect=Rooter%20Brothers%20Drains%20%26%20Plumbing",
+              "body": "Hi Team,\n\nI'll keep this short so I'm not clogging your inbox.\n\nIf your current setup is already catching every evening and weekend job, feel free to ignore this. If you'd ever like to test a live call or chat for 10 minutes, you can grab a spot here:\nhttps://www.lumilore.ca/contact/?service=voice-dispatch&prospect=Rooter%20Brothers%20Drains%20%26%20Plumbing\n\nHave a great week!\n\nSaad\n\n--\nSaad Sayed | LumiLore Technologies\nMarkham, ON | (437) 848-7066 | info@lumilore.ca | https://www.lumilore.ca\nNot interested? Just reply \"stop\" and I won't follow up again."
+            }
+          ],
+          "linkedInDM": {
+            "platform": "LinkedIn DM",
+            "characterCount": 215,
+            "text": "Hey Team — I'm Saad in Markham. Quick question: how is Rooter Brothers Drains & Plumbing handling after-hours or overflow calls right now? We built a natural-sounding phone assistant that books jobs directly. Happy to share a 60-sec sample."
+          },
+          "calendarLink": "https://www.lumilore.ca/contact/?service=voice-dispatch&prospect=Rooter%20Brothers%20Drains%20%26%20Plumbing"
         }
       ]
     },
     "audit": {
       "channel": "audit",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "domain": "apexmechanical.com",
       "overallScore": 48,
       "overallGrade": "D+",
       "estimatedAnnualLeak": "$180,000 – $295,750 / year",
-      "markdownPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/audit/diagnostic_audit_trades_apexmechanical_com.md",
-      "jsonPath": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/audit/latest_trojan_audit.json",
+      "markdownPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\audit\\diagnostic_audit_trades_apexmechanical_com.md",
+      "jsonPath": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\audit\\latest_trojan_audit.json",
       "report": {
         "domain": "apexmechanical.com",
         "company": "Apexmechanical",
@@ -931,17 +1015,18 @@
           "Inject complete Schema.org HVACBusiness & ServiceArea JSON-LD entity graph to capture local Google Map 3-Pack rankings.",
           "Migrate static contact form to real-time calendar & technician dispatch booking."
         ],
-        "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=apexmechanical.com",
-        "generatedAt": "2026-12-09T00:10:51.343Z"
+        "pitch": "geo_booking_web",
+        "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&lens=trades&audit_domain=apexmechanical.com",
+        "generatedAt": "2026-12-12T03:56:38.167Z"
       }
     },
     "scout": {
       "channel": "scout",
       "success": true,
-      "dryRun": false,
+      "dryRun": true,
       "totalLeads": 7,
-      "scoutFile": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/scout/latest_lead_scout.json",
-      "markdownFile": "/home/runner/work/LumiLore/LumiLore/.ai/memory/marketing_output/scout/latest_scouted_leads.md",
+      "scoutFile": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\scout\\latest_lead_scout.json",
+      "markdownFile": "C:\\Users\\saadh\\Desktop\\Saad Documents\\Cloud\\LumiLore\\.ai\\memory\\marketing_output\\scout\\latest_scouted_leads.md",
       "leads": [
         {
           "leadId": "lead-001-aws-devops_lead_to",
@@ -1089,5 +1174,5 @@
       ]
     }
   },
-  "elapsedMs": 350
+  "elapsedMs": 68
 }

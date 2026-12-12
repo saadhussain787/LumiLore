@@ -65,9 +65,22 @@ export class MarketingEmailDigest {
     const channels = runResults.channels || {};
     const gbpPost = channels.gbp?.posts?.[0] || null;
     const linkedinPost = channels.linkedin?.posts?.[0] || null;
-    const outreachSeq = channels.outreach?.sequences?.[0] || null;
+    const outreachChannel = channels.outreach || {};
+    const outreachSeq = outreachChannel.sequences?.[0] || null;
+    const emailedList = outreachChannel.emailed || [];
+    const skippedList = outreachChannel.skipped || [];
+    const queuedList = outreachChannel.queued || [];
+    const outreachMode = outreachChannel.dryRun === false ? 'LIVE' : 'DRY-RUN';
     const auditReport = channels.audit?.report || null;
     const scoutLeads = channels.scout?.leads || [];
+
+    const outreachStatusLines = [
+      `Mode: ${outreachMode} | Daily Cap: ${outreachChannel.dailyCap ?? 5} | Sent Today: ${outreachChannel.sentTodayCount ?? emailedList.length}`,
+      `Emailed: ${emailedList.length} | Skipped: ${skippedList.length} | Queued: ${queuedList.length}`,
+      ...emailedList.map(x => `• [EMAILED] ${x.company} (${x.email}) — pitch: ${x.pitch}`),
+      ...queuedList.map(x => `• [QUEUED] ${x.company} (${x.email}) — ${x.reason}`),
+      ...skippedList.map(x => `• [SKIPPED] ${x.company} (${x.email}) — ${x.reason}`)
+    ].join('\n');
 
     const gbpText = gbpPost
       ? `${gbpPost.title || ''}\n\n${gbpPost.summary || gbpPost.body || ''}\n\nCTA: ${gbpPost.callToAction?.url || 'https://www.lumilore.ca/contact/'}`
@@ -136,8 +149,9 @@ export class MarketingEmailDigest {
 
       <hr style="border:none;border-top:1px solid #E5E7EB;margin:24px 0;" />
 
-      <h2 style="margin:0 0 8px 0;font-size:17px;color:#0D1520;">3. Cold Outreach Email</h2>
-      <p style="margin:0 0 6px 0;font-size:13px;color:#4B5563;"><strong>Subject:</strong> ${escapeHtml(outreachSubject)}</p>
+      <h2 style="margin:0 0 8px 0;font-size:17px;color:#0D1520;">3. Cold Outreach Autopilot Report</h2>
+      <pre style="white-space:pre-wrap;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:8px;padding:14px;font-size:13px;line-height:1.5;color:#1E3A8A;font-family:inherit;">${escapeHtml(outreachStatusLines)}</pre>
+      <p style="margin:12px 0 6px 0;font-size:13px;color:#4B5563;"><strong>Latest Email Preview — Subject:</strong> ${escapeHtml(outreachSubject)}</p>
       <pre style="white-space:pre-wrap;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:14px;font-size:13px;line-height:1.5;color:#1E293B;font-family:inherit;">${escapeHtml(outreachBody)}</pre>
       ${linkedinDm ? `<p style="margin:12px 0 6px 0;font-size:13px;color:#4B5563;"><strong>Optional LinkedIn DM:</strong></p><pre style="white-space:pre-wrap;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:14px;font-size:13px;line-height:1.5;color:#1E293B;font-family:inherit;">${escapeHtml(typeof linkedinDm === 'string' ? linkedinDm : JSON.stringify(linkedinDm, null, 2))}</pre>` : ''}
 
@@ -188,8 +202,9 @@ export class MarketingEmailDigest {
     const command = new SendEmailCommand({
       Source: sender,
       Destination: { ToAddresses: [recipient] },
+      ReplyToAddresses: [this.config.outreach?.replyTo || 'info@lumilore.ca'],
       Message: {
-        Subject: { Data: `[LumiLore] Weekly Copy-Paste Marketing Pack (${dateShort})`, Charset: 'UTF-8' },
+        Subject: { Data: `[LumiLore] Weekly Marketing & Outreach Pack (${dateShort})`, Charset: 'UTF-8' },
         Body: { Html: { Data: html, Charset: 'UTF-8' } }
       }
     });

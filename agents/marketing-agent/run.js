@@ -213,28 +213,49 @@ export class MarketingOrchestrator {
    */
   async runOutreach(options = {}) {
     const isDryRun = options.dryRun ?? true;
-    console.log('\n[6/8] ✉️ Launching B2B Cold Outreach Generator...');
+    console.log('\n[6/8] ✉️ Launching B2B Cold Outreach Autopilot...');
 
-    const sequences = options.prospect 
-      ? [this.outreach.generateSequence(options.prospect)]
-      : this.outreach.generateSampleBatch();
+    if (options.prospect) {
+      const sequences = [this.outreach.generateSequence(options.prospect)];
+      const saved = this.outreach.saveSequences(sequences, {
+        outputDir: this.config.paths.outreachDir
+      });
+      console.log(`  ✓ Generated targeted 3-stage outreach sequence for ${sequences[0].company}`);
+      return {
+        channel: 'outreach',
+        success: true,
+        dryRun: isDryRun,
+        totalSequences: sequences.length,
+        emailed: [],
+        skipped: [],
+        queued: [],
+        manifestPath: saved.manifestPath,
+        savedFiles: saved.savedFiles,
+        sequences
+      };
+    }
 
-    const saved = this.outreach.saveSequences(sequences, {
-      outputDir: this.config.paths.outreachDir
-    });
+    const batch = await this.outreach.runOutreachBatch({ dryRun: isDryRun });
 
-    console.log(`  ✓ Generated ${sequences.length} 3-stage B2B cold outreach sequences (3 email stages + LinkedIn DM)`);
-    console.log(`  ✓ Injected empirical proof formulas and 1-click calendar reservation links`);
-    console.log(`  ✓ Persisted batch manifest: ${path.basename(saved.manifestPath)}`);
+    console.log(`  ✓ Mode: ${batch.dryRun ? 'DRY-RUN (no prospect emails sent)' : 'LIVE SES DISPATCH'}`);
+    console.log(`  ✓ Emailed: ${batch.emailed.length} | Skipped: ${batch.skipped.length} | Queued: ${batch.queued.length} (Daily cap: ${batch.dailyCap})`);
+    console.log(`  ✓ State tracker: ${path.basename(batch.stateFile)}`);
+    console.log(`  ✓ Persisted batch manifest: ${path.basename(batch.manifestPath)}`);
 
     return {
       channel: 'outreach',
       success: true,
-      dryRun: isDryRun,
-      totalSequences: sequences.length,
-      manifestPath: saved.manifestPath,
-      savedFiles: saved.savedFiles,
-      sequences
+      dryRun: batch.dryRun,
+      dailyCap: batch.dailyCap,
+      sentTodayCount: batch.sentTodayCount,
+      emailed: batch.emailed,
+      skipped: batch.skipped,
+      queued: batch.queued,
+      stateFile: batch.stateFile,
+      totalSequences: batch.sequences.length,
+      manifestPath: batch.manifestPath,
+      savedFiles: batch.savedFiles,
+      sequences: batch.sequences
     };
   }
 
@@ -467,11 +488,23 @@ export async function main() {
   let targetUrl = '';
   let targetLens = '';
   let targetCompany = '';
+  let optOutEmail = '';
 
   for (const arg of args) {
     if (arg.startsWith('--url=')) targetUrl = arg.split('=')[1];
     if (arg.startsWith('--lens=')) targetLens = arg.split('=')[1];
     if (arg.startsWith('--company=')) targetCompany = arg.split('=')[1];
+    if (arg.startsWith('--opt-out=')) optOutEmail = arg.split('=')[1];
+  }
+
+  const orchestrator = new MarketingOrchestrator();
+
+  if (optOutEmail) {
+    const state = orchestrator.outreach.stateStore.load();
+    orchestrator.outreach.stateStore.addSuppression(state, { email: optOutEmail, reason: 'unsubscribed' });
+    orchestrator.outreach.stateStore.save(state);
+    console.log(`✓ Added ${optOutEmail} to outreach suppression list.`);
+    return;
   }
 
   const hasSpecificTarget = args.some(a => [
@@ -488,8 +521,6 @@ export async function main() {
   const runOutreach = args.includes('--outreach');
   const runAudit = args.includes('--audit');
   const runScout = args.includes('--scout');
-
-  const orchestrator = new MarketingOrchestrator();
 
   if (runAll) {
     const results = await orchestrator.runAll({ dryRun });
