@@ -476,13 +476,17 @@ ${post.content}
 
       const tokenMeta = this.historyStore.updateTokenStatus(history, 'linkedin', { token: accessToken, status: 'ok' });
 
+      const d = new Date();
+      d.setUTCMonth(d.getUTCMonth() - 1);
+      const linkedinVersion = d.toISOString().slice(0, 7).replace('-', '');
+
       const postRes = await fetch('https://api.linkedin.com/rest/posts', {
         method: 'POST',
         headers: {
           Authorization: `Bearer ${accessToken}`,
           'Content-Type': 'application/json',
           'X-Restli-Protocol-Version': '2.0.0',
-          'Linkedin-Version': '202501'
+          'Linkedin-Version': linkedinVersion
         },
         body: JSON.stringify({
           author: personUrn,
