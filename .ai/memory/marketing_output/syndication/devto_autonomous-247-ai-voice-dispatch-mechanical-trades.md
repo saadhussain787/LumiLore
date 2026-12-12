@@ -1,13 +1,13 @@
 ---
-title: "24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage"
+title: "24/7 AI Voice Dispatch for Trades | Architecture"
 published: false
 description: "A deep-dive technical blueprint on architecting real-time WebSocket speech pipelines, PSTN telephony integration, and automated ServiceTitan dispatch for HVAC, plumbing, and mechanical contractors."
 tags: aivoicedispatch, servicetitanapi, ai, voicetech
 canonical_url: https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/
-cover_image: https://lumilore.ca/public/logo.webp
+cover_image: https://www.lumilore.ca/public/logo.webp
 ---
 
-> *Originally published at [LumiLore Technologies](https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/) by [Saad Sayed](https://lumilore.ca/about/).*
+> *Originally published at [LumiLore Technologies](https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/) by [Saad Sayed](https://www.lumilore.ca/about/).*
 
 ---
 
@@ -409,7 +409,7 @@ export async function triageIncomingCall({ callSid, callerNumber, transcriptAudi
 ---
 
 ### About the Author & Architecture
-**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
+**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://www.lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
 
 * **Original Case Study:** [https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/](https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/)
-* **Schedule an Architecture Audit:** [https://lumilore.ca/contact/](https://lumilore.ca/contact/)
+* **Schedule an Architecture Audit:** [https://www.lumilore.ca/contact/](https://www.lumilore.ca/contact/)

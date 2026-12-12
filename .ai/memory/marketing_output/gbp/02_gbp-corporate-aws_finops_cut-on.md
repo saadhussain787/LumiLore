@@ -13,7 +13,7 @@ lat: 43.6532
 lng: -79.3832
 phone: "437-786-5864"
 tags: ["#AWSCloudToronto","#MarkhamTech","#ServerlessArchitecture","#FinOpsOntario","#WebModernization"]
-generatedAt: "2026-12-09T00:10:51.022Z"
+generatedAt: "2026-12-12T05:42:57.934Z"
 ---
 
 # Slash AWS Cloud Waste by 50%–70% for Greater Toronto Area (GTA) Enterprises

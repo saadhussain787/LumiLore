@@ -1,6 +1,6 @@
-# GEO Guide (2026): How to Rank in ChatGPT, Perplexity & Claude Search
+# GEO Guide (2026): Rank in ChatGPT & Perplexity
 
-> *Originally published at [LumiLore Technologies](https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/) by [Saad Sayed](https://lumilore.ca/about/).*
+> *Originally published at [LumiLore Technologies](https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/) by [Saad Sayed](https://www.lumilore.ca/about/).*
 
 ---
 
@@ -815,7 +815,7 @@ export async function handleCrawlerRequest(request, env) {
 ---
 
 ### About the Author & Architecture
-**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
+**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://www.lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
 
 * **Original Case Study:** [https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/](https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/)
-* **Schedule an Architecture Audit:** [https://lumilore.ca/contact/](https://lumilore.ca/contact/)
+* **Schedule an Architecture Audit:** [https://www.lumilore.ca/contact/](https://www.lumilore.ca/contact/)

@@ -1,39 +1,42 @@
 {
-  "generatedAt": "2026-12-09T00:10:51.024Z",
-  "totalSequences": 4,
+  "generatedAt": "2026-12-12T05:43:01.570Z",
+  "totalSequences": 5,
   "author": "Saad Sayed",
   "sequences": [
     {
-      "company": "Apex Mechanical Contractors",
-      "industry": "trades",
-      "targetName": "Dave Miller",
-      "targetTitle": "VP of Field Operations",
+      "company": "JTL Electric Ltd.",
+      "pitch": "geo_booking_web",
+      "targetName": "Team",
       "stagesCount": 3,
-      "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Apex%20Mechanical%20Contractors"
+      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=JTL%20Electric%20Ltd."
     },
     {
-      "company": "DataFlow Systems",
-      "industry": "corporate",
-      "targetName": "Sarah Chen",
-      "targetTitle": "VP of Engineering",
+      "company": "Max Trust Plumbing",
+      "pitch": "geo_booking_web",
+      "targetName": "Team",
       "stagesCount": 3,
-      "calendarLink": "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=DataFlow%20Systems"
+      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Max%20Trust%20Plumbing"
     },
     {
-      "company": "Superior Plumbing & Heating",
-      "industry": "trades",
-      "targetName": "Mark Robertson",
-      "targetTitle": "Managing Partner",
+      "company": "Access Plumbing Services Inc.",
+      "pitch": "geo_booking_web",
+      "targetName": "Team",
       "stagesCount": 3,
-      "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&tier=growth&lens=trades&prospect=Superior%20Plumbing%20%26%20Heating"
+      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Access%20Plumbing%20Services%20Inc."
     },
     {
-      "company": "Kinetix Media Cloud",
-      "industry": "corporate",
-      "targetName": "Alex Mercer",
-      "targetTitle": "Head of Infrastructure",
+      "company": "Dima Plumbing",
+      "pitch": "geo_booking_web",
+      "targetName": "Team",
       "stagesCount": 3,
-      "calendarLink": "https://lumilore.ca/contact/?service=web-modernization&tier=growth&lens=corporate&prospect=Kinetix%20Media%20Cloud"
+      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Dima%20Plumbing"
+    },
+    {
+      "company": "Rooter Brothers Drains & Plumbing",
+      "pitch": "voice_dispatch",
+      "targetName": "Team",
+      "stagesCount": 3,
+      "calendarLink": "https://www.lumilore.ca/contact/?service=voice-dispatch&prospect=Rooter%20Brothers%20Drains%20%26%20Plumbing"
     }
   ]
 }

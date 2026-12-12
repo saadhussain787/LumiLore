@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T04:00:00.000Z",
+  "updatedAt": "2026-12-12T05:43:01.569Z",
   "suppressed": [],
   "prospects": [
     {
@@ -27,9 +27,11 @@
       "trade": "Electrical",
       "pitch": "geo_booking_web",
       "auditScore": 20,
-      "status": "queued",
-      "sendCount": 0,
-      "customNotes": "it took over 3 seconds to load and is missing Google/AI search tags and an online booking link"
+      "status": "sent",
+      "sendCount": 1,
+      "customNotes": "it took over 3 seconds to load and is missing Google/AI search tags and an online booking link",
+      "lastSentAt": "2026-12-12T05:42:58.953Z",
+      "lastPitch": "geo_booking_web"
     },
     {
       "id": "maxtrust-ca",
@@ -41,9 +43,11 @@
       "trade": "Plumbing",
       "pitch": "geo_booking_web",
       "auditScore": 40,
-      "status": "queued",
-      "sendCount": 0,
-      "customNotes": "it took around 2.4 seconds to load and is missing Google/AI search tags and an online booking link"
+      "status": "sent",
+      "sendCount": 1,
+      "customNotes": "it took around 2.4 seconds to load and is missing Google/AI search tags and an online booking link",
+      "lastSentAt": "2026-12-12T05:42:59.594Z",
+      "lastPitch": "geo_booking_web"
     },
     {
       "id": "access-plumbing-ca",
@@ -55,9 +59,11 @@
       "trade": "Plumbing",
       "pitch": "geo_booking_web",
       "auditScore": 40,
-      "status": "queued",
-      "sendCount": 0,
-      "customNotes": "it is missing Google/AI search tags, a page summary for Google, and an online booking link"
+      "status": "sent",
+      "sendCount": 1,
+      "customNotes": "it is missing Google/AI search tags, a page summary for Google, and an online booking link",
+      "lastSentAt": "2026-12-12T05:43:00.261Z",
+      "lastPitch": "geo_booking_web"
     },
     {
       "id": "dimaplumbing-com",
@@ -69,9 +75,11 @@
       "trade": "Plumbing",
       "pitch": "geo_booking_web",
       "auditScore": 60,
-      "status": "queued",
-      "sendCount": 0,
-      "customNotes": "it is missing Google/AI search tags and a simple online booking link so customers can book without waiting for a callback"
+      "status": "sent",
+      "sendCount": 1,
+      "customNotes": "it is missing Google/AI search tags and a simple online booking link so customers can book without waiting for a callback",
+      "lastSentAt": "2026-12-12T05:43:00.903Z",
+      "lastPitch": "geo_booking_web"
     },
     {
       "id": "rooterbrothers-ca",
@@ -83,9 +91,11 @@
       "trade": "Plumbing",
       "pitch": "voice_dispatch",
       "auditScore": 70,
-      "status": "queued",
-      "sendCount": 0,
-      "customNotes": "your site already has online booking, so I was curious how you handle emergency calls that come in after 5 PM or when your crew is on a job"
+      "status": "sent",
+      "sendCount": 1,
+      "customNotes": "your site already has online booking, so I was curious how you handle emergency calls that come in after 5 PM or when your crew is on a job",
+      "lastSentAt": "2026-12-12T05:43:01.569Z",
+      "lastPitch": "voice_dispatch"
     }
   ],
   "sendHistory": [
@@ -97,6 +107,56 @@
       "sentAt": "2026-12-01T14:00:00.000Z",
       "mode": "manual",
       "messageId": "manual-initial-send"
+    },
+    {
+      "email": "info@jtlelectric.ca",
+      "domain": "jtlelectric.ca",
+      "company": "JTL Electric Ltd.",
+      "pitch": "geo_booking_web",
+      "subject": "quick question about JTL Electric Ltd.'s website",
+      "sentAt": "2026-12-12T05:42:58.953Z",
+      "mode": "spacemail-smtp",
+      "messageId": "<44b52a61-4797-17ac-7c33-488942985467@lumilore.ca>"
+    },
+    {
+      "email": "info@maxtrust.ca",
+      "domain": "maxtrust.ca",
+      "company": "Max Trust Plumbing",
+      "pitch": "geo_booking_web",
+      "subject": "quick question about Max Trust Plumbing's website",
+      "sentAt": "2026-12-12T05:42:59.594Z",
+      "mode": "spacemail-smtp",
+      "messageId": "<dd79cb13-8307-99c7-174a-83c499b023d7@lumilore.ca>"
+    },
+    {
+      "email": "info@access-plumbing.ca",
+      "domain": "access-plumbing.ca",
+      "company": "Access Plumbing Services Inc.",
+      "pitch": "geo_booking_web",
+      "subject": "quick question about Access Plumbing Services Inc.'s website",
+      "sentAt": "2026-12-12T05:43:00.261Z",
+      "mode": "spacemail-smtp",
+      "messageId": "<d2c677a1-5bd9-8c5e-d109-c5fb1421f1e3@lumilore.ca>"
+    },
+    {
+      "email": "dimaplumbing@gmail.com",
+      "domain": "dimaplumbing.com",
+      "company": "Dima Plumbing",
+      "pitch": "geo_booking_web",
+      "subject": "quick question about Dima Plumbing's website",
+      "sentAt": "2026-12-12T05:43:00.903Z",
+      "mode": "spacemail-smtp",
+      "messageId": "<47e9d387-2afe-3334-2259-00c53bb43c69@lumilore.ca>"
+    },
+    {
+      "email": "rooterbrothersgta@gmail.com",
+      "domain": "rooterbrothers.ca",
+      "company": "Rooter Brothers Drains & Plumbing",
+      "pitch": "voice_dispatch",
+      "subject": "quick question about Rooter Brothers Drains & Plumbing's after-hours calls",
+      "sentAt": "2026-12-12T05:43:01.569Z",
+      "mode": "spacemail-smtp",
+      "messageId": "<5d12c472-44e6-b754-f609-659f3289575f@lumilore.ca>"
     }
   ]
 }

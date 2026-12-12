@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T05:00:00.000Z",
+  "updatedAt": "2026-12-12T05:42:57.918Z",
   "gbp": {
     "published": [],
     "tokenStatus": {
@@ -13,10 +13,10 @@
   "linkedin": {
     "published": [],
     "tokenStatus": {
-      "status": "unconfigured",
-      "tokenHash": null,
-      "lastCheckedAt": null,
-      "lastError": null
+      "status": "error",
+      "tokenHash": "37888f3fda63",
+      "lastCheckedAt": "2026-12-12T05:42:57.917Z",
+      "lastError": "Requested version 20250101 is not active"
     }
   }
 }

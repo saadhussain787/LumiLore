@@ -5,15 +5,15 @@ lens: "trades"
 overallScore: 48
 overallGrade: "D+"
 estimatedAnnualLeak: "$180,000 – $295,750 / year"
-generatedAt: "2026-12-09T00:10:51.024Z"
+generatedAt: "2026-12-12T05:43:01.570Z"
 auditor: "Saad Sayed, Principal Cloud & AI Systems Architect"
 ---
 
 # 🛡️ Executive Diagnostic Teardown: Apexmechanical
 **Target Domain:** `apexmechanical.com`  
-**Evaluation Date:** December 9, 2026  
+**Evaluation Date:** December 12, 2026  
 **Lead Auditor:** Saad Sayed (Principal Cloud & AI Systems Architect)  
-**Confidential Calendar Review:** [Reserve 15-Minute Strategy Debrief](https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=apexmechanical.com)
+**Confidential Calendar Review:** [Reserve 15-Minute Strategy Debrief](https://www.lumilore.ca/contact/?service=web-modernization&lens=trades&audit_domain=apexmechanical.com)
 
 ---
 
@@ -67,6 +67,6 @@ With over 25% of B2B and local contractor searches transitioning to **ChatGPT Se
 ### 📅 Next Step: 15-Minute Peer Architecture Review
 We prepared this diagnostic teardown without generic sales jargon. If you would like to inspect the complete network waterfall or test our live autonomous demo, you can reserve a quick 15-minute sync with our Principal Architect:
 
-👉 **[Click Here to Reserve a Time on Saad Sayed's Calendar](https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=apexmechanical.com)**
+👉 **[Click Here to Reserve a Time on Saad Sayed's Calendar](https://www.lumilore.ca/contact/?service=web-modernization&lens=trades&audit_domain=apexmechanical.com)**
 
-*Prepared by LumiLore Technologies // Markham, Ontario // https://lumilore.ca*
+*Prepared by LumiLore Technologies // Markham, ON // (437) 848-7066 // info@lumilore.ca // https://www.lumilore.ca*

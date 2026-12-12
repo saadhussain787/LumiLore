@@ -5,7 +5,7 @@ lens: "trades"
 targetAudience: "Commercial HVAC, Mechanical Contractors & Plumbing Fleet Owners"
 headline: "24/7 AI Voice Dispatch for Mechanical Contractors in Mississauga & Peel Region"
 actionType: "BOOK_APPOINTMENT"
-actionUrl: "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades"
+actionUrl: "https://www.lumilore.ca/contact/?service=voice-dispatch&lens=trades"
 citationLink: "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
 location: "Mississauga & Peel Region"
 region: "ON"
@@ -13,13 +13,13 @@ lat: 43.589
 lng: -79.6441
 phone: "437-786-5864"
 tags: ["#HVACMarkham","#GTAContractors","#AIVoiceDispatch","#ServiceTitanOntario","#CommercialPlumbing"]
-generatedAt: "2026-12-09T00:10:51.022Z"
+generatedAt: "2026-12-12T05:42:57.934Z"
 ---
 
 # 24/7 AI Voice Dispatch for Mechanical Contractors in Mississauga & Peel Region
 
 **Service Area:** Mississauga & Peel Region (Peel Industrial Hub)  
-**Call to Action:** [BOOK_APPOINTMENT](https://lumilore.ca/contact/?service=voice-dispatch&lens=trades)  
+**Call to Action:** [BOOK_APPOINTMENT](https://www.lumilore.ca/contact/?service=voice-dispatch&lens=trades)  
 **Reference Case Study:** [https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/](https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/)  
 **Contact / NAP:** LumiLore Technologies | 437-786-5864 | Markham, Ontario
 

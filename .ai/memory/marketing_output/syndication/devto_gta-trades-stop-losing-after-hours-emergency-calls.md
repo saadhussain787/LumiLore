@@ -1,13 +1,13 @@
 ---
-title: "How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM"
+title: "How GTA Trades Capture $500+ After-Hours Calls"
 published: false
 description: "A plain-English guide for Toronto and GTA plumbing, HVAC, and electrical contractors on how to answer every after-hours emergency call, book jobs into ServiceTitan or Jobber, and stop losing $500+ tickets to voicemail."
 tags: servicetitanbooking, jobberdispatch, ai, voicetech
 canonical_url: https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/
-cover_image: https://lumilore.ca/public/logo.webp
+cover_image: https://www.lumilore.ca/public/logo.webp
 ---
 
-> *Originally published at [LumiLore Technologies](https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/) by [Saad Sayed](https://lumilore.ca/about/).*
+> *Originally published at [LumiLore Technologies](https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/) by [Saad Sayed](https://www.lumilore.ca/about/).*
 
 ---
 
@@ -376,7 +376,7 @@ cover_image: https://lumilore.ca/public/logo.webp
 ---
 
 ### About the Author & Architecture
-**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
+**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://www.lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
 
 * **Original Case Study:** [https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/](https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/)
-* **Schedule an Architecture Audit:** [https://lumilore.ca/contact/](https://lumilore.ca/contact/)
+* **Schedule an Architecture Audit:** [https://www.lumilore.ca/contact/](https://www.lumilore.ca/contact/)

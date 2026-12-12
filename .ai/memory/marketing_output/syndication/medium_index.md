@@ -1,6 +1,6 @@
-# LumiLore Technical Insights: Cloud Architecture, AI Swarms & GEO Guides
+# LumiLore Insights | Cloud, AI Swarms & GEO Guides
 
-> *Originally published at [LumiLore Technologies](https://lumilore.ca/insights/index/) by [Saad Sayed](https://lumilore.ca/about/).*
+> *Originally published at [LumiLore Technologies](https://lumilore.ca/insights/index/) by [Saad Sayed](https://www.lumilore.ca/about/).*
 
 ---
 
@@ -237,6 +237,45 @@
     
     
       
+        
+          GREATER TORONTO AREA
+          
+## Local GTA Service Pages
+
+        
+        
+          Dedicated local playbooks for Toronto, Markham, and Mississauga trade contractors.
+        
+
+      
+
+      
+        [
+          Toronto &amp; East York
+          24/7 AI Answering &amp; Dispatch for HVAC
+          View page →
+        ](/gta/toronto-hvac-answering-dispatch/)
+        [
+          Markham &amp; York Region
+          24/7 AI Answering &amp; Dispatch for Plumbers
+          View page →
+        ](/gta/markham-plumbing-answering-dispatch/)
+        [
+          Mississauga &amp; Peel
+          24/7 AI Answering &amp; Dispatch for Electricians
+          View page →
+        ](/gta/mississauga-electrical-answering-dispatch/)
+        [
+          All GTA Trades
+          Fast Websites, Booking &amp; Google/AI Visibility
+          View page →
+        ](/gta/trades-website-google-ai-visibility/)
+      
+    
+
+    
+    
+      
 ### Need Custom Architecture or a Production Telephony Audit?
 
       
@@ -258,7 +297,7 @@
 ---
 
 ### About the Author & Architecture
-**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
+**Saad Sayed** is the Principal Systems Architect and Founder of [LumiLore Technologies](https://www.lumilore.ca), specializing in event-driven AWS serverless systems, autonomous multi-agent tool loops, and sub-150ms cloud modernizations.
 
 * **Original Case Study:** [https://lumilore.ca/insights/index/](https://lumilore.ca/insights/index/)
-* **Schedule an Architecture Audit:** [https://lumilore.ca/contact/](https://lumilore.ca/contact/)
+* **Schedule an Architecture Audit:** [https://www.lumilore.ca/contact/](https://www.lumilore.ca/contact/)

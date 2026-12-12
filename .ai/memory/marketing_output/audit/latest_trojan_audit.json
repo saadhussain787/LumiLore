@@ -28,6 +28,7 @@
     "Inject complete Schema.org HVACBusiness & ServiceArea JSON-LD entity graph to capture local Google Map 3-Pack rankings.",
     "Migrate static contact form to real-time calendar & technician dispatch booking."
   ],
-  "calendarLink": "https://lumilore.ca/contact/?service=voice-dispatch&lens=trades&audit_domain=apexmechanical.com",
-  "generatedAt": "2026-12-09T00:10:51.343Z"
+  "pitch": "geo_booking_web",
+  "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&lens=trades&audit_domain=apexmechanical.com",
+  "generatedAt": "2026-12-12T05:43:01.861Z"
 }
