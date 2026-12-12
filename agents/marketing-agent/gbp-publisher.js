@@ -316,10 +316,10 @@ ${post.body}
     const clientId = process.env.GOOGLE_GBP_CLIENT_ID || '';
     const clientSecret = process.env.GOOGLE_GBP_CLIENT_SECRET || '';
     const refreshToken = process.env.GOOGLE_GBP_REFRESH_TOKEN || '';
-    const accountId = process.env.GOOGLE_GBP_ACCOUNT_ID || '';
-    const locationId = process.env.GOOGLE_GBP_LOCATION_ID || '';
+    let accountId = process.env.GOOGLE_GBP_ACCOUNT_ID || '';
+    let locationId = process.env.GOOGLE_GBP_LOCATION_ID || '';
 
-    if (!clientId || !clientSecret || !refreshToken || !accountId || !locationId) {
+    if (!clientId || !clientSecret || !refreshToken) {
       return {
         published: false,
         dryRun: false,
@@ -369,6 +369,39 @@ ${post.body}
       }
 
       const tokenMeta = this.historyStore.updateTokenStatus(history, 'gbp', { token: refreshToken, status: 'ok' });
+
+      // 1b. Auto-discover Account ID & Location ID if not provided in env
+      if (!accountId) {
+        const acctRes = await fetch('https://mybusinessaccountmanagement.googleapis.com/v1/accounts', {
+          headers: { Authorization: `Bearer ${tokenData.access_token}` }
+        });
+        const acctData = await acctRes.json().catch(() => ({}));
+        const firstAcct = acctData.accounts?.[0]?.name || '';
+        accountId = firstAcct.replace(/^accounts\//, '');
+      }
+      if (accountId && !locationId) {
+        const locRes = await fetch(`https://mybusinessbusinessinformation.googleapis.com/v1/accounts/${accountId}/locations?readMask=name,title`, {
+          headers: { Authorization: `Bearer ${tokenData.access_token}` }
+        });
+        const locData = await locRes.json().catch(() => ({}));
+        const firstLoc = locData.locations?.[0]?.name || '';
+        locationId = firstLoc.replace(/^locations\//, '');
+      }
+      if (!accountId || !locationId) {
+        return {
+          published: false,
+          dryRun: false,
+          reason: 'gbp_location_not_found',
+          fallbackToEmail: true,
+          selectedPost: candidate,
+          tokenAlert: {
+            platform: 'Google Business Profile',
+            severity: 'warning',
+            status: 'error',
+            message: 'Could not auto-detect your GBP Account/Location ID (GBP API access may still be pending Google approval). Using email fallback.'
+          }
+        };
+      }
 
       // 2. Publish Local Post via GBP API
       const endpoint = `https://mybusiness.googleapis.com/v4/accounts/${accountId}/locations/${locationId}/localPosts`;
