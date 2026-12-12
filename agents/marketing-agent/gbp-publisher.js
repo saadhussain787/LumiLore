@@ -11,6 +11,7 @@ import fs from 'fs';
 import path from 'path';
 import { CONFIG } from './config.js';
 import { ContentExtractor } from './content-extractor.js';
+import { PublishHistoryStore } from './publish-history.js';
 
 export class GBPPublisher {
   constructor(options = {}) {
@@ -19,6 +20,7 @@ export class GBPPublisher {
     this.outputDir = options.outputDir || this.config.paths.gbpDir;
     this.persona = this.config.persona;
     this.lenses = this.config.lenses;
+    this.historyStore = options.historyStore || new PublishHistoryStore({ config: this.config });
 
     // Service Areas for Local Map Pack Geotargeting
     this.serviceAreas = [
@@ -76,9 +78,9 @@ export class GBPPublisher {
    * Build Local Trades GBP Post
    */
   _buildTradesGBPPost({ study, serviceArea, topic }) {
-    const phone = '437-786-5864';
-    const ctaUrl = 'https://lumilore.ca/contact/?service=voice-dispatch&lens=trades';
-    const studyUrl = study?.canonicalUrl || 'https://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/';
+    const phone = this.persona.phone || '(437) 848-7066';
+    const ctaUrl = 'https://www.lumilore.ca/contact/?service=voice-dispatch&lens=trades';
+    const studyUrl = study?.canonicalUrl || 'https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/';
 
     let title = '';
     let summary = '';
@@ -280,6 +282,178 @@ ${post.body}
       savedFiles,
       posts
     };
+  }
+
+  /**
+   * Auto-publish the next unpublished GBP post via Google Business Profile API.
+   * Falls back cleanly to email copy-paste if dry-run, unconfigured, or token expired.
+   */
+  async publishNextPost(posts = [], options = {}) {
+    const dryRun = options.dryRun ?? true;
+    const history = this.historyStore.load();
+    const candidate = this.historyStore.pickNextUnpublished(history, 'gbp', posts, p => `${p.headline}\n${p.body}`);
+
+    if (!candidate) {
+      return {
+        published: false,
+        dryRun,
+        reason: 'all_generated_posts_already_published',
+        fallbackToEmail: false,
+        selectedPost: posts[0] || null
+      };
+    }
+
+    if (dryRun) {
+      return {
+        published: false,
+        dryRun: true,
+        reason: 'dry_run_mode',
+        fallbackToEmail: true,
+        selectedPost: candidate
+      };
+    }
+
+    const clientId = process.env.GOOGLE_GBP_CLIENT_ID || '';
+    const clientSecret = process.env.GOOGLE_GBP_CLIENT_SECRET || '';
+    const refreshToken = process.env.GOOGLE_GBP_REFRESH_TOKEN || '';
+    const accountId = process.env.GOOGLE_GBP_ACCOUNT_ID || '';
+    const locationId = process.env.GOOGLE_GBP_LOCATION_ID || '';
+
+    if (!clientId || !clientSecret || !refreshToken || !accountId || !locationId) {
+      return {
+        published: false,
+        dryRun: false,
+        reason: 'gbp_oauth_not_configured',
+        fallbackToEmail: true,
+        selectedPost: candidate,
+        tokenAlert: {
+          platform: 'Google Business Profile',
+          severity: 'warning',
+          status: 'unconfigured',
+          message: 'Google Business Profile OAuth secrets are not connected yet. Using email fallback.'
+        }
+      };
+    }
+
+    try {
+      // 1. Exchange refresh token for a short-lived access token
+      const tokenRes = await fetch('https://oauth2.googleapis.com/token', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({
+          client_id: clientId,
+          client_secret: clientSecret,
+          refresh_token: refreshToken,
+          grant_type: 'refresh_token'
+        })
+      });
+      const tokenData = await tokenRes.json();
+
+      if (!tokenRes.ok || !tokenData.access_token) {
+        const errMsg = tokenData.error_description || tokenData.error || `HTTP ${tokenRes.status}`;
+        this.historyStore.updateTokenStatus(history, 'gbp', { token: refreshToken, status: 'expired', error: errMsg });
+        this.historyStore.save(history);
+        return {
+          published: false,
+          dryRun: false,
+          reason: 'gbp_token_expired',
+          fallbackToEmail: true,
+          selectedPost: candidate,
+          tokenAlert: {
+            platform: 'Google Business Profile',
+            severity: 'error',
+            status: 'expired',
+            message: `Google OAuth token expired or revoked (${errMsg}). Please reconnect GOOGLE_GBP_REFRESH_TOKEN in GitHub Secrets.`
+          }
+        };
+      }
+
+      const tokenMeta = this.historyStore.updateTokenStatus(history, 'gbp', { token: refreshToken, status: 'ok' });
+
+      // 2. Publish Local Post via GBP API
+      const endpoint = `https://mybusiness.googleapis.com/v4/accounts/${accountId}/locations/${locationId}/localPosts`;
+      const payload = {
+        languageCode: 'en',
+        summary: `${candidate.headline}\n\n${candidate.body}`.slice(0, 1500),
+        callToAction: {
+          actionType: candidate.actionType || 'LEARN_MORE',
+          url: candidate.actionUrl || 'https://www.lumilore.ca/contact/'
+        },
+        topicType: 'STANDARD'
+      };
+
+      const postRes = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${tokenData.access_token}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+      const postData = await postRes.json().catch(() => ({}));
+
+      if (!postRes.ok) {
+        const errMsg = postData.error?.message || `HTTP ${postRes.status}`;
+        const isAuthErr = postRes.status === 401 || postRes.status === 403;
+        this.historyStore.updateTokenStatus(history, 'gbp', {
+          token: refreshToken,
+          status: isAuthErr ? 'expired' : 'error',
+          error: errMsg
+        });
+        this.historyStore.save(history);
+        return {
+          published: false,
+          dryRun: false,
+          reason: isAuthErr ? 'gbp_auth_rejected' : 'gbp_api_error',
+          fallbackToEmail: true,
+          selectedPost: candidate,
+          tokenAlert: {
+            platform: 'Google Business Profile',
+            severity: 'error',
+            status: isAuthErr ? 'expired' : 'error',
+            message: `GBP API failed (${errMsg}). Using email fallback.`
+          }
+        };
+      }
+
+      this.historyStore.recordPublish(history, 'gbp', {
+        postId: candidate.id,
+        title: candidate.headline,
+        contentText: `${candidate.headline}\n${candidate.body}`,
+        externalId: postData.name || null
+      });
+      this.historyStore.save(history);
+
+      return {
+        published: true,
+        dryRun: false,
+        externalId: postData.name || null,
+        selectedPost: candidate,
+        fallbackToEmail: false,
+        tokenAlert: tokenMeta.tokenChanged
+          ? {
+              platform: 'Google Business Profile',
+              severity: 'info',
+              status: 'changed',
+              message: 'Google Business Profile token changed since the last run and succeeded.'
+            }
+          : null
+      };
+    } catch (err) {
+      return {
+        published: false,
+        dryRun: false,
+        reason: `gbp_network_error: ${err.message}`,
+        fallbackToEmail: true,
+        selectedPost: candidate,
+        tokenAlert: {
+          platform: 'Google Business Profile',
+          severity: 'error',
+          status: 'error',
+          message: `GBP publish error: ${err.message}. Using email fallback.`
+        }
+      };
+    }
   }
 }
 

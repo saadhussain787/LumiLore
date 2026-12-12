@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T05:00:00.000Z",
+  "gbp": {
+    "published": [],
+    "tokenStatus": {
+      "status": "unconfigured",
+      "tokenHash": null,
+      "lastCheckedAt": null,
+      "lastError": null
+    }
+  },
+  "linkedin": {
+    "published": [],
+    "tokenStatus": {
+      "status": "unconfigured",
+      "tokenHash": null,
+      "lastCheckedAt": null,
+      "lastError": null
+    }
+  }
+}

@@ -63,9 +63,30 @@ export class MarketingEmailDigest {
 
   buildDigestHtml(runResults = {}) {
     const channels = runResults.channels || {};
-    const gbpPost = channels.gbp?.posts?.[0] || null;
-    const linkedinPost = channels.linkedin?.posts?.[0] || null;
+    const gbpPublish = channels.gbp?.publishResult || null;
+    const linkedinPublish = channels.linkedin?.publishResult || null;
+    const gbpPost = gbpPublish?.selectedPost || channels.gbp?.posts?.[0] || null;
+    const linkedinPost = linkedinPublish?.selectedPost || channels.linkedin?.posts?.[0] || null;
     const outreachChannel = channels.outreach || {};
+
+    const tokenAlerts = [gbpPublish?.tokenAlert, linkedinPublish?.tokenAlert].filter(Boolean);
+    const hasErrorAlert = tokenAlerts.some(a => a.severity === 'error');
+    const tokenBannerHtml = tokenAlerts.length > 0
+      ? `<div style="margin:0 0 20px 0;padding:14px 16px;border-radius:8px;border:1px solid ${hasErrorAlert ? '#FCA5A5' : '#FCD34D'};background:${hasErrorAlert ? '#FEF2F2' : '#FFFBEB'};color:${hasErrorAlert ? '#991B1B' : '#92400E'};font-size:13px;line-height:1.5;">
+          <strong>${hasErrorAlert ? '🚨 Action Needed — Token Expired / Changed:' : 'ℹ️ Token Notice:'}</strong>
+          <ul style="margin:6px 0 0 18px;padding:0;">
+            ${tokenAlerts.map(a => `<li><strong>${escapeHtml(a.platform)}:</strong> ${escapeHtml(a.message)}</li>`).join('')}
+          </ul>
+        </div>`
+      : '';
+
+    const gbpStatusBadge = gbpPublish?.published
+      ? `<span style="display:inline-block;background:#DCFCE7;color:#166534;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;">Auto-Published Live (${escapeHtml(gbpPublish.externalId || 'GBP')})</span>`
+      : `<span style="display:inline-block;background:#FEF3C7;color:#92400E;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;">Fallback Copy &amp; Paste (${escapeHtml(gbpPublish?.reason || 'dry-run')})</span>`;
+
+    const linkedinStatusBadge = linkedinPublish?.published
+      ? `<span style="display:inline-block;background:#DCFCE7;color:#166534;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;">Auto-Published Live (${escapeHtml(linkedinPublish.externalId || 'LinkedIn')})</span>`
+      : `<span style="display:inline-block;background:#FEF3C7;color:#92400E;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;">Fallback Copy &amp; Paste (${escapeHtml(linkedinPublish?.reason || 'dry-run')})</span>`;
     const outreachSeq = outreachChannel.sequences?.[0] || null;
     const emailedList = outreachChannel.emailed || [];
     const skippedList = outreachChannel.skipped || [];
@@ -137,14 +158,15 @@ export class MarketingEmailDigest {
     </div>
 
     <div style="padding:24px 28px;">
-      <h2 style="margin:0 0 8px 0;font-size:17px;color:#0D1520;">1. Google Business Profile Post (Copy &amp; Paste)</h2>
-      <p style="margin:0 0 10px 0;font-size:13px;color:#4B5563;">Go to Google → search <strong>LumiLore Technologies</strong> → <strong>Add update</strong> → paste this:</p>
+      ${tokenBannerHtml}
+      <h2 style="margin:0 0 8px 0;font-size:17px;color:#0D1520;">1. Google Business Profile Post ${gbpStatusBadge}</h2>
+      <p style="margin:0 0 10px 0;font-size:13px;color:#4B5563;">${gbpPublish?.published ? 'Published automatically via Google Business Profile API:' : 'Go to Google → search <strong>LumiLore Technologies</strong> → <strong>Add update</strong> → paste this:'}</p>
       <pre style="white-space:pre-wrap;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:14px;font-size:13px;line-height:1.5;color:#1E293B;font-family:inherit;">${escapeHtml(gbpText)}</pre>
 
       <hr style="border:none;border-top:1px solid #E5E7EB;margin:24px 0;" />
 
-      <h2 style="margin:0 0 8px 0;font-size:17px;color:#0D1520;">2. LinkedIn Post (Copy &amp; Paste)</h2>
-      <p style="margin:0 0 10px 0;font-size:13px;color:#4B5563;">Open LinkedIn → <strong>Start a post</strong> → paste this:</p>
+      <h2 style="margin:0 0 8px 0;font-size:17px;color:#0D1520;">2. LinkedIn Post ${linkedinStatusBadge}</h2>
+      <p style="margin:0 0 10px 0;font-size:13px;color:#4B5563;">${linkedinPublish?.published ? 'Published automatically via LinkedIn Posts API:' : 'Open LinkedIn → <strong>Start a post</strong> → paste this:'}</p>
       <pre style="white-space:pre-wrap;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:14px;font-size:13px;line-height:1.5;color:#1E293B;font-family:inherit;">${escapeHtml(linkedinText)}</pre>
 
       <hr style="border:none;border-top:1px solid #E5E7EB;margin:24px 0;" />
@@ -199,12 +221,24 @@ export class MarketingEmailDigest {
     }
 
     const dateShort = new Date().toISOString().split('T')[0];
+    const alerts = [
+      runResults.channels?.gbp?.publishResult?.tokenAlert,
+      runResults.channels?.linkedin?.publishResult?.tokenAlert
+    ].filter(Boolean);
+    const hasExpired = alerts.some(a => a.severity === 'error');
+    const hasChanged = alerts.some(a => a.status === 'changed');
+    const subjectPrefix = hasExpired
+      ? '[ACTION NEEDED: Token Expired] '
+      : hasChanged
+        ? '[Token Updated] '
+        : '';
+
     const command = new SendEmailCommand({
       Source: sender,
       Destination: { ToAddresses: [recipient] },
       ReplyToAddresses: [this.config.outreach?.replyTo || 'info@lumilore.ca'],
       Message: {
-        Subject: { Data: `[LumiLore] Weekly Marketing & Outreach Pack (${dateShort})`, Charset: 'UTF-8' },
+        Subject: { Data: `${subjectPrefix}[LumiLore] Weekly Marketing & Outreach Pack (${dateShort})`, Charset: 'UTF-8' },
         Body: { Html: { Data: html, Charset: 'UTF-8' } }
       }
     });

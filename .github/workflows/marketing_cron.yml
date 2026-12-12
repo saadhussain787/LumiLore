@@ -64,6 +64,13 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GOOGLE_GBP_CLIENT_ID: ${{ secrets.GOOGLE_GBP_CLIENT_ID }}
+          GOOGLE_GBP_CLIENT_SECRET: ${{ secrets.GOOGLE_GBP_CLIENT_SECRET }}
+          GOOGLE_GBP_REFRESH_TOKEN: ${{ secrets.GOOGLE_GBP_REFRESH_TOKEN }}
+          GOOGLE_GBP_ACCOUNT_ID: ${{ secrets.GOOGLE_GBP_ACCOUNT_ID }}
+          GOOGLE_GBP_LOCATION_ID: ${{ secrets.GOOGLE_GBP_LOCATION_ID }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
         run: |
           if [ "$DRY_RUN" = "true" ]; then
             node agents/marketing-agent/run.js --all --cron --dry-run

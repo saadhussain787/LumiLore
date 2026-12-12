@@ -11,12 +11,14 @@ import fs from 'fs';
 import path from 'path';
 import { CONFIG } from './config.js';
 import { ContentExtractor } from './content-extractor.js';
+import { PublishHistoryStore } from './publish-history.js';
 
 export class LinkedInGenerator {
   constructor(options = {}) {
     this.config = options.config || CONFIG;
     this.extractor = options.extractor || new ContentExtractor();
     this.maxHookChars = this.config.channels?.linkedin?.hookMaxChars || 140;
+    this.historyStore = options.historyStore || new PublishHistoryStore({ config: this.config });
   }
 
   /**
@@ -389,6 +391,177 @@ ${post.content}
     fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2), 'utf-8');
 
     return manifest;
+  }
+
+  /**
+   * Auto-publish the next unpublished LinkedIn post via LinkedIn Posts API.
+   * Falls back cleanly to email copy-paste if dry-run, unconfigured, or token expired.
+   */
+  async publishNextPost(posts = [], options = {}) {
+    const dryRun = options.dryRun ?? true;
+    const history = this.historyStore.load();
+    const candidate = this.historyStore.pickNextUnpublished(history, 'linkedin', posts, p => p.content || p.body || '');
+
+    if (!candidate) {
+      return {
+        published: false,
+        dryRun,
+        reason: 'all_generated_posts_already_published',
+        fallbackToEmail: false,
+        selectedPost: posts[0] || null
+      };
+    }
+
+    if (dryRun) {
+      return {
+        published: false,
+        dryRun: true,
+        reason: 'dry_run_mode',
+        fallbackToEmail: true,
+        selectedPost: candidate
+      };
+    }
+
+    const accessToken = process.env.LINKEDIN_ACCESS_TOKEN || '';
+    let personUrn = process.env.LINKEDIN_PERSON_URN || '';
+
+    if (!accessToken) {
+      return {
+        published: false,
+        dryRun: false,
+        reason: 'linkedin_token_not_configured',
+        fallbackToEmail: true,
+        selectedPost: candidate,
+        tokenAlert: {
+          platform: 'LinkedIn',
+          severity: 'warning',
+          status: 'unconfigured',
+          message: 'LinkedIn OAuth token (LINKEDIN_ACCESS_TOKEN) is not connected yet. Using email fallback.'
+        }
+      };
+    }
+
+    try {
+      // Resolve person URN automatically if omitted
+      if (!personUrn) {
+        const meRes = await fetch('https://api.linkedin.com/v2/userinfo', {
+          headers: { Authorization: `Bearer ${accessToken}` }
+        });
+        const meData = await meRes.json().catch(() => ({}));
+        if (!meRes.ok || !meData.sub) {
+          const isAuthErr = meRes.status === 401 || meRes.status === 403;
+          const errMsg = meData.message || `HTTP ${meRes.status}`;
+          this.historyStore.updateTokenStatus(history, 'linkedin', {
+            token: accessToken,
+            status: isAuthErr ? 'expired' : 'error',
+            error: errMsg
+          });
+          this.historyStore.save(history);
+          return {
+            published: false,
+            dryRun: false,
+            reason: isAuthErr ? 'linkedin_token_expired' : 'linkedin_userinfo_failed',
+            fallbackToEmail: true,
+            selectedPost: candidate,
+            tokenAlert: {
+              platform: 'LinkedIn',
+              severity: 'error',
+              status: isAuthErr ? 'expired' : 'error',
+              message: `LinkedIn token expired or invalid (${errMsg}). Please refresh LINKEDIN_ACCESS_TOKEN in GitHub Secrets.`
+            }
+          };
+        }
+        personUrn = `urn:li:person:${meData.sub}`;
+      }
+
+      const tokenMeta = this.historyStore.updateTokenStatus(history, 'linkedin', { token: accessToken, status: 'ok' });
+
+      const postRes = await fetch('https://api.linkedin.com/rest/posts', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${accessToken}`,
+          'Content-Type': 'application/json',
+          'X-Restli-Protocol-Version': '2.0.0',
+          'Linkedin-Version': '202501'
+        },
+        body: JSON.stringify({
+          author: personUrn,
+          commentary: candidate.content,
+          visibility: 'PUBLIC',
+          distribution: {
+            feedDistribution: 'MAIN_FEED',
+            targetEntities: [],
+            thirdPartyDistributionChannels: []
+          },
+          lifecycleState: 'PUBLISHED',
+          isReshareDisabledByAuthor: false
+        })
+      });
+
+      if (!postRes.ok) {
+        const errData = await postRes.json().catch(() => ({}));
+        const errMsg = errData.message || `HTTP ${postRes.status}`;
+        const isAuthErr = postRes.status === 401 || postRes.status === 403;
+        this.historyStore.updateTokenStatus(history, 'linkedin', {
+          token: accessToken,
+          status: isAuthErr ? 'expired' : 'error',
+          error: errMsg
+        });
+        this.historyStore.save(history);
+        return {
+          published: false,
+          dryRun: false,
+          reason: isAuthErr ? 'linkedin_token_expired' : 'linkedin_api_error',
+          fallbackToEmail: true,
+          selectedPost: candidate,
+          tokenAlert: {
+            platform: 'LinkedIn',
+            severity: 'error',
+            status: isAuthErr ? 'expired' : 'error',
+            message: `LinkedIn token expired or rejected (${errMsg}). Please refresh LINKEDIN_ACCESS_TOKEN in GitHub Secrets.`
+          }
+        };
+      }
+
+      const externalId = postRes.headers.get('x-restli-id') || null;
+      this.historyStore.recordPublish(history, 'linkedin', {
+        postId: candidate.id,
+        title: candidate.title,
+        contentText: candidate.content,
+        externalId
+      });
+      this.historyStore.save(history);
+
+      return {
+        published: true,
+        dryRun: false,
+        externalId,
+        selectedPost: candidate,
+        fallbackToEmail: false,
+        tokenAlert: tokenMeta.tokenChanged
+          ? {
+              platform: 'LinkedIn',
+              severity: 'info',
+              status: 'changed',
+              message: 'LinkedIn access token changed since the last run and succeeded.'
+            }
+          : null
+      };
+    } catch (err) {
+      return {
+        published: false,
+        dryRun: false,
+        reason: `linkedin_network_error: ${err.message}`,
+        fallbackToEmail: true,
+        selectedPost: candidate,
+        tokenAlert: {
+          platform: 'LinkedIn',
+          severity: 'error',
+          status: 'error',
+          message: `LinkedIn publish error: ${err.message}. Using email fallback.`
+        }
+      };
+    }
   }
 }
 

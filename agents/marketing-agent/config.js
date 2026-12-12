@@ -146,6 +146,7 @@ export const CONFIG = {
     twitterDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/twitter'),
     syndicationDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/syndication'),
     gbpDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/gbp'),
+    publishHistoryFile: path.resolve(__dirname, '../../.ai/memory/marketing_output/publish_history.json'),
     outreachDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/outreach'),
     prospectStateFile: path.resolve(__dirname, '../../.ai/memory/marketing_output/outreach/prospect_state.json'),
     auditDir: path.resolve(__dirname, '../../.ai/memory/marketing_output/audit'),

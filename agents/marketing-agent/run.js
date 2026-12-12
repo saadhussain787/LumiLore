@@ -60,9 +60,11 @@ export class MarketingOrchestrator {
 
     const savedList = saved.posts || saved.markdownFiles || [];
     const manifestPath = saved.manifestPath || path.join(this.config.paths.linkedinDir, 'latest_linkedin_batch.json');
+    const publishResult = await this.linkedin.publishNextPost(posts, { dryRun: isDryRun });
 
     console.log(`  ✓ Generated ${posts.length} B2B leadership stories`);
     console.log(`  ✓ Saved ${savedList.length} markdown posts to ${this.config.paths.linkedinDir}`);
+    console.log(`  ✓ LinkedIn Auto-Publish: ${publishResult.published ? `LIVE (${publishResult.externalId})` : `Fallback (${publishResult.reason})`}`);
     console.log(`  ✓ Persisted batch manifest: ${path.basename(manifestPath)}`);
 
     return {
@@ -72,6 +74,7 @@ export class MarketingOrchestrator {
       totalGenerated: posts.length,
       savedFiles: savedList,
       manifestPath,
+      publishResult,
       posts
     };
   }
@@ -190,9 +193,11 @@ export class MarketingOrchestrator {
     const saved = this.gbp.saveGBPPosts(posts, {
       outputDir: this.config.paths.gbpDir
     });
+    const publishResult = await this.gbp.publishNextPost(posts, { dryRun: isDryRun });
 
     console.log(`  ✓ Generated ${posts.length} hyper-local Google Business Profile update posts`);
     console.log(`  ✓ Geotargeted across 4 Ontario service areas (Markham, GTA, Mississauga, York)`);
+    console.log(`  ✓ GBP Auto-Publish: ${publishResult.published ? `LIVE (${publishResult.externalId})` : `Fallback (${publishResult.reason})`}`);
     console.log(`  ✓ Persisted batch manifest: ${path.basename(saved.manifestPath)}`);
 
     return {
@@ -202,6 +207,7 @@ export class MarketingOrchestrator {
       totalPosts: posts.length,
       manifestPath: saved.manifestPath,
       savedFiles: saved.savedFiles,
+      publishResult,
       posts
     };
   }
