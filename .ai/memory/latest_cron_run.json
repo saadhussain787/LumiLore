@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-15T12:39:14.006Z",
+  "timestamp": "2026-12-15T12:43:25.421Z",
   "trigger": "cron",
   "dryRun": false,
   "radar": {
-    "timestamp": "2026-12-15T12:39:14.006Z",
+    "timestamp": "2026-12-15T12:43:25.421Z",
     "brand": "LumiLore Technologies",
     "canonicalDomain": "https://www.lumilore.ca",
     "founder": "Saad Sayed",
@@ -18,7 +18,7 @@
       "source": "calibrated_benchmark_cache",
       "url": "https://www.lumilore.ca",
       "strategy": "mobile",
-      "timestamp": "2026-12-15T12:39:14.381Z",
+      "timestamp": "2026-12-15T12:43:25.518Z",
       "performanceScore": 98,
       "seoScore": 100,
       "metrics": {
@@ -387,6 +387,12 @@
     },
     "history": [
       {
+        "timestamp": "2026-12-15T12:43:25.421Z",
+        "compositeRankingScore": 99,
+        "overallCitationScore": 98,
+        "performanceScore": 98
+      },
+      {
         "timestamp": "2026-12-15T12:39:14.006Z",
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
@@ -439,12 +445,6 @@
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
         "performanceScore": 98
-      },
-      {
-        "timestamp": "2026-10-27T16:35:10.444Z",
-        "compositeRankingScore": 99,
-        "overallCitationScore": 98,
-        "performanceScore": 98
       }
     ]
   },
@@ -454,7 +454,7 @@
     "dryRun": true
   },
   "seeder": {
-    "timestamp": "2026-12-15T12:39:14.395Z",
+    "timestamp": "2026-12-15T12:43:25.521Z",
     "totalBlueprints": 4,
     "blueprints": [
       {
@@ -525,18 +525,23 @@
     ]
   },
   "pr": {
-    "status": "PR_CREATION_FAILED",
+    "status": "PR_OPENED",
     "dryRun": false,
-    "prUrl": null,
-    "branch": "auto-seo/2026-12-15-5551",
+    "prUrl": "https://github.com/saadhussain787/LumiLore/pull/1",
+    "prNumber": 1,
+    "branch": "auto-seo/2026-12-15-7443",
+    "title": "chore(seo): add LumiLore LinkedIn Company Page to schema sameAs (autonomous-247-ai-voice-dispatch-mechanical-trades.html)",
     "reason": "Add official LumiLore LinkedIn Company Page to Schema.org sameAs entity graph in autonomous-247-ai-voice-dispatch-mechanical-trades.html",
-    "error": "GitHub PR API (403): GitHub Actions is not permitted to create or approve pull requests."
+    "filesChanged": [
+      "frontend/insights/autonomous-247-ai-voice-dispatch-mechanical-trades.html"
+    ],
+    "verificationPassed": true
   },
   "briefing": {
     "success": true,
     "dryRun": false,
-    "messageId": "010d01a279b6e018-ac09bb9f-9487-4506-97b8-e624014a6332-000000",
+    "messageId": "010d01a279bab990-38d53684-f4b5-4a29-ac71-7bb268a29a8c-000000",
     "recipient": "info@lumilore.ca",
-    "timestamp": "2026-12-15T12:39:17.887Z"
+    "timestamp": "2026-12-15T12:43:30.174Z"
   }
 }
