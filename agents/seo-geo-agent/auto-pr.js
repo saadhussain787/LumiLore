@@ -283,10 +283,17 @@ export class AutoPrEngine {
    * @returns {{ passed: boolean, steps: object[] }}
    */
   runVerificationSuite() {
+    const verifyScript = fs.existsSync(path.join(this.rootDir, 'scratch', 'verify_sprint47.mjs'))
+      ? 'scratch/verify_sprint47.mjs'
+      : 'agents/seo-geo-agent/verify_sprint47.mjs';
+    const auditScript = fs.existsSync(path.join(this.rootDir, 'scratch', 'audit_links.js'))
+      ? 'scratch/audit_links.js'
+      : 'agents/seo-geo-agent/audit_links.js';
+
     const commands = [
       { name: 'npm run build', cmd: 'npm run build' },
-      { name: 'verify_sprint47', cmd: 'node scratch/verify_sprint47.mjs' },
-      { name: 'audit_links', cmd: 'node scratch/audit_links.js' }
+      { name: 'verify_sprint47', cmd: `node ${verifyScript}` },
+      { name: 'audit_links', cmd: `node ${auditScript}` }
     ];
 
     const steps = [];
