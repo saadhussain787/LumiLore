@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-15T04:12:58.265Z",
+  "timestamp": "2026-12-15T12:39:14.006Z",
   "trigger": "cron",
   "dryRun": false,
   "radar": {
-    "timestamp": "2026-12-15T04:12:58.265Z",
+    "timestamp": "2026-12-15T12:39:14.006Z",
     "brand": "LumiLore Technologies",
     "canonicalDomain": "https://www.lumilore.ca",
     "founder": "Saad Sayed",
@@ -18,7 +18,7 @@
       "source": "calibrated_benchmark_cache",
       "url": "https://www.lumilore.ca",
       "strategy": "mobile",
-      "timestamp": "2026-12-15T04:12:58.386Z",
+      "timestamp": "2026-12-15T12:39:14.381Z",
       "performanceScore": 98,
       "seoScore": 100,
       "metrics": {
@@ -387,6 +387,12 @@
     },
     "history": [
       {
+        "timestamp": "2026-12-15T12:39:14.006Z",
+        "compositeRankingScore": 99,
+        "overallCitationScore": 98,
+        "performanceScore": 98
+      },
+      {
         "timestamp": "2026-12-15T04:12:58.265Z",
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
@@ -439,12 +445,6 @@
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
         "performanceScore": 98
-      },
-      {
-        "timestamp": "2026-10-27T16:35:03.948Z",
-        "compositeRankingScore": 99,
-        "overallCitationScore": 98,
-        "performanceScore": 98
       }
     ]
   },
@@ -454,7 +454,7 @@
     "dryRun": true
   },
   "seeder": {
-    "timestamp": "2026-12-15T04:12:58.387Z",
+    "timestamp": "2026-12-15T12:39:14.395Z",
     "totalBlueprints": 4,
     "blueprints": [
       {
@@ -525,18 +525,18 @@
     ]
   },
   "pr": {
-    "status": "VERIFICATION_FAILED",
+    "status": "PR_CREATION_FAILED",
     "dryRun": false,
     "prUrl": null,
-    "failedStep": "verify_sprint47",
-    "error": "node:internal/modules/cjs/loader:1433\n  throw err;\n  ^\n\nError: Cannot find module '/home/runner/work/LumiLore/LumiLore/scratch/verify_sprint47.mjs'\n    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)\n    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)\n    at Function._load (node:internal/modules/cjs/loader:1216:25)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n    at node:int",
-    "reason": "Add official LumiLore LinkedIn Company Page to Schema.org sameAs entity graph in autonomous-247-ai-voice-dispatch-mechanical-trades.html"
+    "branch": "auto-seo/2026-12-15-5551",
+    "reason": "Add official LumiLore LinkedIn Company Page to Schema.org sameAs entity graph in autonomous-247-ai-voice-dispatch-mechanical-trades.html",
+    "error": "GitHub PR API (403): GitHub Actions is not permitted to create or approve pull requests."
   },
   "briefing": {
     "success": true,
     "dryRun": false,
-    "messageId": "010d01a277e759f2-37f03254-2db2-496a-a22e-b1862cb83600-000000",
+    "messageId": "010d01a279b6e018-ac09bb9f-9487-4506-97b8-e624014a6332-000000",
     "recipient": "info@lumilore.ca",
-    "timestamp": "2026-12-15T04:13:00.414Z"
+    "timestamp": "2026-12-15T12:39:17.887Z"
   }
 }

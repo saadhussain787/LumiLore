@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T04:12:58.265Z",
+  "timestamp": "2026-12-15T12:39:14.006Z",
   "brand": "LumiLore Technologies",
   "canonicalDomain": "https://www.lumilore.ca",
   "founder": "Saad Sayed",
@@ -14,7 +14,7 @@
     "source": "calibrated_benchmark_cache",
     "url": "https://www.lumilore.ca",
     "strategy": "mobile",
-    "timestamp": "2026-12-15T04:12:58.386Z",
+    "timestamp": "2026-12-15T12:39:14.381Z",
     "performanceScore": 98,
     "seoScore": 100,
     "metrics": {
@@ -383,6 +383,12 @@
   },
   "history": [
     {
+      "timestamp": "2026-12-15T12:39:14.006Z",
+      "compositeRankingScore": 99,
+      "overallCitationScore": 98,
+      "performanceScore": 98
+    },
+    {
       "timestamp": "2026-12-15T04:12:58.265Z",
       "compositeRankingScore": 99,
       "overallCitationScore": 98,
@@ -432,12 +438,6 @@
     },
     {
       "timestamp": "2026-10-27T16:35:10.444Z",
-      "compositeRankingScore": 99,
-      "overallCitationScore": 98,
-      "performanceScore": 98
-    },
-    {
-      "timestamp": "2026-10-27T16:35:03.948Z",
       "compositeRankingScore": 99,
       "overallCitationScore": 98,
       "performanceScore": 98
