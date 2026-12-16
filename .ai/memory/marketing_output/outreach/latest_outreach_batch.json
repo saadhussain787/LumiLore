@@ -1,42 +1,14 @@
 {
-  "generatedAt": "2026-12-12T05:43:01.570Z",
-  "totalSequences": 5,
+  "generatedAt": "2026-12-16T06:14:55.442Z",
+  "totalSequences": 1,
   "author": "Saad Sayed",
   "sequences": [
     {
-      "company": "JTL Electric Ltd.",
+      "company": "GTA Plumbing & Heating (Sample Preview)",
       "pitch": "geo_booking_web",
-      "targetName": "Team",
+      "targetName": "Mark",
       "stagesCount": 3,
-      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=JTL%20Electric%20Ltd."
-    },
-    {
-      "company": "Max Trust Plumbing",
-      "pitch": "geo_booking_web",
-      "targetName": "Team",
-      "stagesCount": 3,
-      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Max%20Trust%20Plumbing"
-    },
-    {
-      "company": "Access Plumbing Services Inc.",
-      "pitch": "geo_booking_web",
-      "targetName": "Team",
-      "stagesCount": 3,
-      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Access%20Plumbing%20Services%20Inc."
-    },
-    {
-      "company": "Dima Plumbing",
-      "pitch": "geo_booking_web",
-      "targetName": "Team",
-      "stagesCount": 3,
-      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=Dima%20Plumbing"
-    },
-    {
-      "company": "Rooter Brothers Drains & Plumbing",
-      "pitch": "voice_dispatch",
-      "targetName": "Team",
-      "stagesCount": 3,
-      "calendarLink": "https://www.lumilore.ca/contact/?service=voice-dispatch&prospect=Rooter%20Brothers%20Drains%20%26%20Plumbing"
+      "calendarLink": "https://www.lumilore.ca/contact/?service=web-modernization&prospect=GTA%20Plumbing%20%26%20Heating%20(Sample%20Preview)"
     }
   ]
 }

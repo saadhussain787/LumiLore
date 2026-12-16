@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T05:42:57.918Z",
+  "updatedAt": "2026-12-16T06:14:55.204Z",
   "gbp": {
     "published": [],
     "tokenStatus": {
@@ -11,12 +11,20 @@
     }
   },
   "linkedin": {
-    "published": [],
+    "published": [
+      {
+        "postId": "story-a-cto-cloud-waste",
+        "title": "Story A: Cutting AWS Cloud Waste by 68%",
+        "contentHash": "36389a2a8301d98e",
+        "externalId": "urn:li:share:7538849118367088641",
+        "publishedAt": "2026-12-16T06:14:55.204Z"
+      }
+    ],
     "tokenStatus": {
-      "status": "error",
+      "status": "ok",
       "tokenHash": "37888f3fda63",
-      "lastCheckedAt": "2026-12-12T05:42:57.917Z",
-      "lastError": "Requested version 20250101 is not active"
+      "lastCheckedAt": "2026-12-16T06:14:54.713Z",
+      "lastError": null
     }
   }
 }

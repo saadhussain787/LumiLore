@@ -13,7 +13,7 @@ lat: 43.8828
 lng: -79.4403
 phone: "437-786-5864"
 tags: ["#AWSCloudToronto","#MarkhamTech","#ServerlessArchitecture","#FinOpsOntario","#WebModernization"]
-generatedAt: "2026-12-12T05:42:57.934Z"
+generatedAt: "2026-12-16T06:14:55.221Z"
 ---
 
 # Replace Bloated WordPress Monoliths with Sub-150ms Jamstack in Richmond Hill & Vaughan
