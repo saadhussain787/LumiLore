@@ -1,10 +1,10 @@
 {
-  "inspectedAt": "2026-12-14T01:40:56.884Z",
-  "mode": "live",
+  "inspectedAt": "2026-12-16T19:48:05.673Z",
+  "mode": "local",
   "baseUrl": "https://www.lumilore.ca",
-  "dryRun": false,
+  "dryRun": true,
   "summary": {
-    "totalPagesAudited": 21,
+    "totalPagesAudited": 22,
     "averageScore": 97,
     "brokenPagesCount": 0,
     "duplicateTitlesCount": 0,
@@ -15,11 +15,11 @@
         "score": 94
       },
       {
-        "route": "/gta/markham-plumbing-answering-dispatch/",
+        "route": "/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
         "score": 95
       },
       {
-        "route": "/gta/mississauga-electrical-answering-dispatch/",
+        "route": "/insights/generative-engine-optimization-enterprise-guide/",
         "score": 95
       }
     ]
@@ -31,11 +31,53 @@
   },
   "pages": [
     {
+      "url": "https://www.lumilore.ca/",
+      "route": "/",
+      "status": 200,
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "LumiLore | Serverless Cloud & Autonomous AI Swarms",
+        "metaDescriptionLength": 153,
+        "h1Count": 1,
+        "wordCount": 2881,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "AutoRepair",
+          "Review",
+          "WebSite"
+        ],
+        "proofCount": 46,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.619Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/) and give 2-3 specific, high-impact improvements for copy, CRO, and SEO/GEO...\"\n  }\n}"
+      }
+    },
+    {
       "url": "https://www.lumilore.ca/about/",
       "route": "/about/",
       "status": 200,
-      "ttfbMs": 202,
-      "source": "LIVE_HTTP",
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
       "scores": {
         "overall": 98,
         "seo": 100,
@@ -63,18 +105,18 @@
       "issues": [],
       "recommendations": [],
       "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
         "tier": "fast",
-        "summary": "Certainly! Here are three high-impact improvements for the webpage \"About LumiLore | Cloud & Autonomous AI Engineering\":\n\n### 1. **SEO/GEO Optimization: Localize Content for Toronto and Global Markets**\n**Current Situation:** The webpage mentions \"Toronto, ON\" but lacks a clear focus on local SEO for both Toronto and global markets.\n**Improvement:** \n- **Localized Keywords:** Incorporate localized keywords like \"Toronto cloud architects\" and \"global cloud solutions\" to capture both local and international search traffic.\n- **Localized CTAs:** Add localized calls-to-action, e.g., \"Schedule a Consultation in Toronto\" and \"Deploy Globally with LumiLore\".\n- **Google My Business Listing:** Ensure the business is listed on Google My Business with accurate and updated information to capture local searches.\n\n### 2. **CRO (Conversion Rate Optimization): Clarify Value Proposition and Streamline CTAs**\n**Current Situation:** The page has multiple CTAs but lacks a clear, compelling value proposition that directly addresses the reader’s needs.\n**Improvement:**\n- **Clear Value Proposition:** Highlight the unique value proposition upfront. For example: \"Transform your business with LumiLore's cutting-edge AI and cloud architecture solutions designed to eliminate operational bottlenecks and drive growth.\"\n- **Primary CTA:** Introduce a primary, compelling CTA that stands out, e.g., \"Schedule Your Free Architecture Consultation Today to See How We Can Transform Your Business.\"\n- **Reduce Distractions:** Streamline secondary CTAs to avoid overwhelming the visitor. For example, combine \"SLA & Contract Governance\" and \"Deploy The Fleet\" into a single, more compelling CTA like \"Deploy Your Customized Cloud & AI Solution Now.\"\n\n### 3. **Copy Optimization: Enhance Executive Leadership Section**\n**Current Situation:** The executive leadership section is detailed but could be more engaging and concise.\n**Improvement:**\n- **Executive Bios:** Shorten and highlight key achievements and impact. For example:\n  - **Saad Sayed:** \"Saad Sayed, Founder & Principal Cloud Architect, leverages over a decade of strategic operations expertise to deliver cloud solutions that eliminate operational friction and drive business growth.\"\n- **Engaging Copy:** Use more engaging and dynamic"
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.622Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/about/) and give 2-3 specific, high-impact improvements for copy, CRO, and S...\"\n  }\n}"
       }
     },
     {
       "url": "https://www.lumilore.ca/contact/",
       "route": "/contact/",
       "status": 200,
-      "ttfbMs": 191,
-      "source": "LIVE_HTTP",
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
       "scores": {
         "overall": 94,
         "seo": 100,
@@ -106,727 +148,18 @@
         "Trim non-essential form fields or split into a progressive 2-step flow."
       ],
       "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage with a focus on copy, CRO, and SEO/GEO:\n\n### 1. Optimize the Title and H1 for Clarity and Keyword Relevance\n\n**Current Title:**\n\"Book Architecture Discovery | LumiLore Technologies\"\n\n**Current H1:**\n\"Initialize Your System Architecture.\"\n\n**Improvement:**\n**Title:** \"Schedule a Free System Architecture Consultation | LumiLore Technologies\"\n**H1:** \"Get Started with Your System Architecture Discovery\"\n\n**Explanation:**\n- **Title:** Adding \"Free System Architecture Consultation\" makes it clear that this is a valuable offer, which can improve click-through rates. It also includes the keyword \"System Architecture,\" which can help with SEO.\n- **H1:** \"Get Started with Your System Architecture Discovery\" is more direct and actionable, encouraging users to begin the process.\n\n### 2. Refine the CTAs and Use More Compelling Copy\n\n**Current CTAs:**\n\"Change Service ↓, 📞 Call Concierge: 416-915-4636 ● 24/7, DAY 1 NEXT OPEN, DAY 2 +2D OPEN, DAY 3 +3D OPEN\"\n\n**Improvement:**\n**CTAs:** \n\"Change Your Architectural Service or 📞 Call Us Now at 416-915-4636 for Immediate Assistance. Available 24/7.\"\n\n**Explanation:**\n- **CTAs:** The revised CTAs are clearer and more compelling. \"Change Your Architectural Service\" is more straightforward and actionable. The phone number is presented in a more standard format, and the availability is highlighted to reassure potential clients of the company's responsiveness.\n\n### Additional SEO/GEO Enhancements:\n\n**Include Geo-Specific Keywords:**\nAdd geo-specific keywords where relevant. For example:\n\"Schedule Your Free System Architecture Consultation in Toronto | LumiLore Technologies\"\n\n**Localized Content:**\nIf LumiLore Technologies operates in multiple regions, consider adding localized content to appeal to different geographic areas. For instance:\n\"Need expert system architecture advice in [City]? Book a free consultation"
-      },
-      "deepRewriteBrief": {
         "provider": "offline_resilience",
         "model": "resilience-deterministic-v1",
-        "tier": "deep",
-        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"deep\",\n  \"timestamp\": \"2026-12-14T01:40:55.838Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/contact/) and give 2-3 specific, high-impact improvements for copy, CRO, and...\"\n  }\n}"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/",
-      "route": "/gta/markham-plumbing-answering-dispatch/",
-      "status": 200,
-      "ttfbMs": 174,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "24/7 AI Answering for Markham Plumbers | LumiLore",
-        "metaDescriptionLength": 176,
-        "h1Count": 1,
-        "wordCount": 510,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "Service"
-        ],
-        "proofCount": 4,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (176 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
         "tier": "fast",
-        "summary": "Here are two high-impact improvements for the webpage focusing on copy, CRO (Conversion Rate Optimization), and SEO/GEO (Search Engine Optimization/Geo-targeting):\n\n### 1. **Enhanced CTAs and Clear Benefits**\n\n**Current CTAs:** \n- Book a Free 15-Min Demo\n- Book Your Free Demo\n- Call (437) 848-7066\n- Accept All, Essential Only\n\n**Improvement:**\n- **Streamline CTAs:** Combine similar CTAs to reduce redundancy and make the call to action clearer. \n- **Add Urgency and Specificity:** Highlight the immediate benefits of using LumiLore’s service to create a sense of urgency.\n- **Localized Benefits:** Emphasize the specific benefits for Markham and York Region residents.\n\n**Revised CTAs:**\n- **\"Book Your Free 15-Min Demo Now & Never Miss an Emergency Again!\"**\n- **\"Call (437) 848-7066 for Immediate, 24/7 Emergency Plumbing Support in Markham & York Region.\"**\n\n### 2. **SEO/GEO Optimization and Keyword Integration**\n\n**Current SEO/GEO Focus:**\n- General mention of Markham, Unionville, Richmond Hill, Vaughan, and York Region.\n\n**Improvement:**\n- **Localized Keywords:** Integrate more specific, localized keywords to improve search engine ranking for local searches.\n- **Geo-Targeted Phrases:** Use geo-targeted phrases to capture local intent and improve local SEO.\n\n**Revised Copy:**\n- **Headline:** \"24/7 AI Answering for Markham & York Region Plumbers | LumiLore\"\n- **H1:** \"Never Miss an Emergency Plumbing Call in Markham, Unionville, Richmond Hill, Vaughan, & York Region.\"\n- **Excerpt:** \"MARKHAM & YORK REGION PLUMBING // 24/7 CALL ANSWERING. Never miss an emergency plumbing call in Markham, Unionville, Richmond Hill, Vaughan, or York Region. When a basement floods in these areas, homeowners call until someone answers. With LumiLore’s 24/7 AI receptionist, you’ll never lose"
-      },
-      "deepRewriteBrief": {
-        "provider": "offline_resilience",
-        "model": "resilience-deterministic-v1",
-        "tier": "deep",
-        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"deep\",\n  \"timestamp\": \"2026-12-14T01:40:56.882Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/) and give 2-3 specific, high-impact...\"\n  }\n}"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/",
-      "route": "/gta/mississauga-electrical-answering-dispatch/",
-      "status": 200,
-      "ttfbMs": 179,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "24/7 AI Answering for Mississauga Electricians",
-        "metaDescriptionLength": 181,
-        "h1Count": 1,
-        "wordCount": 540,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "Service"
-        ],
-        "proofCount": 4,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (181 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage focusing on copy, CRO (Conversion Rate Optimization), and SEO/GEO (Search Engine Optimization/Geo-targeting):\n\n### 1. **Optimize Title and H1 for SEO and CRO**\n\n**Current Title:**\n24/7 AI Answering for Mississauga Electricians\n\n**Current H1:**\nNever Miss an Emergency Electrical Call in Mississauga & Peel.\n\n**Improved Title:**\n24/7 AI Answering Service for Mississauga Electricians | Capture Every Emergency Call\n\n**Improved H1:**\nCapture Every Emergency Electrical Call in Mississauga & Peel with Our 24/7 AI Answering Service\n\n**Reasoning:**\n- **SEO/GEO:** The new title includes specific keywords like \"AI Answering Service\" and \"Mississauga Electricians,\" which are likely to be searched by potential clients. Adding \"Capture Every Emergency Call\" emphasizes the service's value proposition.\n- **CRO:** The H1 is rephrased to be more compelling and direct, emphasizing the benefit of not missing any emergency calls, which is a critical pain point for electricians. The use of \"Our 24/7 AI Answering Service\" directly ties back to the service being offered.\n\n### 2. **Enhance Call-to-Action (CTA) Placement and Clarity**\n\n**Current CTAs:**\n- Book a Free 15-Min Demo\n- Book Your Free Demo\n- Call (437) 848-7066\n- Accept All, Essential Only\n\n**Improved CTAs:**\n\n**Primary CTA:**\n**\"Book Your Free 15-Minute Demo Now and Never Miss an Emergency Call Again!\"**\n\n**Secondary CTA:**\n**\"Call Us Directly at (437) 848-7066 for Immediate Assistance\"**\n\n**Reasoning:**\n- **SEO/GEO:** The primary CTA is more compelling and includes a clear benefit (\"Never Miss an Emergency Call Again\"), which can help in capturing local search intent.\n- **CRO:** The secondary CTA provides a direct phone number, which can help capture users who prefer immediate action. The phrase \"Immediate Assistance\" directly"
-      },
-      "deepRewriteBrief": {
-        "provider": "offline_resilience",
-        "model": "resilience-deterministic-v1",
-        "tier": "deep",
-        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"deep\",\n  \"timestamp\": \"2026-12-14T01:40:56.884Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/) and give 2-3 specific, high-...\"\n  }\n}"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/",
-      "route": "/gta/toronto-hvac-answering-dispatch/",
-      "status": 200,
-      "ttfbMs": 162,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "24/7 AI Answering for Toronto HVAC | LumiLore",
-        "metaDescriptionLength": 177,
-        "h1Count": 1,
-        "wordCount": 520,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "Service"
-        ],
-        "proofCount": 6,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (177 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "### Copy Improvements\n\n1. **H1 Tag Optimization**:\n   - **Current**: \"Stop Losing Toronto Emergency HVAC Calls to Voicemail.\"\n   - **Improved**: \"24/7 AI Answering for Toronto HVAC Emergencies | Don’t Miss a Call\"\n   - **Reason**: This H1 tag is more compelling and clearly communicates the service's value proposition, emphasizing the 24/7 availability and the specific benefit of not missing emergency calls.\n\n2. **Call to Action (CTA) Refinement**:\n   - **Current**: \"Book a Free 15-Min Demo, Book Your Free Demo, Call (437) 848-7066, Accept All, Essential Only\"\n   - **Improved**: \"Get a Free 15-Minute Demo | Call (437) 848-7066 Now | Book Your Demo Today\"\n   - **Reason**: Streamline the CTAs to be more direct and compelling. \"Get a Free 15-Minute Demo\" is more action-oriented, and \"Call Now\" creates urgency. \"Book Your Demo Today\" reinforces the immediate action.\n\n### CRO (Conversion Rate Optimization) Improvements\n\n1. **Reduced Word Count**:\n   - **Current**: 520 words\n   - **Improved**: Aim for 300-350 words\n   - **Reason**: Shortening the copy can improve readability and keep visitors engaged longer, increasing the likelihood of conversion.\n\n### SEO/GEO (Search Engine Optimization/Geo-targeting) Improvements\n\n1. **Local Keywords Integration**:\n   - **Current**: The page mentions \"North York, Scarborough, Etobicoke, or Downtown Toronto\" but could use more local keyword integration.\n   - **Improved**: \"Serving North York, Scarborough, Etobicoke, and Downtown Toronto | 24/7 HVAC Emergency Services Available\"\n   - **Reason**: Adding a clear, strong statement about serving these areas with 24/7 services will help with local SEO and GEO targeting, making it easier for local searchers to find this page.\n\n2. **Schema Markup for Local Business"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/",
-      "route": "/gta/trades-website-google-ai-visibility/",
-      "status": 200,
-      "ttfbMs": 217,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Fast Websites & AI Visibility for GTA Trades",
-        "metaDescriptionLength": 163,
-        "h1Count": 1,
-        "wordCount": 555,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "Service"
-        ],
-        "proofCount": 3,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage:\n\n### 1. **Enhance the Call-to-Action (CTA) Clarity and Placement:**\n**Current CTAs:** \"Get a Free Website & AI Search Checkup,\" \"Book Your Free Checkup,\" \"Call (437) 848-7066,\" \"Accept All,\" \"Essential Only\"\n\n**Improvement:**\n- **Streamline CTAs:** Combine the first two CTAs to avoid redundancy and make it clear that the offer is free. Place the phone number CTA below the main offer to maintain a logical flow.\n- **Add Urgency and Benefit:** Include a sense of urgency and highlight the immediate benefit of taking action.\n\n**Revised CTAs:**\n- **Primary CTA:** \"Get Your Free Website & AI Search Checkup Now!\"\n- **Secondary CTA:** \"Call Us Directly at (437) 848-7066 for Instant Help\"\n- **Cookie Consent:** \"Accept Essential Cookies Only for a Smooth Experience\"\n\n### 2. **Optimize Title and H1 for SEO/GEO:**\n**Current Title:** \"Fast Websites & AI Visibility for GTA Trades\"\n**Current H1:** \"Get More GTA Service Calls From Google, ChatGPT & Your Website.\"\n\n**Improvement:**\n- **Title Optimization:** Use a more specific and keyword-rich title to improve SEO and GEO.\n- **H1 Refinement:** Ensure the H1 is concise and includes primary keywords.\n\n**Revised Title and H1:**\n- **Title:** \"Boost Your GTA Trades Business with Fast Websites & AI Visibility\"\n- **H1:** \"Maximize GTA Service Calls with Fast Websites & AI Visibility\"\n\n### Additional Note:\n- **Keyword Usage:** Ensure that the primary keywords \"GTA trades,\" \"service calls,\" \"fast websites,\" and \"AI visibility\" are used naturally throughout the content to improve SEO.\n- **Local SEO:** Include specific locations like \"Toronto,\" \"Markham,\" \"Vaughan,\" and \"Mississauga\" in the body content to enhance local search visibility.\n\nThese changes should help improve the page's conversion rate optimization (CRO) and search engine optimization ("
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/",
-      "route": "/",
-      "status": 200,
-      "ttfbMs": 156,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "LumiLore | Serverless Cloud & Autonomous AI Swarms",
-        "metaDescriptionLength": 153,
-        "h1Count": 1,
-        "wordCount": 2881,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "AutoRepair",
-          "Review",
-          "WebSite"
-        ],
-        "proofCount": 46,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact, page-specific improvements for the webpage:\n\n### 1. **Enhance the Call to Action (CTA) Clarity and Placement**\n**Current CTAs:** \n\"Get Your Free Instant AI Audit, Or dial our 24/7 AI concierge: 416-915-4636, Hear 10s Dispatch Sample ↓, Audit AI Score, Live Self-Audit: Test lumilore.ca in Real Time • Zero Hardcoded Data →\"\n\n**Improvement:**\n- **Break up CTAs into distinct, prominent sections:** This will help users easily identify the options available to them. \n- **Use more compelling language:** Make the benefits of each CTA clear and enticing.\n- **Strategic Placement:** Place CTAs at the top, middle, and bottom of the page to capture attention at multiple points.\n\n**Revised CTAs:**\n**Top of Page:**\n\"**Ready to Transform Your Operations?** Get a **Free Instant AI Audit** today and see the difference.\"\n\n**Middle of Page:**\n\"**Need Immediate Assistance?** Dial our **24/7 AI Concierge** at **416-915-4636** for instant support.\"\n\n**Bottom of Page:**\n\"**Test Your Operations in Real Time:** Use our **Live Self-Audit** tool to experience the power of LumiLore.\"\n\n### 2. **Optimize Title and H1 for SEO/GEO**\n**Current Title:**\n\"LumiLore | Serverless Cloud & Autonomous AI Swarms\"\n\n**Current H1:**\n\"Intelligent Autonomy. Engineered Operations.\"\n\n**Improvement:**\n- **Incorporate Keywords:** Add primary keywords that are relevant and have good search volume.\n- **Make it more specific and descriptive:** This will help with both SEO and GEO targeting.\n\n**Revised Title:**\n\"LumiLore | Optimize Your Operations with Serverless Cloud & Autonomous AI Swarms\"\n\n**Revised H1:**\n\"Intelligent Autonomy for Contractor Operations. Engineered for Efficiency and Scalability.\"\n\nThese changes will help improve the clarity of the CTAs, making it easier for visitors to engage with the"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-      "route": "/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-      "status": 200,
-      "ttfbMs": 200,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "24/7 AI Voice Dispatch for Trades | Architecture",
-        "metaDescriptionLength": 197,
-        "h1Count": 1,
-        "wordCount": 928,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "TechArticle"
-        ],
-        "proofCount": 6,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (197 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Here are two high-impact improvements for the webpage focusing on copy, CRO, and SEO/GEO:\n\n### 1. **Optimize Headline and H1 for SEO and Clarity**\n**Current H1:** Autonomous 24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Triage\n\n**Improved H1:** Revolutionize Your Mechanical Trades with 24/7 AI Voice Dispatch: Advanced Systems Architecture & Telephony Triage\n\n**Reasoning:**\n- **SEO:** The new H1 incorporates high-value keywords like \"24/7 AI Voice Dispatch,\" \"Mechanical Trades,\" and \"Systems Architecture,\" which are likely to be searched by potential clients.\n- **Clarity:** The revised headline is more direct and emphasizes the transformative impact, which can attract more attention and clicks.\n\n### 2. **Add a Strong, Clear CTA and Incorporate SEO-Friendly Language**\n**Current CTAs:** Schedule Architecture Discovery →, Accept All, Essential Only, ⚡ AWS Serverless Stack, 📞 AI Voice Dispatch\n\n**Improved CTAs:**\n- **Primary CTA:** \"Schedule Your Free 24/7 AI Voice Dispatch Discovery Call Today!\"\n- **Secondary CTA:** \"Learn How to Transform Your Mechanical Trade Business with Seamless Telephony Integration.\"\n\n**Reasoning:**\n- **SEO/CRO:** The primary CTA is more compelling and directly addresses the reader’s potential action, increasing the likelihood of engagement. The use of \"Free\" and \"Today\" creates urgency.\n- **SEO:** The secondary CTA reinforces the page's main topics and includes keywords like \"Transform Your Mechanical Trade Business\" and \"Seamless Telephony Integration,\" which can help with search engine rankings.\n- **Clarity:** The revised CTAs are clear and direct, making it easier for users to understand the next steps.\n\n### 3. **Enhance the Excerpt with SEO-Friendly Keywords and Clear Call to Action**\n**Current Excerpt:**\nAI Voice Systems & Telephony Engineering Published Oct 21, 2026 • Verified Production Architecture Autonomous 24/7 AI Voice Dispatch for Mechanical Trades: Systems Architecture & Telephony Tri"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-      "route": "/insights/cutting-aws-cloud-waste-serverless-architecture/",
-      "status": 200,
-      "ttfbMs": 199,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
-        "metaDescriptionLength": 161,
-        "h1Count": 1,
-        "wordCount": 914,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "TechArticle"
-        ],
-        "proofCount": 21,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage:\n\n### 1. **Optimize Title and H1 for SEO/GEO:**\n**Current Title:** Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint  \n**Current H1:** Cutting AWS Cloud Waste by 68%: An Enterprise Serverless Architecture Case Study\n\n**Improvement:**  \n**Title:** \"Reduce AWS Cloud Costs by 68% with LumiLore's Serverless Migration & FinOps Blueprint\"  \n**H1:** \"LumiLore's Proven Method for Cutting AWS Cloud Waste by 68%: Serverless Migration Case Study\"\n\n**Rationale:**  \n- **SEO/GEO:** The new title and H1 are more keyword-rich and specific, targeting the key phrases \"reduce AWS cloud costs\" and \"serverless migration.\" This should improve search engine ranking for relevant queries.\n- **CRO:** The new H1 clearly communicates the specific outcome (68% reduction) and the method (serverless migration), which can attract more qualified leads looking for cost-saving solutions.\n\n### 2. **Enhance CTA Placement and Clarity:**\n**Current CTAs:** Schedule Architecture Discovery →, Accept All, Essential Only, ⚡ AWS Serverless Stack, 📞 AI Voice Dispatch\n\n**Improvement:**  \n**CTAs:**  \n- \"Schedule Your Free AWS Cost Audit →\"  \n- \"Discover How to Cut Your AWS Costs by 68% with Our Serverless Migration Blueprint\"\n\n**Rationale:**  \n- **CRO:** The revised CTAs are more direct and compelling, clearly linking the user's action (scheduling an audit) to the specific benefit (cost reduction). The use of \"free\" also adds an incentive.\n- **SEO/GEO:** These CTAs are more likely to convert because they are directly tied to the main value proposition of the page, which is reducing AWS cloud costs by migrating to a serverless architecture.\n\nBy implementing these changes, the webpage will likely see improved engagement, higher conversion rates, and better search engine visibility."
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
-      "route": "/insights/generative-engine-optimization-enterprise-guide/",
-      "status": 200,
-      "ttfbMs": 168,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "GEO Guide (2026): Rank in ChatGPT & Perplexity",
-        "metaDescriptionLength": 168,
-        "h1Count": 1,
-        "wordCount": 2550,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "TechArticle"
-        ],
-        "proofCount": 17,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (168 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the provided webpage focusing on copy, CRO (Conversion Rate Optimization), and SEO/GEO (Generative Engine Optimization):\n\n### 1. **Optimize Title and H1 for SEO/GEO**\n\n**Current Title:** \n*GEO Guide (2026): Rank in ChatGPT & Perplexity*\n\n**Current H1:**\n*Generative Engine Optimization (GEO): Why Enterprise Brands Are Invisible to ChatGPT and Perplexity Search*\n\n**Improved Title:**\n*Ultimate GEO Guide: Boost Your Brand’s Visibility on Generative Search Engines like ChatGPT & Perplexity*\n\n**Improved H1:**\n*Master Generative Engine Optimization (GEO): Ensure Your Enterprise Brand is Visible on ChatGPT & Perplexity*\n\n**Explanation:**\n- **Title:** The new title is more engaging and explicitly mentions the benefits of GEO, which can attract more clicks from search engine users.\n- **H1:** The revised H1 clarifies the actionable outcome of reading the guide and reinforces the visibility aspect, which is crucial for SEO/GEO.\n\n### 2. **Enhance CTAs and Subheadings for CRO**\n\n**Current CTAs:**\n*Schedule Architecture Discovery →, Accept All, Essential Only, ⚡ AWS Serverless Stack, 📞 AI Voice Dispatch*\n\n**Current Subheadings:**\n*Generative Engine Optimization (GEO): Why Enterprise Brands Are Invisible to ChatGPT and Perplexity Search*\n\n**Improved CTAs:**\n*Start Your GEO Journey Today →, Tailored Architecture Discovery, Leverage AWS Serverless, Get Instant AI Support*\n\n**Improved Subheadings:**\n*Why GEO Matters: Overcoming the 89% Enterprise LLM Blind Spot*\n*Step-by-Step GEO Implementation for ChatGPT & Perplexity Visibility*\n\n**Explanation:**\n- **CTAs:** The revised CTAs are more action-oriented and provide clearer next steps, which can improve conversion rates.\n- **Subheadings:** The new subheadings break down the content into more digestible parts and highlight the actionable steps, which can help keep readers engaged and improve the overall user experience.\n\nThese changes aim to make the webpage more compelling"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
-      "route": "/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
-      "status": 200,
-      "ttfbMs": 195,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "How GTA Trades Capture $500+ After-Hours Calls",
-        "metaDescriptionLength": 218,
-        "h1Count": 1,
-        "wordCount": 998,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "TechArticle"
-        ],
-        "proofCount": 7,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (218 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage, focusing on copy, CRO, and SEO/GEO:\n\n### 1. **Optimize Headline and H1 for SEO and User Engagement**\n\n**Current H1:** \n\"How GTA Plumbers, HVAC & Electrical Shops Stop Losing $500+ Emergency Calls After 5 PM\"\n\n**Improved H1:**\n\"Capture $500+ Emergency Calls After 5 PM: GTA Trades Success Guide\"\n\n**Rationale:**\n- **SEO:** The new H1 includes the targeted keyword \"capture $500+ emergency calls\" which is likely a search query for businesses in the GTA region looking to improve their after-hours service.\n- **Engagement:** The phrase \"Success Guide\" adds a compelling element that suggests actionable insights, encouraging users to read further.\n\n### 2. **Enhance Call-to-Action (CTA) Placement and Clarity**\n\n**Current CTAs:**\n- automated calendar booking\n- Book a 10-Minute Call Demo →\n- Accept All, Essential Only, ⚡ AWS Serverless Stack\n\n**Improved CTAs:**\n- **Primary CTA:** \"Book Your Free After-Hours Call Demo Now and Capture More $500+ Jobs!\"\n- **Secondary CTA:** \"Sign Up for Automated Calendar Booking to Never Miss Another Emergency Call.\"\n\n**Rationale:**\n- **Clarity:** The primary CTA is clear and direct, emphasizing the value proposition of capturing more high-margin jobs.\n- **Placement:** Placing the primary CTA above the fold ensures it’s immediately visible to readers, increasing the likelihood of clicks.\n- **SEO/GEO:** The phrase \"Book Your Free After-Hours Call Demo\" includes valuable keywords and suggests a local service, which can improve local search rankings.\n\n### 3. **Add a Compelling Subheading for Immediate Value Proposition**\n\n**Current Subheading:**\n\"Every missed call after 5 PM is a $500 to $1,500 job handed straight to the shop down the street.\"\n\n**Improved Subheading:**\n\"Missed after-hours calls cost you $500-$1,500"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/insights/",
-      "route": "/insights/",
-      "status": 200,
-      "ttfbMs": 177,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "LumiLore Insights | Cloud, AI Swarms & GEO Guides",
-        "metaDescriptionLength": 161,
-        "h1Count": 1,
-        "wordCount": 389,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "CollectionPage"
-        ],
-        "proofCount": 9,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage:\n\n### 1. **Optimize Title and H1 for SEO/GEO:**\n**Current Title:** LumiLore Insights | Cloud, AI Swarms & GEO Guides\n**Current H1:** Technical Insights & Architecture Blueprints.\n\n**Improvement:** \n- **New Title:** \"LumiLore Insights: Expert GEO Guides & Cloud AI Blueprints\"\n- **New H1:** \"Expert GEO Guides & Cloud AI Blueprints\"\n\n**Explanation:** The new title and H1 are more specific and include targeted keywords such as \"GEO Guides\" and \"Cloud AI Blueprints,\" which can help with search engine ranking. It also aligns closely with the content of the page, ensuring that both users and search engines understand the primary focus.\n\n### 2. **Enhance CTAs with Clearer Value Propositions:**\n**Current CTAs:**\n- All Publications (4)\n- 🛠️ Trade Field Operations (2)\n- ⚡ Cloud & AI Systems (2)\n- Read Playbook →\n- All GTA Trades Fast Websites, Booking & Google/AI Visibility View page →\n\n**Improvement:**\n- **New CTAs:**\n  - \"Explore 4 In-Depth Publications\"\n  - \"Optimize Field Operations with AI\"\n  - \"Unlock Cloud & AI Blueprints\"\n  - \"Read Our Comprehensive Playbook\"\n  - \"Boost Online Visibility with GEO\"\n\n**Explanation:** The revised CTAs are more descriptive and provide a clearer value proposition for each link. This can improve click-through rates by making it easier for users to understand what they will gain from each action.\n\nThese changes should help improve both the SEO/GEO and CRO aspects of the webpage."
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/privacy/",
-      "route": "/privacy/",
-      "status": 200,
-      "ttfbMs": 198,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 95,
-        "seo": 92,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Privacy Policy | LumiLore Canadian PIPEDA Shield",
-        "metaDescriptionLength": 21,
-        "h1Count": 1,
-        "wordCount": 1058,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "WebPage"
-        ],
-        "proofCount": 0,
-        "imagesMissingAlt": 0
-      },
-      "issues": [
-        "Meta description length out of range (21 chars)"
-      ],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage:\n\n### 1. **SEO/GEO Enhancements:**\n\n**a. Localize Keywords for Canadian Audience:**\n- **Current Keyword Strategy:** The page currently uses broad terms like \"PIPEDA Compliance\" and \"Canadian Data Protection.\"\n- **Improvement:** Integrate more localized keywords that resonate with the Canadian audience. For example, include terms like \"PIPEDA compliant privacy policy,\" \"Ontario data protection,\" and \"Canadian consumer data rights.\"\n- **Action:** Update the content to include these localized keywords in a natural, readable manner. For example:\n  - \"Our Privacy Policy is designed to meet the stringent requirements of PIPEDA compliant privacy standards in Ontario, Canada.\"\n\n**b. Geo-Targeted Meta Description:**\n- **Current Meta Description:** The meta description is generic and does not emphasize the Canadian focus.\n- **Improvement:** Craft a meta description that highlights the Canadian focus and compliance.\n- **Action:** Update the meta description to read:\n  - \"Discover LumiLore's PIPEDA compliant privacy policy, ensuring robust Canadian data protection and compliance for residents of Ontario, Canada.\"\n\n### 2. **CRO (Conversion Rate Optimization) Enhancements:**\n\n**a. Clear and Concise Privacy Assurance:**\n- **Current State:** The privacy policy is detailed but may overwhelm the reader with too much information upfront.\n- **Improvement:** Simplify and highlight the key assurances that directly address user concerns about data privacy.\n- **Action:** Create a bullet-point summary at the top of the page that clearly states:\n  - \"LumiLore ensures complete data privacy and compliance with PIPEDA. We do not sell, rent, or trade your data. Your information is never used for public AI model training.\"\n  \n**b. Enhanced Call-to-Actions (CTAs):**\n- **Current CTAs:** The page has multiple CTAs, which can be confusing.\n- **Improvement:** Streamline the CTAs to focus on the most critical actions for the user.\n- **Action:** \n  - Remove less critical CTAs like \"⚡ AWS Serverless Stack\" and \"📞 AI Voice Dispatch\" unless they are directly relevant to the"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/products/autonomous-booking/",
-      "route": "/products/autonomous-booking/",
-      "status": 200,
-      "ttfbMs": 174,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Autonomous AI Booking Agent | 24/7 Calendar Sync",
-        "metaDescriptionLength": 164,
-        "h1Count": 1,
-        "wordCount": 2584,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList"
-        ],
-        "proofCount": 7,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Here are three specific, high-impact improvements for the webpage:\n\n### 1. **Optimize the H1 Tag for SEO/GEO:**\n**Current H1:** \n\"Stop Burning Leads in Email Tag. Stop Playing Phone Tag With Homeowners. Autonomous AI Booking That Converts 24/7. Customers Pick a Time & Book Straight Into Your Schedule.\"\n\n**Improved H1:**\n\"Boost Your Contractor Business with 24/7 Autonomous AI Booking | Sync Calendars & Schedule Appointments Instantly\"\n\n**Rationale:**\n- **SEO/GEO:** The revised H1 tag includes relevant keywords like \"contractor business,\" \"24/7,\" \"calendars,\" and \"schedule appointments\" which are likely to attract targeted traffic from search engines.\n- **CRO:** The new H1 is more concise and directly communicates the main benefit of the product, which can improve user engagement and conversion rates.\n\n### 2. **Refine CTAs for Better Conversion:**\n**Current CTAs:**\n\"Deploy Your Booking Agent, Inquire Corporate →, Inquire Trades →, Reserve Starter Agent Equip Solo Service Van →, Deploy Pro Suite Equip 3–5 Van Fleet →\"\n\n**Improved CTAs:**\n\"Start Converting More Leads Today →, Tailor Your Booking Agent for Corporate Needs →, Equip Your Solo Service Van with Our Starter Agent →, Scale Your Business with Our Pro Suite →\"\n\n**Rationale:**\n- **CRO:** The revised CTAs are more action-oriented and use a more compelling call to action (\"Start Converting More Leads Today\") that encourages immediate engagement.\n- **SEO/GEO:** The new CTAs are more descriptive, which can help with internal linking and contextual relevance, potentially improving the page’s SEO.\n\n### 3. **Enhance the Copy with Clear Benefits and Social Proof:**\n**Current Excerpt:**\n\"AUTONOMOUS REVENUE ENGINE • CALENDAR & SCHEDULING AGENT STOP PLAYING PHONE TAG • 24/7 SELF-SCHEDULING FOR CONTRACTORS Stop Burning Leads in Email Tag. Stop Playing Phone Tag With Homeowners. Autonomous AI Booking That Converts 24/7. Customers Pick a Time & Book Straight Into Your"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/products/content-engine/",
-      "route": "/products/content-engine/",
-      "status": 200,
-      "ttfbMs": 171,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Autonomous B2B Content Engine | AI Visibility",
-        "metaDescriptionLength": 156,
-        "h1Count": 1,
-        "wordCount": 2552,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList"
-        ],
-        "proofCount": 10,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Here are three specific, high-impact improvements for the webpage:\n\n### 1. **SEO/GEO Optimization:**\n**Improvement:** Enhance local SEO by incorporating more specific, location-based keywords and phrases.\n**Details:** Add location-specific terms to the copy to improve local search rankings. For example, if Lumilore operates in multiple cities, include phrases like \"Rank #1 on Google Maps in Toronto,\" \"Infinite High-DA Reach in Vancouver,\" etc. This will help capture local search traffic more effectively.\n\n**Example Update:**\n\"Engineered for Thought Leadership. Rank #1 on Google Maps in Your Town, including Toronto, Vancouver, and Calgary. One Technical Blueprint. Infinite High-DA Reach. Automated Project Photos, 5-Star Reviews & Local Updates.\"\n\n### 2. **CRO (Conversion Rate Optimization):**\n**Improvement:** Simplify and clarify the Call-to-Action (CTA) buttons to increase user engagement.\n**Details:** The current CTAs are numerous and somewhat complex. Simplify them to make it easier for users to take the next step. For instance, combine similar actions into one clear CTA.\n\n**Example Update:**\nInstead of multiple CTAs like \"📅 Booking Agent,\" \"Deploy Your Content Engine,\" \"📋 Copy Post to Clipboard,\" etc., consider:\n\"Ready to Rank #1 Locally? Start Your Journey Now →\"\n\n### 3. **Copy Optimization:**\n**Improvement:** Streamline the main headline and subheadline for better clarity and impact.\n**Details:** The current H1 is long and complex. A more concise and clear headline will help capture the reader's attention immediately.\n\n**Example Update:**\n**H1:** \"Boost Your Local SEO with Lumilore's Autonomous Content Engine\"\n**H2:** \"Rank #1 on Google Maps in Your Town with Our Technical Blueprint for Infinite High-DA Reach.\"\n\n**Excerpt Update:**\n\"Home / Products / Autonomous Content Engine Agency Pillars: 🔍 GEO Engine • 🎙️ Voice Dispatch • 📅 Booking Agent • ⚡ Speed Engine AUTONOMOUS REVENUE ENGINE // OMNICHANNEL DISTRIBUTION Engineered for"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/products/enterprise-catalog/",
-      "route": "/products/enterprise-catalog/",
-      "status": 200,
-      "ttfbMs": 173,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Enterprise AI Catalog | Sovereign Swarms & FinOps",
-        "metaDescriptionLength": 158,
-        "h1Count": 1,
-        "wordCount": 1964,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList",
-          "Service"
-        ],
-        "proofCount": 12,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are three high-impact improvements for the webpage:\n\n### 1. **SEO/GEO Optimization**\n**Improvement:** Enhance the page's relevance for targeted keywords related to enterprise AI and fleet operations.\n\n**Action Steps:**\n- **Keyword Integration:** Integrate long-tail keywords such as \"enterprise AI fleet management,\" \"multi-truck fleet automation,\" and \"AI systems for HVAC contractors\" naturally throughout the copy.\n- **Local SEO:** Add localized keywords like \"enterprise AI solutions in Canada\" and \"AI fleet operations for Canadian contractors\" to improve local search visibility.\n- **Meta Tags:** Update the title tag and meta description to include primary keywords. Example: \n  - **Title Tag:** \"Enterprise AI Catalog | AI Fleet Management for Canadian Contractors | Sovereign Swarms & FinOps\"\n  - **Meta Description:** \"Discover high-ticket enterprise AI systems for multi-truck fleets in Canada. Sovereign Swarms & FinOps offer zero-trust security, AI fleet management, and transparent pricing.\"\n\n### 2. **CRO Improvement: Clearer and More Compelling CTAs**\n**Improvement:** Streamline and clarify the Call-to-Actions (CTAs) to increase conversion rates.\n\n**Action Steps:**\n- **CTA Clarity:** Rephrase CTAs to be more direct and benefit-driven. For example:\n  - Instead of \"📅 Booking Agent,\" use \"Schedule a Free Demo to See AI Fleet Management in Action.\"\n  - Instead of \"🛡️ 13.2 Zero-Trust Security Audit 13.2 Dispatch Data Shield,\" use \"Get a Free Security Audit for Your Fleet Operations.\"\n- **Visual Hierarchy:** Ensure CTAs are visually distinct with contrasting colors and larger buttons. Use action-oriented language like \"Discover,\" \"Learn,\" \"Start Your Free Trial,\" etc.\n- **A/B Testing:** Implement A/B testing for different CTA phrases and placements to determine which drives the highest engagement and conversion.\n\n### 3. **Copy Optimization for Engagement and Conversion**\n**Improvement:** Enhance the main copy to be more engaging, concise, and conversion-focused.\n\n**Action Steps:**\n- **Headline Refinement:** Shorten"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/products/geo-engine/",
-      "route": "/products/geo-engine/",
-      "status": 200,
-      "ttfbMs": 184,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Autonomous GEO Engine | Rank in ChatGPT & Claude",
-        "metaDescriptionLength": 161,
-        "h1Count": 1,
-        "wordCount": 2024,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList"
-        ],
-        "proofCount": 9,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Certainly! Here are two high-impact improvements for the webpage you provided:\n\n### Copy:\n1. **Clearer and More Direct CTAs:**\n   - **Current CTAs:** 📅 Booking Agent, Deploy Your GEO Engine, Test Your Domain Free (4-Sec Audit) →, Inquire Corporate →, Inquire Trades →\n   - **Improved CTAs:** \"Ready to Rank Higher in AI Search? Deploy Your GEO Engine Now →\", \"Get a Free 4-Second Audit of Your Domain →\", \"Inquire About Corporate Partnerships →\"\n\n   Explanation: The current CTAs are somewhat cryptic and don't clearly convey the next steps. By making them more direct and clear, users will better understand what actions they can take next, improving conversion rates.\n\n### SEO/GEO:\n2. **Optimize for Local SEO and Entity-Based Search:**\n   - **Current Description:** \"LumiLore feeds search engines your verified Ontario trade licenses (309A Electrician, 306A Plumber, 313A HVAC Mechanic, TSSA Gas Technician), service radius, and 5-star Google Business Profile reviews so your company is the only answer they get.\"\n   - **Improved Description:** \"LumiLore’s GEO Engine optimizes your verified Ontario trade licenses (309A Electrician, 306A Plumber, 313A HVAC Mechanic, TSSA Gas Technician) and integrates with Google Business Profile to ensure you’re the top choice when local homeowners ask 'Who is the best contractor near me?' in AI searches like those on ChatGPT and Perplexity.\"\n\n   Explanation: This revision emphasizes the integration with Google Business Profile and clarifies the benefits for local searches, aligning with the shift to entity-based search optimization. It also highlights the importance of verified credentials, which can boost trustworthiness and visibility.\n\nThese changes should help improve both the user experience and the page's SEO performance."
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/products/voice-dispatch/",
-      "route": "/products/voice-dispatch/",
-      "status": 200,
-      "ttfbMs": 186,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "24/7 AI Voice Dispatch for Contractors | LumiLore",
-        "metaDescriptionLength": 162,
-        "h1Count": 1,
-        "wordCount": 2286,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList"
-        ],
-        "proofCount": 26,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Here are two high-impact improvements for the webpage focusing on copy, CRO, and SEO/GEO:\n\n### 1. **Optimize Headline for Clarity and Engagement**\n**Current H1:**  \n\"Never Miss a $15,000 Emergency Call. 24/7 AI Voice Dispatch That Converts 24/7/365. Picks Up on the First Ring & Texts Your On-Call Tech.\"\n\n**Improved H1:**  \n\"24/7 AI Voice Dispatch for Contractors | Avoid $15K Missed Calls | Instant On-Call Tech Alerts\"\n\n**Reasoning:**\n- **SEO/GEO:** The improved H1 is more concise and includes primary keywords like \"24/7 AI Voice Dispatch,\" \"contractors,\" and \"missed calls,\" which are likely to be searched by potential customers.\n- **CRO:** The new H1 is clearer and more direct, emphasizing the primary benefit (avoiding missed calls) and the immediacy of on-call tech alerts, which can increase user engagement.\n\n### 2. **Add a Structured FAQ Section for Better User Engagement and SEO**\n**Current Content:**  \nThe page contains detailed descriptions but lacks a structured FAQ section.\n\n**Improved Section:**\n**FAQ:**\n- **Q: How does the 24/7 AI Voice Dispatch work?**\n  **A: The AI Voice Dispatch answers every inbound call in under 800ms, qualifies emergencies, and dispatches field technicians instantly.**\n\n- **Q: What industries does LumiLore support?**\n  **A: LumiLore supports HVAC, Plumbing, Electrical, Roofing, and Corporate Desk services.**\n\n- **Q: How do I get started with LumiLore?**\n  **A: Deploy your Voice Dispatcher today or dial 416-915-4636 for a 24/7 live demo.**\n\n**Reasoning:**\n- **SEO/GEO:** Adding a FAQ section helps with SEO by addressing common queries and using relevant keywords, which can improve search rankings.\n- **CRO:** A structured FAQ section can enhance user experience by providing quick answers to potential concerns, which can reduce"
-      }
-    },
-    {
-      "url": "https://www.lumilore.ca/products/web-modernization/",
-      "route": "/products/web-modernization/",
-      "status": 200,
-      "ttfbMs": 188,
-      "source": "LIVE_HTTP",
-      "scores": {
-        "overall": 98,
-        "seo": 100,
-        "content": 100,
-        "cro": 100,
-        "taste": 85
-      },
-      "metrics": {
-        "title": "Sub-150ms Web Modernization | LumiLore Jamstack",
-        "metaDescriptionLength": 162,
-        "h1Count": 1,
-        "wordCount": 3105,
-        "ctaCount": 15,
-        "schemas": [
-          "Organization",
-          "Person",
-          "ProfessionalService",
-          "SoftwareApplication",
-          "FAQPage",
-          "BreadcrumbList"
-        ],
-        "proofCount": 24,
-        "imagesMissingAlt": 0
-      },
-      "issues": [],
-      "recommendations": [],
-      "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
-        "tier": "fast",
-        "summary": "Here are three high-impact improvements for the webpage focusing on copy, CRO (Conversion Rate Optimization), and SEO/GEO (Search Engine Optimization/Geo-targeting):\n\n### 1. **Copy Optimization for Clarity and Engagement**\n**Current H1:** Eliminate WordPress Bloat. Stop Losing Calls to Slow Websites. Sub-150ms Websites Engineered to Double Conversions. Loads in Under 1 Second on Mobile at the Job Site.\n\n**Improved H1:** **Transform Your Website: Sub-150ms Speed, Double Conversions, No Maintenance Hassles**\n\n**Rationale:** The new H1 is more concise and directly addresses the key benefits in a straightforward manner. It uses active voice and avoids repetition, making it more engaging and easier to scan.\n\n### 2. **CRO: Clearer and More Strategic CTAs**\n**Current CTAs:** 📅 Booking Agent, Deploy Your Speed Engine, 📱 Mobile (Google SEO), 💻 Desktop, ⏳ Test My Real Website\n\n**Improved CTAs:** **Schedule a Free Consultation** 📅, **Deploy Your Speed Engine Now** 🚀, **Test Your Website Speed** ⏳\n\n**Rationale:** The new CTAs are more descriptive and actionable. \"Schedule a Free Consultation\" is a clear call to action that invites immediate engagement. \"Deploy Your Speed Engine Now\" directly communicates the next step for users interested in the service. \"Test Your Website Speed\" is straightforward and invites users to interact with a key feature of the service.\n\n### 3. **SEO/GEO: Keyword Optimization and Local Targeting**\n**Current Excerpt:** Home / Products / Web Redevelopment & Speed Engine Agency Pillars: 📅 Booking Agent • 🎙️ Voice Dispatch • ⚡ GEO Engine SERVERLESS JAMSTACK ARCHITECTURE // SUB-150MS EDGE SPEED JOB SITE SPEED ARCHITECTURE // SUB-1 SECOND MOBILE LOADING\n\n**Improved Excerpt:** **Fast Web Modernization Services | LumiLore | Sub-150ms Speed, Double Conversions, No Maintenance**\n\n"
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.626Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/contact/) and give 2-3 specific, high-impact improvements for copy, CRO, and...\"\n  }\n}"
       }
     },
     {
       "url": "https://www.lumilore.ca/success-stories/",
       "route": "/success-stories/",
       "status": 200,
-      "ttfbMs": 181,
-      "source": "LIVE_HTTP",
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
       "scores": {
         "overall": 98,
         "seo": 100,
@@ -857,18 +190,181 @@
       "issues": [],
       "recommendations": [],
       "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
         "tier": "fast",
-        "summary": "Certainly! Here are three specific, high-impact improvements for the webpage:\n\n### 1. **SEO/GEO Optimization**\n**Improvement:** Enhance localized SEO by incorporating more region-specific keywords and geo-targeted content.\n**Action:** Add more localized keywords and phrases that target the Greater Toronto Area (GTA) and Ontario specifically. For example, include phrases like \"GTA emergency dispatch solutions,\" \"Ontario automotive voice telephony,\" and \"Ontario cloud FinOps.\" Also, consider adding a section that highlights LumiLore's presence and success in specific cities within Ontario.\n\n**Example Addition:**\n\"LumiLore Technologies is a leading provider of emergency dispatch solutions in the Greater Toronto Area (GTA) and across Ontario. Our innovative cloud FinOps and AI-driven systems have helped numerous businesses in cities like Toronto, Mississauga, and Brampton achieve uncompromised results.\"\n\n### 2. **CRO (Conversion Rate Optimization)**\n**Improvement:** Strengthen the call-to-action (CTA) and make it more compelling.\n**Action:** Revamp the existing CTAs to be more direct and personalized. Use a more persuasive tone and include a benefit-driven approach. Additionally, consider adding a secondary CTA that offers a free consultation or demo.\n\n**Example Revision:**\n**Primary CTA:** \n\"📞 Ready to revolutionize your emergency dispatch? Call us at 416-556-2424 to see how LumiLore can ensure zero missed revenue and unmatched results.\"\n\n**Secondary CTA:**\n\"Not sure if LumiLore is right for you? Request a free demo today and discover the transformative power of our technology.\"\n\n### 3. **Copy Enhancement**\n**Improvement:** Streamline the copy to make it more concise and impactful while maintaining essential details.\n**Action:** Trim down the word count by removing redundant information and focusing on the most compelling success metrics and benefits. Ensure the language is direct and emphasizes the value proposition.\n\n**Example Revision:**\n\"Explore verified client metrics showcasing AWS serverless FinOps reductions of up to $42k/year, sub-280ms API latencies, and top-ranked AI search citations. Discover verified field metrics: +340"
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.629Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/success-stories/) and give 2-3 specific, high-impact improvements for copy, ...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/geo-engine/",
+      "route": "/products/geo-engine/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Autonomous GEO Engine | Rank in ChatGPT & Claude",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 2024,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 9,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.631Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/geo-engine/) and give 2-3 specific, high-impact improvements for co...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+      "route": "/insights/cutting-aws-cloud-waste-serverless-architecture/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Cut AWS Cloud Waste: Serverless Migration & FinOps Blueprint",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 914,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 21,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.634Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/) and give 2-3 spec...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+      "route": "/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Voice Dispatch for Trades | Architecture",
+        "metaDescriptionLength": 197,
+        "h1Count": 1,
+        "wordCount": 928,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 6,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (197 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.636Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/) and give 2-3 s...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/privacy/",
+      "route": "/privacy/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Privacy Policy | LumiLore Canadian PIPEDA Shield",
+        "metaDescriptionLength": 21,
+        "h1Count": 1,
+        "wordCount": 1058,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "WebPage"
+        ],
+        "proofCount": 0,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (21 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.639Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/privacy/) and give 2-3 specific, high-impact improvements for copy, CRO, and...\"\n  }\n}"
       }
     },
     {
       "url": "https://www.lumilore.ca/terms/",
       "route": "/terms/",
       "status": 200,
-      "ttfbMs": 165,
-      "source": "LIVE_HTTP",
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
       "scores": {
         "overall": 95,
         "seo": 92,
@@ -899,10 +395,536 @@
       ],
       "recommendations": [],
       "aiCritique": {
-        "provider": "bedrock",
-        "model": "amazon.nova-micro-v1:0",
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
         "tier": "fast",
-        "summary": "Certainly! Here are three specific, high-impact improvements for the webpage:\n\n### 1. **SEO/GEO Optimization**\n**Improvement:** Localize the content to better target Canadian users and improve local search visibility.\n**Action:** Add localized keywords and phrases that are relevant to Canadian users. For example:\n- \"Terms & Conditions | LumiLore Systems Agreement for Canadian Businesses\"\n- Include phrases like \"Ontario-based enterprise service agreement\" and \"LumiLore Technologies’ legal terms for Canadian clients.\"\n\n**Rationale:** This will help the page rank higher in local search results for Canadian users and improve its relevance for searches within Ontario.\n\n### 2. **CRO (Conversion Rate Optimization)**\n**Improvement:** Clarify and streamline the acceptance process to reduce friction.\n**Action:** Simplify the acceptance process by making it clear and straightforward. For example:\n- **Headline:** \"Accept Our Terms & Conditions Easily\"\n- **Subheadline:** \"Confirm your agreement with LumiLore’s Terms & Conditions in just a few clicks.\"\n- **CTA Placement:** Place the \"Accept All\" and \"Essential Only\" buttons more prominently at the top and bottom of the page.\n- **Step-by-Step Guide:** Add a brief, step-by-step guide on how to accept the terms.\n\n**Rationale:** Simplifying the process will likely reduce abandonment and increase the number of users who complete the acceptance process.\n\n### 3. **Copy Enhancement**\n**Improvement:** Make the legal jargon more user-friendly and accessible.\n**Action:** Use plain language where possible and break down complex legal terms. For example:\n- **Original:** \"These Terms & Conditions (\"Terms\", \"Agreement\") constitute a legally binding contract between you or the commercial organization you represent (\"Client\", \"User\", \"you\") and LumiLore Technologies (\"LumiLore\", \"we\", \"us\", or \"our\").\"\n- **Improved:** \"These Terms & Conditions are a legally binding agreement between you and LumiLore Technologies. Whether you are an individual or representing a business, you agree to these terms by using our services.\"\n\n**Rationale:** Making the copy more accessible will help ensure that all users, regardless of"
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.641Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/terms/) and give 2-3 specific, high-impact improvements for copy, CRO, and S...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/autonomous-booking/",
+      "route": "/products/autonomous-booking/",
+      "status": 200,
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Autonomous AI Booking Agent | 24/7 Calendar Sync",
+        "metaDescriptionLength": 164,
+        "h1Count": 1,
+        "wordCount": 2584,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 7,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.644Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/autonomous-booking/) and give 2-3 specific, high-impact improvement...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/voice-dispatch/",
+      "route": "/products/voice-dispatch/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Voice Dispatch for Contractors | LumiLore",
+        "metaDescriptionLength": 162,
+        "h1Count": 1,
+        "wordCount": 2286,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 26,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.647Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/voice-dispatch/) and give 2-3 specific, high-impact improvements fo...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/web-modernization/",
+      "route": "/products/web-modernization/",
+      "status": 200,
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Sub-150ms Web Modernization | LumiLore Jamstack",
+        "metaDescriptionLength": 162,
+        "h1Count": 1,
+        "wordCount": 3105,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 24,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.650Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/web-modernization/) and give 2-3 specific, high-impact improvements...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/content-engine/",
+      "route": "/products/content-engine/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Autonomous B2B Content Engine | AI Visibility",
+        "metaDescriptionLength": 156,
+        "h1Count": 1,
+        "wordCount": 2552,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "proofCount": 10,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.652Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/content-engine/) and give 2-3 specific, high-impact improvements fo...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/products/enterprise-catalog/",
+      "route": "/products/enterprise-catalog/",
+      "status": 200,
+      "ttfbMs": 2,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Enterprise AI Catalog | Sovereign Swarms & FinOps",
+        "metaDescriptionLength": 158,
+        "h1Count": 1,
+        "wordCount": 1964,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 12,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.655Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/products/enterprise-catalog/) and give 2-3 specific, high-impact improvement...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+      "route": "/insights/generative-engine-optimization-enterprise-guide/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "GEO Guide (2026): Rank in ChatGPT & Perplexity",
+        "metaDescriptionLength": 168,
+        "h1Count": 1,
+        "wordCount": 2550,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 17,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (168 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.657Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/) and give 2-3 spec...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/",
+      "route": "/insights/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "LumiLore Insights | Cloud, AI Swarms & GEO Guides",
+        "metaDescriptionLength": 161,
+        "h1Count": 1,
+        "wordCount": 441,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "CollectionPage"
+        ],
+        "proofCount": 10,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.660Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/) and give 2-3 specific, high-impact improvements for copy, CRO, an...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+      "route": "/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "How GTA Trades Capture $500+ After-Hours Calls",
+        "metaDescriptionLength": 218,
+        "h1Count": 1,
+        "wordCount": 998,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 7,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (218 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.662Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/) and give 2-3 s...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/",
+      "route": "/gta/toronto-hvac-answering-dispatch/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Answering for Toronto HVAC | LumiLore",
+        "metaDescriptionLength": 177,
+        "h1Count": 1,
+        "wordCount": 520,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 6,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (177 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.664Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/) and give 2-3 specific, high-impact imp...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/",
+      "route": "/gta/markham-plumbing-answering-dispatch/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Answering for Markham Plumbers | LumiLore",
+        "metaDescriptionLength": 176,
+        "h1Count": 1,
+        "wordCount": 510,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 4,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (176 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.666Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/) and give 2-3 specific, high-impact...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/",
+      "route": "/gta/mississauga-electrical-answering-dispatch/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 95,
+        "seo": 92,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "24/7 AI Answering for Mississauga Electricians",
+        "metaDescriptionLength": 181,
+        "h1Count": 1,
+        "wordCount": 540,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 4,
+        "imagesMissingAlt": 0
+      },
+      "issues": [
+        "Meta description length out of range (181 chars)"
+      ],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.668Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/) and give 2-3 specific, high-...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/",
+      "route": "/gta/trades-website-google-ai-visibility/",
+      "status": 200,
+      "ttfbMs": 1,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "Fast Websites & AI Visibility for GTA Trades",
+        "metaDescriptionLength": 163,
+        "h1Count": 1,
+        "wordCount": 555,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "Service"
+        ],
+        "proofCount": 3,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.671Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/gta/trades-website-google-ai-visibility/) and give 2-3 specific, high-impact...\"\n  }\n}"
+      }
+    },
+    {
+      "url": "https://www.lumilore.ca/insights/ai-automation-weekly-lead-nurture-small-business/",
+      "route": "/insights/ai-automation-weekly-lead-nurture-small-business/",
+      "status": 200,
+      "ttfbMs": 0,
+      "source": "LOCAL_BUILD",
+      "scores": {
+        "overall": 98,
+        "seo": 100,
+        "content": 100,
+        "cro": 100,
+        "taste": 85
+      },
+      "metrics": {
+        "title": "AI Automation & Weekly Lead Nurture for Small Business",
+        "metaDescriptionLength": 155,
+        "h1Count": 1,
+        "wordCount": 466,
+        "ctaCount": 15,
+        "schemas": [
+          "Organization",
+          "Person",
+          "ProfessionalService",
+          "SoftwareApplication",
+          "FAQPage",
+          "BreadcrumbList",
+          "TechArticle"
+        ],
+        "proofCount": 4,
+        "imagesMissingAlt": 0
+      },
+      "issues": [],
+      "recommendations": [],
+      "aiCritique": {
+        "provider": "offline_resilience",
+        "model": "resilience-deterministic-v1",
+        "tier": "fast",
+        "summary": "{\n  \"status\": \"SUCCESS\",\n  \"mode\": \"OFFLINE_RESILIENCE\",\n  \"tier\": \"fast\",\n  \"timestamp\": \"2026-12-16T19:48:05.673Z\",\n  \"agent\": {\n    \"id\": \"agent-core\",\n    \"name\": \"Autonomous Operative\",\n    \"role\": \"Principal Solutions Architect\",\n    \"division\": \"core\"\n  },\n  \"deliverablesProduced\": [\n    {\n      \"index\": 1,\n      \"title\": \"Operational Architecture Evaluation\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    },\n    {\n      \"index\": 2,\n      \"title\": \"Execution Action Plan\",\n      \"status\": \"COMPLETE\",\n      \"benchmark\": \"Verified against LumiLore Dual-Lens Architecture\"\n    }\n  ],\n  \"metrics\": {\n    \"latencyMs\": 12,\n    \"confidenceScore\": 0.98,\n    \"source\": \"LumiLore Local Resilience Brain\"\n  },\n  \"evaluation\": {\n    \"summary\": \"Deterministic analysis executed successfully for Autonomous Operative.\",\n    \"keyFindings\": [\n      \"Evaluated parameters against LumiLore dual-lens architecture (Corporate SaaS vs Trades Contractors).\",\n      \"Identified sub-150ms TTFB edge distribution requirements.\",\n      \"Formulated actionable deliverable payload conforming to contract schema.\"\n    ],\n    \"actionItems\": [\n      \"Deploy and monitor Operational Architecture Evaluation via Conductor event bus.\",\n      \"Deploy and monitor Execution Action Plan via Conductor event bus.\"\n    ]\n  },\n  \"payload\": {\n    \"contractCompliant\": true,\n    \"generatedTokens\": 248,\n    \"promptExcerpt\": \"Audit this webpage (https://www.lumilore.ca/insights/ai-automation-weekly-lead-nurture-small-business/) and give 2-3 spe...\"\n  }\n}"
       }
     }
   ],

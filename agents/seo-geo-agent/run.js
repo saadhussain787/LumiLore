@@ -13,6 +13,7 @@ import path from 'path';
 import { CONFIG } from './config.js';
 import { CitationRadar } from './citation-radar.js';
 import { GoogleIndexer } from './indexer.js';
+import { GscAnalytics } from './gsc-analytics.js';
 import { CommunitySeeder } from './community-seeder.js';
 import { AutoPrEngine } from './auto-pr.js';
 import { ExecutiveIntelEngine } from './executive-intel.js';
@@ -54,8 +55,15 @@ export async function runMasterPipeline(options = {}) {
     try {
       const radar = new CitationRadar();
       summary.radar = await radar.runRadarScan();
+      const gsc = new GscAnalytics();
+      summary.gsc = await gsc.fetchPerformance({ days: 14, dryRun });
+      if (summary.radar) {
+        summary.radar.gscLive = summary.gsc;
+        radar.persistMetrics(summary.radar);
+      }
       console.log(`  ✓ Composite Ranking Score: ${summary.radar.compositeRankingScore}/100`);
       console.log(`  ✓ Overall Citation Score: ${summary.radar.overallCitationScore}/100`);
+      console.log(`  ✓ Google Search Console (${summary.gsc.source}): Clicks=${summary.gsc.totals.clicks}, Impressions=${summary.gsc.totals.impressions}, AvgPos=${summary.gsc.totals.position}`);
       console.log(`  ✓ Core Web Vitals: LCP=${summary.radar.webVitals.metrics.largestContentfulPaintMs}ms, CLS=${summary.radar.webVitals.metrics.cumulativeLayoutShift}`);
       console.log(`  ✓ Evaluated ${summary.radar.queriesEvaluated} commercial buyer queries`);
       console.log(`  ✓ Saved telemetry to ${CONFIG.paths.metricsFile}`);
@@ -90,7 +98,7 @@ export async function runMasterPipeline(options = {}) {
           dryRun: true
         };
       } else {
-        summary.indexer = await indexer.notifySitemap({ dryRun, limit: 10 });
+        summary.indexer = await indexer.notifySitemap({ dryRun, limit: 25 });
         console.log(`  ✓ Processed ${summary.indexer.totalSubmitted} sitemap URLs (Dry-Run: ${dryRun})`);
       }
     } catch (err) {

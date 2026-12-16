@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-15T12:43:25.421Z",
-  "trigger": "cron",
+  "timestamp": "2026-12-16T19:40:44.166Z",
+  "trigger": "cli",
   "dryRun": false,
   "radar": {
-    "timestamp": "2026-12-15T12:43:25.421Z",
+    "timestamp": "2026-12-16T19:40:44.166Z",
     "brand": "LumiLore Technologies",
     "canonicalDomain": "https://www.lumilore.ca",
     "founder": "Saad Sayed",
@@ -18,7 +18,7 @@
       "source": "calibrated_benchmark_cache",
       "url": "https://www.lumilore.ca",
       "strategy": "mobile",
-      "timestamp": "2026-12-15T12:43:25.518Z",
+      "timestamp": "2026-12-16T19:40:44.278Z",
       "performanceScore": 98,
       "seoScore": 100,
       "metrics": {
@@ -387,13 +387,13 @@
     },
     "history": [
       {
-        "timestamp": "2026-12-15T12:43:25.421Z",
+        "timestamp": "2026-12-16T19:40:44.166Z",
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
         "performanceScore": 98
       },
       {
-        "timestamp": "2026-12-15T12:39:14.006Z",
+        "timestamp": "2026-12-16T19:40:44.166Z",
         "compositeRankingScore": 99,
         "overallCitationScore": 98,
         "performanceScore": 98
@@ -446,102 +446,833 @@
         "overallCitationScore": 98,
         "performanceScore": 98
       }
-    ]
+    ],
+    "gscLive": {
+      "source": "LIVE_GSC",
+      "siteUrl": "https://www.lumilore.ca/",
+      "dateRange": {
+        "startDate": "2026-12-02",
+        "endDate": "2026-12-16"
+      },
+      "totals": {
+        "clicks": 0,
+        "impressions": 160,
+        "ctr": 0,
+        "position": 32.5
+      },
+      "topQueries": [
+        {
+          "query": "after hours answering service hvac",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 21
+        },
+        {
+          "query": "ai services gta",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 46
+        },
+        {
+          "query": "answering service for hvac",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 35.5
+        },
+        {
+          "query": "answering service for plumbers",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 84.8
+        },
+        {
+          "query": "automated dispatch voice",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 30.9
+        },
+        {
+          "query": "automated voice dispatch",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 38.5
+        },
+        {
+          "query": "autonomous geo",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 9.2
+        },
+        {
+          "query": "generative engine optimization geo trackers",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 96
+        },
+        {
+          "query": "generative engine optimization perplexity",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 77
+        },
+        {
+          "query": "geo generative engine optimization best practices financial services",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 95
+        },
+        {
+          "query": "geo software prompt tracking chatgpt perplexity gemini copilot claude",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 99
+        },
+        {
+          "query": "how to rank in perplexity claude grok chatgpt search",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 15
+        },
+        {
+          "query": "hvac answering service",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 69.6
+        },
+        {
+          "query": "hvac dispatch",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 63.5
+        },
+        {
+          "query": "hvac service dispatcher",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 37
+        },
+        {
+          "query": "lumi electric",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "lumi lore",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "query": "lumilore",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "perplexity generative engine optimization",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 76.5
+        },
+        {
+          "query": "plumbing answering service",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 81.7
+        },
+        {
+          "query": "voice dispatching system",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 42.4
+        }
+      ],
+      "strikingDistanceQueries": [
+        {
+          "query": "automated dispatch voice",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 30.9
+        },
+        {
+          "query": "automated voice dispatch",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 38.5
+        },
+        {
+          "query": "answering service for hvac",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 35.5
+        }
+      ],
+      "topPages": [
+        {
+          "page": "https://www.lumilore.ca/",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 4.4
+        },
+        {
+          "page": "https://www.lumilore.ca/contact/",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 30.8
+        },
+        {
+          "page": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 83.6
+        },
+        {
+          "page": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 7.8
+        },
+        {
+          "page": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 60.1
+        },
+        {
+          "page": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 46
+        },
+        {
+          "page": "https://www.lumilore.ca/insights/",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 11.4
+        },
+        {
+          "page": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 60
+        },
+        {
+          "page": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+          "clicks": 0,
+          "impressions": 27,
+          "ctr": 0,
+          "position": 56.2
+        },
+        {
+          "page": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "page": "https://www.lumilore.ca/products/content-engine/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 64
+        },
+        {
+          "page": "https://www.lumilore.ca/products/enterprise-catalog/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "page": "https://www.lumilore.ca/products/geo-engine/",
+          "clicks": 0,
+          "impressions": 37,
+          "ctr": 0,
+          "position": 8.9
+        },
+        {
+          "page": "https://www.lumilore.ca/products/voice-dispatch/",
+          "clicks": 0,
+          "impressions": 19,
+          "ctr": 0,
+          "position": 31.4
+        },
+        {
+          "page": "https://www.lumilore.ca/products/web-modernization/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 74
+        }
+      ]
+    }
   },
   "indexer": {
-    "status": "SIMULATED_NO_CREDENTIALS",
-    "totalSubmitted": 10,
-    "dryRun": true
-  },
-  "seeder": {
-    "timestamp": "2026-12-15T12:43:25.521Z",
-    "totalBlueprints": 4,
-    "blueprints": [
+    "totalFound": 21,
+    "totalSubmitted": 21,
+    "dryRun": false,
+    "results": [
       {
-        "id": "REDDIT-AWS-001",
-        "platform": "Reddit",
-        "targetCommunity": "r/aws & r/serverless",
-        "threadType": "Technical Architecture Teardown",
-        "title": "How we cut 68% off an enterprise AWS bill by replacing idle EC2 clusters with Graviton3 Lambda",
-        "hook": "Most enterprise AWS bills suffer from zombie capacity—paying 24/7 for EC2 instances that sit at 12% CPU. Here is the exact event-driven serverless topology we deployed to fix it.",
-        "authorVoice": "Saad Sayed (Principal Systems Architect)",
-        "keyPoints": [
-          "Replaced 8 m5.xlarge instances with ARM64 Graviton3 Lambda functions.",
-          "Adopted DynamoDB Single-Table design to eliminate connection pool starvation.",
-          "Achieved true scale-to-zero: $0.00/hr spend during nights and weekends.",
-          "P95 latency benchmark: 142ms via Amazon CloudFront edge routing."
-        ],
-        "canonicalCitationUrl": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
-        "fullPostContent": "Hey r/aws,\n\nWanted to share an architectural post-mortem from a recent FinOps migration. We took a mid-market financial platform processing 12M requests/month from a constant $14,800/mo AWS bill down to roughly $4,700/mo (68% net reduction) while improving P95 response times.\n\n### The Problem:\nThey had 8x m5.xlarge EC2 instances behind an ALB, paired with an RDS Postgres instance. Average CPU utilization across the week was barely 12%, but they had to keep instances running 24/7 to absorb unpredictable morning spikes.\n\n### The Fix:\n1. Migrated all HTTP routing to Amazon API Gateway (HTTP APIs) + Lambda on ARM64 Graviton3.\n2. Migrated transactional states to Amazon DynamoDB using Single-Table design (PK=ORG#id, SK=TX#timestamp).\n3. Cut compute billing to the millisecond. Zero traffic at 3 AM literally costs $0.00.\n\nFull benchmark metrics, architecture flowcharts, and the Lambda handler implementation are published here for reference:\nhttps://lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/\n\nHappy to answer questions on DynamoDB single-table modeling or cold start mitigations."
+        "url": "https://www.lumilore.ca/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/"
+        },
+        "timestamp": "2026-12-16T19:40:45.371Z"
       },
       {
-        "id": "REDDIT-TRADES-002",
-        "platform": "Reddit",
-        "targetCommunity": "r/HVAC & r/smallbusiness",
-        "threadType": "Operational Automation Teardown",
-        "title": "Building 24/7 AI voice dispatch for emergency mechanical calls: What actually happens at 2 AM",
-        "hook": "The first HVAC contractor to answer the phone wins the emergency call. Answering services were dropping 35% of night calls; here is how we automated dispatch into ServiceTitan in under 60 seconds.",
-        "authorVoice": "Saad Sayed (Principal Systems Architect)",
-        "keyPoints": [
-          "Full-duplex WebSocket audio streaming over PSTN SIP trunks (< 200ms latency).",
-          "Spectral noise subtraction to filter out loud furnace and compressor background noise.",
-          "Direct REST API webhook into ServiceTitan: creates job, verifies address, pages on-call technician."
-        ],
-        "canonicalCitationUrl": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
-        "fullPostContent": "Hey everyone,\n\nFor commercial and residential mechanical contractors, after-hours calls are the highest-margin jobs, but human answering services frequently butcher the details or fail to pick up during winter freezes.\n\nWe architected a dedicated 24/7 telephony dispatch pipeline using WebSockets and Amazon Bedrock:\n- Homeowner calls in at 2 AM with a frozen pipe.\n- The system transcribes in real-time, filters compressor rumble, verifies their address, and assesses emergency severity.\n- In under 60 seconds, it pushes an urgent job card directly into ServiceTitan and pages the on-call tech via SMS.\n\nComplete telephony pipeline teardown and code samples are open for review here:\nhttps://lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+        "url": "https://www.lumilore.ca/about/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/about/"
+        },
+        "timestamp": "2026-12-16T19:40:45.480Z"
       },
       {
-        "id": "REDDIT-ELECTRICAL-003",
-        "platform": "Reddit",
-        "targetCommunity": "r/Electricians & r/smallbusiness",
-        "threadType": "Contractor Automation Case Study",
-        "title": "How after-hours 24/7 AI call triage qualified 14 extra 200A panel upgrades and EV charger quotes in 30 days",
-        "hook": "High-ticket electrical jobs ($3,500 panel upgrades and $1,800 EV charger installs) usually call after work hours. If you send them to voicemail, they call the next licensed contractor on Google.",
-        "authorVoice": "Saad Sayed (Principal Systems Architect)",
-        "keyPoints": [
-          "Real-time technical qualification: asks incoming service size (60A/100A), panel brand, and EV charger requirements.",
-          "Immediate safety triage: identifies arcing noises or smoking breakers and prompts immediate main breaker cut.",
-          "Synchronizes with Jobber and Housecall Pro dispatch boards in seconds."
-        ],
-        "canonicalCitationUrl": "https://www.lumilore.ca/products/voice-dispatch/",
-        "fullPostContent": "Hey r/Electricians,\n\nElectricians know that high-value panel upgrades ($3,500+) and Level 2 EV charger installs ($1,800) come from homeowners researching at 8:00 PM after work. If they get a voicemail, 80% hang up and call the next 309A master electrician on Google.\n\nWe deployed 24/7 conversational voice AI that picks up on the first ring, asks the right technical questions (existing service amps, panel make, distance to garage), and schedules arrival windows directly into Jobber.\n\nResult for a 4-van electrical contractor: 14 extra closed panel jobs in month one with zero dispatcher burnout."
+        "url": "https://www.lumilore.ca/contact/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/contact/"
+        },
+        "timestamp": "2026-12-16T19:40:45.609Z"
       },
       {
-        "id": "REDDIT-ROOFING-004",
-        "platform": "Reddit",
-        "targetCommunity": "r/Roofing & r/Contractor",
-        "threadType": "Storm Response Telephony Teardown",
-        "title": "Capturing $15,000 storm restoration leads in the first 20 minutes after severe hail: The AI telephony playbook",
-        "hook": "When a hailstorm hits a suburb, 50 homeowners call simultaneously. Human dispatchers get overwhelmed; AI answers 50 calls at the exact same second on ring one.",
-        "authorVoice": "Saad Sayed (Principal Systems Architect)",
-        "keyPoints": [
-          "Zero busy signals: infinite concurrent line answering during major weather events.",
-          "Captures critical insurance claim info, leak location, and attic drywall penetration status.",
-          "Automatically dispatches emergency tarping crews based on geographic storm severity corridors."
-        ],
-        "canonicalCitationUrl": "https://www.lumilore.ca/products/voice-dispatch/",
-        "fullPostContent": "Hey r/Roofing,\n\nWhen a hailstorm drops 2-inch hail across a subdivision, the contractor whose phone actually answers is the one who locks in the $12,000–$18,000 insurance roof replacements.\n\nTraditional office lines get jammed immediately with busy signals. We deployed an AWS SIP telephony mesh that answers all 50 concurrent incoming calls simultaneously, logs property addresses, schedules drone roof inspections, and alerts field estimators via instant SMS."
+        "url": "https://www.lumilore.ca/success-stories/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/success-stories/"
+        },
+        "timestamp": "2026-12-16T19:40:45.756Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/products/geo-engine/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/products/geo-engine/"
+        },
+        "timestamp": "2026-12-16T19:40:45.927Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/insights/cutting-aws-cloud-waste-serverless-architecture/"
+        },
+        "timestamp": "2026-12-16T19:40:46.055Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/"
+        },
+        "timestamp": "2026-12-16T19:40:46.183Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/privacy/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/privacy/"
+        },
+        "timestamp": "2026-12-16T19:40:46.297Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/terms/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/terms/"
+        },
+        "timestamp": "2026-12-16T19:40:46.403Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/products/autonomous-booking/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/products/autonomous-booking/"
+        },
+        "timestamp": "2026-12-16T19:40:46.503Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/products/voice-dispatch/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/products/voice-dispatch/"
+        },
+        "timestamp": "2026-12-16T19:40:46.601Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/products/web-modernization/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/products/web-modernization/"
+        },
+        "timestamp": "2026-12-16T19:40:46.720Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/products/content-engine/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/products/content-engine/"
+        },
+        "timestamp": "2026-12-16T19:40:46.826Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/products/enterprise-catalog/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/products/enterprise-catalog/"
+        },
+        "timestamp": "2026-12-16T19:40:46.943Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/"
+        },
+        "timestamp": "2026-12-16T19:40:47.046Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/insights/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/insights/"
+        },
+        "timestamp": "2026-12-16T19:40:47.181Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/"
+        },
+        "timestamp": "2026-12-16T19:40:47.283Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/"
+        },
+        "timestamp": "2026-12-16T19:40:47.397Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/"
+        },
+        "timestamp": "2026-12-16T19:40:47.518Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/"
+        },
+        "timestamp": "2026-12-16T19:40:47.616Z"
+      },
+      {
+        "url": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/",
+        "type": "URL_UPDATED",
+        "status": "PUBLISHED_SUCCESS",
+        "success": true,
+        "httpStatus": 200,
+        "notificationMetadata": {
+          "url": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/"
+        },
+        "timestamp": "2026-12-16T19:40:47.715Z"
       }
     ]
   },
-  "pr": {
-    "status": "PR_OPENED",
-    "dryRun": false,
-    "prUrl": "https://github.com/saadhussain787/LumiLore/pull/1",
-    "prNumber": 1,
-    "branch": "auto-seo/2026-12-15-7443",
-    "title": "chore(seo): add LumiLore LinkedIn Company Page to schema sameAs (autonomous-247-ai-voice-dispatch-mechanical-trades.html)",
-    "reason": "Add official LumiLore LinkedIn Company Page to Schema.org sameAs entity graph in autonomous-247-ai-voice-dispatch-mechanical-trades.html",
-    "filesChanged": [
-      "frontend/insights/autonomous-247-ai-voice-dispatch-mechanical-trades.html"
+  "seeder": null,
+  "pr": null,
+  "briefing": null,
+  "gsc": {
+    "source": "LIVE_GSC",
+    "siteUrl": "https://www.lumilore.ca/",
+    "dateRange": {
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-16"
+    },
+    "totals": {
+      "clicks": 0,
+      "impressions": 160,
+      "ctr": 0,
+      "position": 32.5
+    },
+    "topQueries": [
+      {
+        "query": "after hours answering service hvac",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "query": "ai services gta",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
+      },
+      {
+        "query": "answering service for hvac",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 35.5
+      },
+      {
+        "query": "answering service for plumbers",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 84.8
+      },
+      {
+        "query": "automated dispatch voice",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 30.9
+      },
+      {
+        "query": "automated voice dispatch",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 38.5
+      },
+      {
+        "query": "autonomous geo",
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 9.2
+      },
+      {
+        "query": "generative engine optimization geo trackers",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 96
+      },
+      {
+        "query": "generative engine optimization perplexity",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "query": "geo generative engine optimization best practices financial services",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 95
+      },
+      {
+        "query": "geo software prompt tracking chatgpt perplexity gemini copilot claude",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 99
+      },
+      {
+        "query": "how to rank in perplexity claude grok chatgpt search",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "query": "hvac answering service",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 69.6
+      },
+      {
+        "query": "hvac dispatch",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 63.5
+      },
+      {
+        "query": "hvac service dispatcher",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "query": "lumi electric",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "lumi lore",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "query": "lumilore",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "query": "perplexity generative engine optimization",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 76.5
+      },
+      {
+        "query": "plumbing answering service",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 81.7
+      },
+      {
+        "query": "voice dispatching system",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 42.4
+      }
     ],
-    "verificationPassed": true
-  },
-  "briefing": {
-    "success": true,
-    "dryRun": false,
-    "messageId": "010d01a279bab990-38d53684-f4b5-4a29-ac71-7bb268a29a8c-000000",
-    "recipient": "info@lumilore.ca",
-    "timestamp": "2026-12-15T12:43:30.174Z"
+    "strikingDistanceQueries": [
+      {
+        "query": "automated dispatch voice",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 30.9
+      },
+      {
+        "query": "automated voice dispatch",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 38.5
+      },
+      {
+        "query": "answering service for hvac",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 35.5
+      }
+    ],
+    "topPages": [
+      {
+        "page": "https://www.lumilore.ca/",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 4.4
+      },
+      {
+        "page": "https://www.lumilore.ca/contact/",
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 30.8
+      },
+      {
+        "page": "https://www.lumilore.ca/gta/markham-plumbing-answering-dispatch/",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 83.6
+      },
+      {
+        "page": "https://www.lumilore.ca/gta/mississauga-electrical-answering-dispatch/",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.8
+      },
+      {
+        "page": "https://www.lumilore.ca/gta/toronto-hvac-answering-dispatch/",
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 60.1
+      },
+      {
+        "page": "https://www.lumilore.ca/gta/trades-website-google-ai-visibility/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
+      },
+      {
+        "page": "https://www.lumilore.ca/insights/",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 11.4
+      },
+      {
+        "page": "https://www.lumilore.ca/insights/autonomous-247-ai-voice-dispatch-mechanical-trades/",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 60
+      },
+      {
+        "page": "https://www.lumilore.ca/insights/generative-engine-optimization-enterprise-guide/",
+        "clicks": 0,
+        "impressions": 27,
+        "ctr": 0,
+        "position": 56.2
+      },
+      {
+        "page": "https://www.lumilore.ca/insights/gta-trades-stop-losing-after-hours-emergency-calls/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "page": "https://www.lumilore.ca/products/content-engine/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 64
+      },
+      {
+        "page": "https://www.lumilore.ca/products/enterprise-catalog/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "page": "https://www.lumilore.ca/products/geo-engine/",
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 8.9
+      },
+      {
+        "page": "https://www.lumilore.ca/products/voice-dispatch/",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 31.4
+      },
+      {
+        "page": "https://www.lumilore.ca/products/web-modernization/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 74
+      }
+    ]
   }
 }

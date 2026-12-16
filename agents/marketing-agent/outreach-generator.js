@@ -113,7 +113,7 @@ export class OutreachGenerator {
 
 I'm Saad, I run a small web and automation shop here in Markham. ${observationLine}
 
-We also help local ${trade.toLowerCase()} companies show up better when people search Google or ask ChatGPT for a reliable shop in ${city}.
+We also help local ${trade.toLowerCase()} businesses show up higher on Google and ChatGPT, and set up simple automations—like instant online calendar booking and automated weekly follow-up articles for your past leads. (You can see a live example of our speed & booking setup right on lumilore.ca, plus our 24/7 AI phone demo at lumilore.ca/products/voice-dispatch/.)
 
 Happy to send over a quick 2-minute breakdown of what I spotted on your site—no strings attached. Want me to send it over?
 

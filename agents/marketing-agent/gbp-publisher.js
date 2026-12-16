@@ -42,32 +42,32 @@ export class GBPPublisher {
     const dispatchStudy = caseStudies.find(c => c.slug.includes('voice-dispatch') || c.slug.includes('mechanical')) || caseStudies[1] || caseStudies[0];
 
     const posts = [
-      // Post 1: Local Commercial Trades Focus (Emergency After-Hours & Dispatch)
+      // Post 1 (Lead Post): Fast Websites, Online Booking & AI Automation for GTA Small Businesses
+      this._buildCorporateGBPPost({
+        study: serverlessStudy,
+        serviceArea: this.serviceAreas[0], // Markham & York Region
+        topic: 'speed_jamstack_modernization'
+      }),
+
+      // Post 2: Local Commercial Trades Focus (Emergency After-Hours & Dispatch)
       this._buildTradesGBPPost({
         study: dispatchStudy,
-        serviceArea: this.serviceAreas[0], // Markham
+        serviceArea: this.serviceAreas[1], // GTA / Toronto
         topic: 'after_hours_recovery'
       }),
 
-      // Post 2: GTA Enterprise Cloud & AWS Cost Reduction
+      // Post 3: GTA Enterprise Cloud & AWS Cost Reduction
       this._buildCorporateGBPPost({
         study: serverlessStudy,
-        serviceArea: this.serviceAreas[1], // GTA / Toronto
+        serviceArea: this.serviceAreas[2], // Mississauga / Peel
         topic: 'aws_finops_cut'
       }),
 
-      // Post 3: Local Map 3-Pack Voice Dispatch for HVAC/Plumbing Fleets
+      // Post 4: Local Map 3-Pack Voice Dispatch for HVAC/Plumbing Fleets
       this._buildTradesGBPPost({
         study: dispatchStudy,
-        serviceArea: this.serviceAreas[2], // Mississauga / Peel
-        topic: 'voice_receptionist_missed_calls'
-      }),
-
-      // Post 4: Fast Jamstack Web Modernization for Local Businesses
-      this._buildCorporateGBPPost({
-        study: serverlessStudy,
         serviceArea: this.serviceAreas[3], // Richmond Hill & Vaughan
-        topic: 'speed_jamstack_modernization'
+        topic: 'voice_receptionist_missed_calls'
       })
     ];
 
