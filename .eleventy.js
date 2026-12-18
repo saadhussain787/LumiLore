@@ -5,6 +5,8 @@ module.exports = function(eleventyConfig) {
   // Copy only static image/icon assets from public/ (excludes preview.html & duplicate verification HTML)
   eleventyConfig.addPassthroughCopy({ "public/arfa-profile.jpg": "public/arfa-profile.jpg" });
   eleventyConfig.addPassthroughCopy({ "public/saad-profile.jpg": "public/saad-profile.jpg" });
+  eleventyConfig.addPassthroughCopy({ "public/arfa-profile.webp": "public/arfa-profile.webp" });
+  eleventyConfig.addPassthroughCopy({ "public/saad-profile.webp": "public/saad-profile.webp" });
   eleventyConfig.addPassthroughCopy({ "public/logo-render.png": "public/logo-render.png" });
   eleventyConfig.addPassthroughCopy({ "public/logo.svg": "public/logo.svg" });
   eleventyConfig.addPassthroughCopy({ "public/logo.webp": "public/logo.webp" });
