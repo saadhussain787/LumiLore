@@ -228,7 +228,7 @@
     ]
   },
   {
-    "id": "trades-voice-dispatch",
+    "id": "trades-lead-automation",
     "audienceLens": "trades",
     "industry": "Commercial Mechanical & HVAC (Toronto, ON)",
     "clientLabel": "GTA Mechanical Contractor (14 Vans)",
@@ -259,24 +259,24 @@
     ],
     "breakdown": {
       "friction": "Mechanical contractor was losing $15,000/mo in high-margin emergency furnace and boiler replacement calls sent to after-hours voicemail.",
-      "deployedSystem": "Deployed 24/7 AI Voice Dispatch via Amazon Connect with sub-800ms natural speech triage, emergency severity scoring, and live technician calendar routing.",
+      "deployedSystem": "Deployed Automated Lead & Booking System via Amazon Connect with sub-800ms natural speech triage, emergency severity scoring, and live technician calendar routing.",
       "financialOutcome": "Recaptured 100% of abandoned calls with zero voicemail drop-off, generating $48,000 in recovered emergency revenue within the first 60 days."
     },
     "bookingBridge": {
       "service": "voice-dispatch",
       "tier": "field-pro",
       "source": "case_hvac_voice",
-      "notes": "[Case Study Inquiry: 24/7 AI Voice Dispatch] Requesting 24/7 Voice Dispatch system for HVAC/Mechanical operations to recapture emergency after-hours calls similar to the Toronto HVAC case study."
+      "notes": "[Case Study Inquiry: Automated Lead & Booking System] Requesting 24/7 Voice Dispatch system for HVAC/Mechanical operations to recapture emergency after-hours calls similar to the Toronto HVAC case study."
     },
     "verificationPills": [
       {
         "label": "Amazon Connect Live",
-        "url": "/contact/?lens=trades&source=case_hvac_voice&service=voice-dispatch",
+        "url": "/contact/?lens=trades&source=case_hvac_voice&service=autonomous-booking",
         "icon": "phone"
       },
       {
         "label": "Jobber CRM Synced",
-        "url": "/contact/?lens=trades&source=case_hvac_voice&service=voice-dispatch",
+        "url": "/contact/?lens=trades&source=case_hvac_voice&service=autonomous-booking",
         "icon": "check"
       }
     ],
@@ -289,7 +289,7 @@
       {
         "step": "02",
         "title": "Voice AI Telephony",
-        "description": "Deployed custom 24/7 AI Voice Dispatch via Amazon Connect with sub-second conversational speech triage and zero hold times."
+        "description": "Deployed custom Automated Lead & Booking System via Amazon Connect with sub-second conversational speech triage and zero hold times."
       },
       {
         "step": "03",
@@ -423,12 +423,12 @@
     "verificationPills": [
       {
         "label": "Heights Certified",
-        "url": "/contact/?lens=trades&source=case_roofing_storm&service=voice-dispatch",
+        "url": "/contact/?lens=trades&source=case_roofing_storm&service=autonomous-booking",
         "icon": "shield"
       },
       {
         "label": "Drone Triage Synced",
-        "url": "/contact/?lens=trades&source=case_roofing_storm&service=voice-dispatch",
+        "url": "/contact/?lens=trades&source=case_roofing_storm&service=autonomous-booking",
         "icon": "check"
       }
     ],
