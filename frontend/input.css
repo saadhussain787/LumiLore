@@ -949,11 +949,6 @@
   contain-intrinsic-size: auto none auto 850px;
 }
 
-.cv-auto-footer {
-  content-visibility: auto;
-  contain-intrinsic-size: auto none auto 180px;
-}
-
 /* ======================================================== */
 /* Layer 4: WCAG 2.1 AA Focus Rings & Keyboard Navigation   */
 /* ======================================================== */
