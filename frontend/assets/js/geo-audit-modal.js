@@ -960,7 +960,7 @@
       return;
     }
     if (!loadingPromise) {
-      loadingPromise = fetch('/assets/partials/geo-audit-modal.html')
+      loadingPromise = fetch('/assets/partials/geo-audit-modal.html?v=2.0', { cache: 'no-store' })
         .then(function(r) { return r.text(); })
         .then(function(html) {
           var host = document.getElementById('geo-audit-modal-host');

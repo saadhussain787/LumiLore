@@ -32,6 +32,14 @@ frontend:
       headers:
         - key: Cache-Control
           value: 'public, max-age=31536000, immutable'
+    - pattern: '/assets/js/**/*'
+      headers:
+        - key: Cache-Control
+          value: 'public, max-age=0, must-revalidate'
+    - pattern: '/assets/partials/**/*'
+      headers:
+        - key: Cache-Control
+          value: 'public, max-age=0, must-revalidate'
     - pattern: '/public/**/*'
       headers:
         - key: Cache-Control
