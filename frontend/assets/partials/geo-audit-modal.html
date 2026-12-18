@@ -26,7 +26,7 @@ layout: false
           <span id="geo-modal-domain">domain.com</span>
         </span>
         <span id="geo-modal-latency" class="text-[11px] font-mono text-[#4B5563] px-2.5 py-1 rounded-full bg-white border border-[#EAE6DF]">
-          --ms TTFB
+          Speed: --
         </span>
       </div>
 
@@ -49,7 +49,7 @@ layout: false
           id="geo-modal-submit-btn" 
           class="px-3.5 py-1.5 bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-xs font-mono font-semibold rounded-xl transition-all cursor-pointer shadow-xs disabled:opacity-50 shrink-0"
         >
-          <span id="geo-modal-btn-text">Audit</span>
+          <span id="geo-modal-btn-text">Check Site</span>
         </button>
       </form>
 
@@ -76,7 +76,7 @@ layout: false
             data-lens="seo"
           >
             <span>🌐</span>
-            <span>Google Technical SEO</span>
+            <span>How Google Sees You</span>
             <span id="lens-seo-score-pill" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[#EFF6FF] border border-[#BFDBFE] text-[#1D4ED8]">--/100</span>
           </button>
 
@@ -87,7 +87,7 @@ layout: false
             data-lens="geo"
           >
             <span>🤖</span>
-            <span>Frontier AI Search GEO</span>
+            <span>How ChatGPT Sees You</span>
             <span id="lens-geo-score-pill" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-white border border-[#EAE6DF] text-[#4B5563]">--/100</span>
           </button>
         </div>
@@ -135,20 +135,20 @@ layout: false
           <!-- Inner Text Container -->
           <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
             <span id="geo-modal-score" class="text-3xl font-extrabold text-[#0D1520] font-mono tracking-tighter">0</span>
-            <span id="geo-modal-score-suffix" class="text-[10px] font-mono uppercase tracking-widest text-[#4B5563]">/ 100 SEO</span>
+            <span id="geo-modal-score-suffix" class="text-[10px] font-mono uppercase tracking-widest text-[#4B5563]">out of 100</span>
           </div>
         </div>
 
         <!-- Grade & Overview Text -->
         <div class="flex-1 text-center sm:text-left space-y-1.5">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-bold uppercase tracking-wider bg-[#EFF6FF] border border-[#BFDBFE] text-[#1D4ED8]" id="geo-grade-badge">
-            <span id="geo-grade-text">Evaluating...</span>
+            <span id="geo-grade-text">Checking...</span>
           </div>
           <h2 id="geo-modal-title" class="text-lg font-bold text-[#0D1520] tracking-tight">
-            Google Search Technical Diagnostic
+            Your Website Report Card
           </h2>
           <p id="geo-modal-summary" class="text-xs sm:text-sm text-[#4B5563] leading-relaxed">
-            Evaluating meta tag compliance, Google SERP truncation, heading hierarchy, and rich snippet eligibility.
+            Here is how fast your website opens, how easy it is to read, and whether Google and ChatGPT can find you.
           </p>
         </div>
       </div>
@@ -160,52 +160,52 @@ layout: false
 
         <!-- 4 SEO Pillar Breakdown Cards -->
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-          <!-- Pillar 1: Meta Compliance -->
+          <!-- Pillar 1: Your Google Name -->
           <div class="p-3 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520] text-[11px]">Meta &amp; SERP</span>
+              <span class="font-semibold text-[#0D1520] text-[11px]">Google Name</span>
               <span id="seo-pillar-1-score" class="font-mono font-bold text-[#1D4ED8] text-xs">0/35</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="seo-pillar-1-bar" class="h-full bg-[#2563EB] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[9px] font-mono text-[#4B5563]">Title • Meta Desc • Icon</p>
+            <p class="text-[9px] font-mono text-[#4B5563]">Title • Short Note • Icon</p>
           </div>
 
-          <!-- Pillar 2: Heading Hierarchy -->
+          <!-- Pillar 2: Page Titles -->
           <div class="p-3 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520] text-[11px]">Heading Tree</span>
+              <span class="font-semibold text-[#0D1520] text-[11px]">Page Titles</span>
               <span id="seo-pillar-2-score" class="font-mono font-bold text-[#4338CA] text-xs">0/25</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="seo-pillar-2-bar" class="h-full bg-[#4F46E5] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[9px] font-mono text-[#4B5563]">H1 Uniqueness • Nesting</p>
+            <p class="text-[9px] font-mono text-[#4B5563]">Big &amp; Small Headings</p>
           </div>
 
-          <!-- Pillar 3: Rich Snippets -->
+          <!-- Pillar 3: Stars & Q&A -->
           <div class="p-3 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520] text-[11px]">Rich Snippets</span>
+              <span class="font-semibold text-[#0D1520] text-[11px]">Google Extras</span>
               <span id="seo-pillar-3-score" class="font-mono font-bold text-[#047857] text-xs">0/20</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="seo-pillar-3-bar" class="h-full bg-[#059669] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[9px] font-mono text-[#4B5563]">Stars • FAQs • Crumbs</p>
+            <p class="text-[9px] font-mono text-[#4B5563]">Stars • FAQs • Map Info</p>
           </div>
 
-          <!-- Pillar 4: Technical Foundations -->
+          <!-- Pillar 4: Speed & Safety -->
           <div class="p-3 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520] text-[11px]">Edge Latency</span>
+              <span class="font-semibold text-[#0D1520] text-[11px]">Speed &amp; Lock</span>
               <span id="seo-pillar-4-score" class="font-mono font-bold text-[#B45309] text-xs">0/20</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="seo-pillar-4-bar" class="h-full bg-[#D97706] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[9px] font-mono text-[#4B5563]">HTTPS • Sub-1200ms</p>
+            <p class="text-[9px] font-mono text-[#4B5563]">Safe Lock • Fast Load</p>
           </div>
         </div>
 
@@ -214,15 +214,14 @@ layout: false
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <span class="text-xs font-mono font-bold uppercase tracking-wider text-[#0D1520] flex items-center gap-1.5">
-                <span>🔍</span> Google SERP Snippet Preview
+                <span>🔍</span> What People See on Google
               </span>
-              <span class="text-[10px] font-mono text-[#4B5563]">every-app / open-seo</span>
             </div>
 
             <!-- Viewport toggle -->
             <div class="flex items-center gap-1 p-0.5 rounded-lg bg-[#F3EFE6] border border-[#EAE6DF] text-[10px] font-mono">
-              <button type="button" id="serp-toggle-desktop" class="px-2 py-0.5 rounded bg-white text-[#0D1520] border border-[#E5E2DC] shadow-2xs cursor-pointer">💻 Desktop</button>
-              <button type="button" id="serp-toggle-mobile" class="px-2 py-0.5 rounded text-[#4B5563] hover:text-[#0D1520] cursor-pointer">📱 Mobile</button>
+              <button type="button" id="serp-toggle-desktop" class="px-2 py-0.5 rounded bg-white text-[#0D1520] border border-[#E5E2DC] shadow-2xs cursor-pointer">💻 Computer</button>
+              <button type="button" id="serp-toggle-mobile" class="px-2 py-0.5 rounded text-[#4B5563] hover:text-[#0D1520] cursor-pointer">📱 Phone</button>
             </div>
           </div>
 
@@ -273,9 +272,9 @@ layout: false
               </span>
             </div>
             <div class="flex items-center gap-2">
-              <span class="text-[#4B5563]">Meta Description:</span>
+              <span class="text-[#4B5563]">Short Note Length:</span>
               <span id="serp-desc-badge" class="px-2 py-0.5 rounded text-[10px] bg-white border border-[#EAE6DF] text-[#0D1520]">
-                -- / 160 chars
+                -- / 160 letters
               </span>
             </div>
           </div>
@@ -286,7 +285,7 @@ layout: false
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <span class="text-xs font-mono font-bold uppercase tracking-wider text-[#0D1520] flex items-center gap-1.5">
-                <span>📱</span> Social Card &amp; Open Graph Simulator
+                <span>📱</span> How Your Link Looks When Shared
               </span>
               <span class="text-[10px] font-mono text-[#4B5563]">LinkedIn • X • Slack</span>
             </div>
@@ -349,9 +348,9 @@ layout: false
             <div id="social-missing-media-alert" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-300 text-xs text-amber-900 flex items-start gap-2.5">
               <span class="text-base">⚠️</span>
               <div class="space-y-0.5">
-                <span class="font-bold text-[#0D1520]">Missing Open Graph Social Image (<code class="font-mono text-[11px] text-[#9A6506]">og:image</code>)</span>
+                <span class="font-bold text-[#0D1520]">Missing Share Picture</span>
                 <p class="text-[11px] text-[#4B5563] leading-relaxed">
-                  When prospects or clients share your link on LinkedIn or Slack, it renders as a blank, unclickable gray card without visual brand media.
+                  When someone texts or shares your link, it shows up as a plain gray box instead of your logo or photo.
                 </p>
               </div>
             </div>
@@ -362,10 +361,10 @@ layout: false
         <div class="p-4 sm:p-5 rounded-2xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-mono font-bold uppercase tracking-wider text-[#0D1520] flex items-center gap-1.5">
-              <span>🌲</span> Semantic Heading Hierarchy (H1–H6)
+              <span>🌲</span> Your Page Outline (Big &amp; Small Titles)
             </span>
             <div id="heading-health-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider bg-emerald-50 border border-emerald-300 text-emerald-800">
-              Optimal Hierarchy
+              Looks Good
             </div>
           </div>
 
@@ -384,9 +383,9 @@ layout: false
         <div class="p-4 sm:p-5 rounded-2xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-3">
           <div class="flex items-center justify-between">
             <span class="text-xs font-mono font-bold uppercase tracking-wider text-[#0D1520] flex items-center gap-1.5">
-              <span>⭐</span> Google Rich Results Eligibility Matrix
+              <span>⭐</span> Extra Info Shown on Google
             </span>
-            <span class="text-[10px] font-mono font-bold text-[#047857]">+35% CTR Boost</span>
+            <span class="text-[10px] font-mono font-bold text-[#047857]">Helps More People Click</span>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -398,7 +397,7 @@ layout: false
                   <span class="font-bold text-[#0D1520]">Review Stars</span>
                   <span id="rich-stars-status" class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-rose-50 border border-rose-300 text-rose-800">Missing</span>
                 </div>
-                <p class="text-[10px] text-[#4B5563]">AggregateRating JSON-LD schema unlocks gold stars in Google SERPs.</p>
+                <p class="text-[10px] text-[#4B5563]">Shows gold review stars next to your name on Google.</p>
               </div>
             </div>
 
@@ -407,10 +406,10 @@ layout: false
               <span class="text-lg">❓</span>
               <div class="flex-1 space-y-0.5">
                 <div class="flex items-center justify-between text-xs">
-                  <span class="font-bold text-[#0D1520]">FAQ Dropdowns</span>
+                  <span class="font-bold text-[#0D1520]">Question Boxes</span>
                   <span id="rich-faq-status" class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-rose-50 border border-rose-300 text-rose-800">Missing</span>
                 </div>
-                <p class="text-[10px] text-[#4B5563]">FAQPage schema claims expandable Q&amp;A real estate on Google.</p>
+                <p class="text-[10px] text-[#4B5563]">Shows common questions &amp; answers right on Google.</p>
               </div>
             </div>
 
@@ -419,10 +418,10 @@ layout: false
               <span class="text-lg">🍞</span>
               <div class="flex-1 space-y-0.5">
                 <div class="flex items-center justify-between text-xs">
-                  <span class="font-bold text-[#0D1520]">Breadcrumbs</span>
+                  <span class="font-bold text-[#0D1520]">Clean Page Path</span>
                   <span id="rich-breadcrumb-status" class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-rose-50 border border-rose-300 text-rose-800">Missing</span>
                 </div>
-                <p class="text-[10px] text-[#4B5563]">BreadcrumbList transforms ugly raw URLs into categorized site paths.</p>
+                <p class="text-[10px] text-[#4B5563]">Shows neat page labels instead of messy web links.</p>
               </div>
             </div>
 
@@ -431,10 +430,10 @@ layout: false
               <span class="text-lg">📍</span>
               <div class="flex-1 space-y-0.5">
                 <div class="flex items-center justify-between text-xs">
-                  <span class="font-bold text-[#0D1520]">Local Pack / NAP</span>
+                  <span class="font-bold text-[#0D1520]">City &amp; Phone Info</span>
                   <span id="rich-local-status" class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-rose-50 border border-rose-300 text-rose-800">Missing</span>
                 </div>
-                <p class="text-[10px] text-[#4B5563]">LocalBusiness schema ties domain to Google Map Pack &amp; verified phone.</p>
+                <p class="text-[10px] text-[#4B5563]">Connects your website to your city and Google Maps.</p>
               </div>
             </div>
           </div>
@@ -444,13 +443,13 @@ layout: false
         <div class="p-4 sm:p-5 rounded-2xl bg-[#FFF5F5] border border-[#FECACA] space-y-4">
           <div class="flex items-center justify-between">
             <span class="text-xs font-mono font-bold uppercase tracking-wider text-[#B91C1C] flex items-center gap-1.5">
-              <span>💸</span> SEO Traffic &amp; Revenue Leakage Calculator
+              <span>💸</span> How Many Customers You Might Be Missing
             </span>
-            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white border border-[#FECACA] text-[#B91C1C]">Annual Forfeited Loss</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white border border-[#FECACA] text-[#B91C1C]">Rough Estimate</span>
           </div>
 
           <p class="text-xs text-[#4B5563] leading-relaxed">
-            Slow Core Web Vitals (LCP &gt; 2.5s) and missing Google Rich Snippets cause high bounce rates and forfeited search clicks:
+            When a website is slow or missing info on Google, people leave before calling you:
           </p>
 
           <!-- Dual Sliders -->
@@ -503,11 +502,11 @@ layout: false
           <!-- Dynamic Loss Output Banner -->
           <div class="p-3.5 rounded-xl bg-white border border-[#FECACA] flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
             <div>
-              <span class="text-[10px] font-mono uppercase tracking-wider text-[#4B5563]">Estimated Annual Revenue Leakage:</span>
+              <span class="text-[10px] font-mono uppercase tracking-wider text-[#4B5563]">Possible Missed Sales Every Year:</span>
               <div id="calc-annual-loss" class="text-2xl sm:text-3xl font-extrabold text-[#DC2626] font-mono tracking-tight">
                 -$189,000 / yr
               </div>
-              <span class="text-[10px] font-mono text-[#4B5563]">Based on 22% bounce penalty + 20% rich snippet CTR penalty @ 2.5% avg conversion</span>
+              <span class="text-[10px] font-mono text-[#4B5563]">Estimate based on visitors leaving slow pages</span>
             </div>
 
             <div class="text-xs font-mono text-[#0D1520] space-y-1 bg-[#FAF8F3] p-2.5 rounded-lg border border-[#EAE6DF] shrink-0">
@@ -531,43 +530,43 @@ layout: false
       <div id="lens-view-geo" class="space-y-6 hidden">
         <!-- 3 Pillar Breakdown Cards -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <!-- Pillar 1: AI Crawler Readiness -->
+          <!-- Pillar 1: Allowed Inside -->
           <div class="p-3.5 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1.5">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520]">AI Crawler Access</span>
+              <span class="font-semibold text-[#0D1520]">Allowed Inside</span>
               <span id="geo-pillar-1-score" class="font-mono font-bold text-[#1D4ED8]">0/35</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="geo-pillar-1-bar" class="h-full bg-[#2563EB] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[10px] font-mono text-[#4B5563]">GPTBot • Claude • Perplexity</p>
-            <p class="text-[10px] text-[#4B5563] leading-tight">Robots.txt allowances for AI crawlers to ingest your service pages.</p>
+            <p class="text-[10px] font-mono text-[#4B5563]">ChatGPT • Claude • Perplexity</p>
+            <p class="text-[10px] text-[#4B5563] leading-tight">Can AI tools open and read your website pages?</p>
           </div>
 
-          <!-- Pillar 2: Knowledge Graph Schema -->
+          <!-- Pillar 2: Clear Business Info -->
           <div class="p-3.5 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1.5">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520]">Entity Schema</span>
+              <span class="font-semibold text-[#0D1520]">Clear Business Info</span>
               <span id="geo-pillar-2-score" class="font-mono font-bold text-[#4338CA]">0/30</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="geo-pillar-2-bar" class="h-full bg-[#4F46E5] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[10px] font-mono text-[#4B5563]">JSON-LD Triples • sameAs</p>
-            <p class="text-[10px] text-[#4B5563] leading-tight">Machine-readable schema declaring business identity and services.</p>
+            <p class="text-[10px] font-mono text-[#4B5563]">Name • City • Services</p>
+            <p class="text-[10px] text-[#4B5563] leading-tight">Clear info telling AI who you are and what you do.</p>
           </div>
 
-          <!-- Pillar 3: Technical Foundations -->
+          <!-- Pillar 3: Speed & Clarity -->
           <div class="p-3.5 rounded-xl bg-[#FAF8F3] border border-[#EAE6DF] space-y-1.5">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-[#0D1520]">Edge &amp; Latency</span>
+              <span class="font-semibold text-[#0D1520]">Speed &amp; Clarity</span>
               <span id="geo-pillar-3-score" class="font-mono font-bold text-[#047857]">0/35</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-[#E5E2DC] overflow-hidden">
               <div id="geo-pillar-3-bar" class="h-full bg-[#059669] transition-all duration-700" style="width: 0%"></div>
             </div>
-            <p class="text-[10px] font-mono text-[#4B5563]">HTTPS • TTFB • Meta Tags</p>
-            <p class="text-[10px] text-[#4B5563] leading-tight">Sub-150ms TTFB prevents AI retrieval agents from timing out.</p>
+            <p class="text-[10px] font-mono text-[#4B5563]">Fast Load • Safe Lock</p>
+            <p class="text-[10px] text-[#4B5563] leading-tight">Fast pages so AI tools don't give up waiting.</p>
           </div>
         </div>
 
@@ -576,21 +575,20 @@ layout: false
           <div class="flex items-center justify-between">
             <h3 class="text-xs font-mono font-bold uppercase tracking-wider text-[#0D1520] flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[#2563EB] animate-pulse"></span>
-              Multi-LLM Citation Presence Radar
+              Where AI Tools Look For You
             </h3>
-            <span class="text-[10px] font-mono font-semibold text-[#1D4ED8]">Live OmniRoute Prober</span>
+            <span class="text-[10px] font-mono font-semibold text-[#1D4ED8]">Live Check</span>
           </div>
           <p class="text-[11px] text-[#4B5563] leading-relaxed">
-            Tests whether AI models quote your site in conversational answers. <strong class="text-[#047857] font-semibold">Indexed</strong> = direct quotation; <strong class="text-[#B91C1C] font-semibold">Excluded</strong> = competitors capture buyer leads.
+            Checks if AI tools can find and recommend your business. <strong class="text-[#047857] font-semibold">Found</strong> = AI can read you; <strong class="text-[#B91C1C] font-semibold">Missing</strong> = AI picks someone else.
           </p>
 
-          <!-- OmniRoute Live Radar Scanning Ticker -->
+          <!-- Live Scanning Ticker -->
           <div id="radar-scan-ticker" class="flex items-center justify-between px-3 py-1.5 rounded-xl bg-[#EFF6FF] border border-[#BFDBFE] text-[11px] font-mono text-[#1E40AF]">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[#2563EB] animate-ping"></span>
-              <span id="radar-ticker-text">OmniRoute: Standby for multi-LLM citation dispatch...</span>
+              <span id="radar-ticker-text">Checking ChatGPT, Perplexity, Claude &amp; Google AI...</span>
             </div>
-            <span class="text-[10px] font-mono text-[#4B5563] uppercase hidden sm:inline">every-app / open-seo</span>
           </div>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="llm-radar-grid">
@@ -638,9 +636,9 @@ layout: false
           <div class="flex items-center justify-between">
             <h3 class="text-xs font-mono font-bold uppercase tracking-wider text-[#0D1520] flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[#DC2626]"></span>
-              Critical AI Search Gaps Detected
+              What to Fix First
             </h3>
-            <span class="text-[10px] font-mono text-[#4B5563]">Ranked by Model Impact</span>
+            <span class="text-[10px] font-mono text-[#4B5563]">Most Important First</span>
           </div>
 
           <div id="geo-gaps-container" class="space-y-2.5">
@@ -652,12 +650,12 @@ layout: false
         <div class="space-y-2.5 p-3.5 rounded-2xl bg-[#FAF6EC] border border-[#EBD39A]" id="geo-competitor-gaps-box">
           <div class="flex items-center justify-between">
             <span class="text-[11px] font-mono font-bold text-[#9A6506] flex items-center gap-1.5 uppercase">
-              <span>🎯</span> Buyer Prompts Quoting Competitors
+              <span>🎯</span> Searches Where Competitors Show Up First
             </span>
-            <span id="geo-competitor-leader" class="text-[10px] font-mono font-semibold text-[#9A6506]">Displaced by Category Leaders</span>
+            <span id="geo-competitor-leader" class="text-[10px] font-mono font-semibold text-[#9A6506]">Competitors Winning Here</span>
           </div>
           <p class="text-[11px] text-[#374151] leading-relaxed">
-            When high-intent customers search for these services in ChatGPT or Perplexity, AI models recommend your competitor because their site has structured answer schema:
+            When local customers ask ChatGPT or Perplexity these questions, competitors show up first because their website is easier for AI to read:
           </p>
           <div id="geo-keyword-tags" class="flex flex-wrap gap-1.5">
             <!-- Populated dynamically via JS -->
@@ -670,7 +668,7 @@ layout: false
     <!-- Modal Footer Actions (CTA Button) -->
     <div class="relative z-10 p-4 sm:p-5 border-t border-[#EAE6DF] bg-[#FAF8F3] flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
       <p class="text-[11px] font-mono text-[#4B5563] text-center sm:text-left">
-        🔒 Real-time serverless diagnostic. No data stored.
+        🔒 Live website check. Nothing is saved or shared.
       </p>
 
       <div class="flex items-center gap-3 w-full sm:w-auto">
@@ -686,7 +684,7 @@ layout: false
           href="/contact/?source=geo_audit_modal" 
           class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-[#0D1520] hover:bg-[#1E293B] text-white font-bold text-xs tracking-wider uppercase transition-all duration-200 shadow-sm cursor-pointer select-none"
         >
-          <span id="geo-modal-cta-text">Fix These Gaps (10-Min Plan)</span>
+          <span id="geo-modal-cta-text">Help Me Fix This</span>
           <svg class="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
           </svg>

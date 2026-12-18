@@ -220,13 +220,13 @@
     if (activeLens === 'seo') {
       ctaBtn.href = `/contact/?service=web-modernization&tier=re-architecture&calc_revenue=${calculatedAnnualLoss}&domain=${encodeURIComponent(domain)}&seo_score=${seoScore}&geo_score=${geoScore}&source=seo_leakage_calc`;
       if (ctaText) {
-        ctaText.textContent = `Recover $${calculatedAnnualLoss.toLocaleString()}/yr Lost Revenue`;
+        ctaText.textContent = 'Help Me Fix This';
       }
     } else {
       const competitorLeader = currentAuditData.competitorLeader || 'Category Leaders';
       ctaBtn.href = `/contact/?service=geo-engine&source=modal_radar&domain=${encodeURIComponent(domain)}&score=${geoScore}&competitor=${encodeURIComponent(competitorLeader)}`;
       if (ctaText) {
-        ctaText.textContent = 'Fix These Gaps (10-Min Plan)';
+        ctaText.textContent = 'Help Me Fix This';
       }
     }
   }
@@ -245,8 +245,8 @@
       if (viewGeo) viewGeo.classList.add('hidden');
 
       // Title & Summary
-      if (modalTitle) modalTitle.textContent = 'Google Search Technical Diagnostic';
-      if (summaryText) summaryText.textContent = `Evaluating meta tag compliance, Google SERP truncation, heading hierarchy, and rich snippet eligibility for ${currentAuditData.domain}.`;
+      if (modalTitle) modalTitle.textContent = 'How Google Sees Your Website';
+      if (summaryText) summaryText.textContent = `Here is how fast ${currentAuditData.domain} opens and how easy it is for Google to read.`;
 
       // Update Gauge (Canonical Deterministic Calculation)
       updateGauge(currentAuditData.seoScore ?? 75, 'seo');
@@ -260,8 +260,8 @@
       if (viewGeo) viewGeo.classList.remove('hidden');
 
       // Title & Summary
-      if (modalTitle) modalTitle.textContent = 'AI Search Visibility Diagnostic';
-      if (summaryText) summaryText.textContent = `Summary of LLM crawler access, Schema.org entity triangulation, and citation readiness for ${currentAuditData.domain}.`;
+      if (modalTitle) modalTitle.textContent = 'How ChatGPT Sees Your Website';
+      if (summaryText) summaryText.textContent = `Here is how easy it is for ChatGPT, Perplexity, and Google AI to find and recommend ${currentAuditData.domain}.`;
 
       // Update Gauge (Canonical Deterministic Calculation)
       updateGauge(currentAuditData.geoScore ?? (currentAuditData.score ?? 75), 'geo');
@@ -330,7 +330,7 @@
     }
 
     const domain = data.domain || 'Domain';
-    const latency = data.latencyMs ? `${data.latencyMs}ms TTFB` : 'N/A';
+    const latency = data.latencyMs ? `Speed: ${data.latencyMs}ms (${data.latencyMs < 600 ? 'Fast' : 'Needs Speed-Up'})` : 'Speed: N/A';
     const geoScore = Number(data.geoScore ?? data.score ?? 0);
     const seoScore = Number(data.seoScore ?? 0);
 
@@ -393,13 +393,13 @@
     if (serpTitleBadge) {
       if (titleText.length > 60) {
         serpTitleBadge.className = 'px-2 py-0.5 rounded text-[10px] bg-rose-50 border border-rose-300 text-rose-800 font-bold';
-        serpTitleBadge.textContent = `🚨 ${titleText.length}/60 chars (Truncated on Google)`;
+        serpTitleBadge.textContent = `🚨 ${titleText.length}/60 letters (Gets cut off on Google)`;
       } else if (titleText.length < 30) {
         serpTitleBadge.className = 'px-2 py-0.5 rounded text-[10px] bg-amber-50 border border-amber-300 text-amber-900';
-        serpTitleBadge.textContent = `⚠️ ${titleText.length}/60 chars (Too short)`;
+        serpTitleBadge.textContent = `⚠️ ${titleText.length}/60 letters (Too short)`;
       } else {
         serpTitleBadge.className = 'px-2 py-0.5 rounded text-[10px] bg-emerald-50 border border-emerald-300 text-emerald-800';
-        serpTitleBadge.textContent = `✓ ${titleText.length}/60 chars (Optimal)`;
+        serpTitleBadge.textContent = `✓ ${titleText.length}/60 letters (Good length)`;
       }
     }
 
@@ -414,13 +414,13 @@
     if (serpDescBadge) {
       if (descText.length > 160) {
         serpDescBadge.className = 'px-2 py-0.5 rounded text-[10px] bg-rose-50 border border-rose-300 text-rose-800 font-bold';
-        serpDescBadge.textContent = `🚨 ${descText.length}/160 chars (Truncated)`;
+        serpDescBadge.textContent = `🚨 ${descText.length}/160 letters (Gets cut off)`;
       } else if (descText.length < 70) {
         serpDescBadge.className = 'px-2 py-0.5 rounded text-[10px] bg-amber-50 border border-amber-300 text-amber-900';
-        serpDescBadge.textContent = `⚠️ ${descText.length}/160 chars (Too short)`;
+        serpDescBadge.textContent = `⚠️ ${descText.length}/160 letters (Too short)`;
       } else {
         serpDescBadge.className = 'px-2 py-0.5 rounded text-[10px] bg-emerald-50 border border-emerald-300 text-emerald-800';
-        serpDescBadge.textContent = `✓ ${descText.length}/160 chars (Optimal)`;
+        serpDescBadge.textContent = `✓ ${descText.length}/160 letters (Good length)`;
       }
     }
 
@@ -527,10 +527,10 @@
         headingHealthBadge.textContent = 'Backend Updating...';
       } else if (hErrors.length === 0) {
         headingHealthBadge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider bg-emerald-50 border border-emerald-300 text-emerald-800';
-        headingHealthBadge.textContent = '✓ Optimal Semantic Structure';
+        headingHealthBadge.textContent = '✓ Headings Look Great';
       } else {
         headingHealthBadge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider bg-rose-50 border border-rose-300 text-rose-800';
-        headingHealthBadge.textContent = `🚨 ${hErrors.length} Structural Issue${hErrors.length > 1 ? 's' : ''}`;
+        headingHealthBadge.textContent = `🚨 ${hErrors.length} Heading Issue${hErrors.length > 1 ? 's' : ''}`;
       }
     }
 
@@ -646,13 +646,13 @@
       if (!el) return;
       if (status === 'present') {
         el.className = 'inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-300 text-emerald-800';
-        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span><span class="radar-status-text">Indexed</span>';
+        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span><span class="radar-status-text">Found</span>';
       } else if (status === 'partial') {
         el.className = 'inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-amber-50 border border-amber-300 text-amber-900';
-        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span><span class="radar-status-text">Uncertain</span>';
+        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span><span class="radar-status-text">Maybe</span>';
       } else {
         el.className = 'inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-rose-50 border border-rose-300 text-rose-800';
-        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span><span class="radar-status-text">Excluded</span>';
+        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span><span class="radar-status-text">Missing</span>';
       }
     };
 
@@ -669,8 +669,8 @@
     }
 
     const competitorLeader = (geoScore >= 90 && sig.hasEntityTriangulation)
-      ? 'None (Verified Entity Authority Graph Active)'
-      : 'Category Citation Leaders (Higher Schema Density)';
+      ? 'Your business info is clear and easy for AI to read'
+      : 'Competitors with clearer website info';
 
     // Extract real semantic topic phrases from the audited page's H1/H2/H3 tree & title
     const extractedTopics = hTree
@@ -687,8 +687,8 @@
     const compLeaderEl = document.getElementById('geo-competitor-leader');
     if (compLeaderEl) {
       compLeaderEl.textContent = (geoScore >= 90 && sig.hasEntityTriangulation)
-        ? `Citation Status: ${competitorLeader}`
-        : `Displaced by: ${competitorLeader}`;
+        ? 'Looking Good'
+        : 'Competitors Winning Here';
     }
 
     const keywordContainer = document.getElementById('geo-keyword-tags');
@@ -724,7 +724,7 @@
 
     setTimeout(() => {
       if (tickerText) {
-        tickerText.textContent = `Probing complete • ${sectorName} • Displaced by ${competitorLeader}`;
+        tickerText.textContent = `Check complete • ${sectorName}`;
       }
     }, 850);
 

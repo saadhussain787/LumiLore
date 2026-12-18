@@ -418,54 +418,54 @@ export async function auditDomain(rawUrl) {
   if (isWafBlocked) {
     recommendations.push({
       priority: 'CRITICAL',
-      title: 'Aggressive WAF / Cloudflare Bot Challenge',
-      description: 'Your server returned a 403/Challenge to automated inspection. While this protects against scrapers, it actively blinds ChatGPT Search and Perplexity from indexing your latest content in real time.'
+      title: 'Your Website Blocks AI Helpers',
+      description: 'Your website security wall blocked our check. That same wall can stop ChatGPT and Google AI from reading your pages and recommending you.'
     });
   } else if (isTimedOut) {
     recommendations.push({
       priority: 'CRITICAL',
-      title: 'Crawler Inspection Timeout (>4000ms)',
-      description: 'Your web server took longer than 4,000ms to respond to crawler probes. High server latency causes automated AI indexing pipelines to drop your domain.'
+      title: 'Your Website Took Too Long to Open',
+      description: 'Your page took more than 4 seconds to respond. When a site is that slow, Google and ChatGPT often give up waiting.'
     });
   }
 
   if (!hasJsonLd || schemaEntities.length === 0) {
     recommendations.push({
       priority: 'CRITICAL',
-      title: 'Missing Machine-Readable Schema Graph',
-      description: 'Your website lacks structured JSON-LD entity data. ChatGPT and Perplexity struggle to identify your verified company credentials, founders, and services.'
+      title: 'Missing Clear Business Info for Google & ChatGPT',
+      description: 'Your website is missing a simple info card in the code telling Google and ChatGPT your business name, city, and what you do.'
     });
   }
 
   if (!hasEntityTriangulation) {
     recommendations.push({
       priority: 'HIGH',
-      title: 'No Entity Authority Triangulation',
-      description: 'Your domain is not linked via sameAs schema triples to trusted entity registries (LinkedIn, GitHub, Crunchbase), causing AI models to lack confidence when citing your brand.'
+      title: 'Your Website Is Not Linked to Your Social Profiles',
+      description: 'Your website does not connect to your LinkedIn or other trusted profiles, so AI tools are less sure it is really you.'
     });
   }
 
   if (!gptBotAllowed || !claudeBotAllowed || !perplexityBotAllowed) {
     recommendations.push({
       priority: 'CRITICAL',
-      title: 'AI Search Crawlers Blocked in robots.txt',
-      description: 'One or more frontier AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are restricted in your robots.txt, preventing real-time inclusion in AI search answers.'
+      title: 'ChatGPT & AI Tools Are Locked Out',
+      description: 'Your website settings block ChatGPT, Claude, or Perplexity from reading your pages, so they cannot recommend your business.'
     });
   }
 
   if (responseLatencyMs > 1500) {
     recommendations.push({
       priority: 'MEDIUM',
-      title: 'High Server Edge Latency',
-      description: `Homepage TTFB response was ${responseLatencyMs}ms. Slow edge response times lower your prioritization during automated LLM search crawling.`
+      title: 'Your Website Opens Slowly',
+      description: `Your homepage took ${responseLatencyMs}ms to reply. Faster websites rank higher on Google and keep phone visitors from leaving.`
     });
   }
 
   if (recommendations.length < 2) {
     recommendations.push({
       priority: 'OPTIMIZATION',
-      title: 'AI Search Citation RAG Optimization',
-      description: 'Enhance technical case studies with structured FAQ microdata and Markdown tables to maximize quote probability in ChatGPT search mode.'
+      title: 'Add Simple Q&A Answers for ChatGPT',
+      description: 'Adding plain-English questions and answers to your pages helps ChatGPT quote and recommend your business more often.'
     });
   }
 
@@ -474,38 +474,38 @@ export async function auditDomain(rawUrl) {
   if (h1Count === 0) {
     seoRecommendations.push({
       priority: 'CRITICAL',
-      title: 'Missing <h1> Primary Heading',
-      description: 'The page lacks an H1 heading. Google uses the H1 to determine the primary entity and topic of your page.'
+      title: 'Missing Main Page Title',
+      description: 'Your page does not have one clear main headline. Google uses that main title to know what your page is about.'
     });
   } else if (h1Count > 1) {
     seoRecommendations.push({
       priority: 'HIGH',
-      title: `Multiple <h1> Tags Detected (${h1Count} found)`,
-      description: 'Consolidate down to a single H1 heading to prevent keyword dilution across competing titles.'
+      title: `Too Many Main Headlines (${h1Count} found)`,
+      description: 'Use just one main headline at the top of the page so Google knows right away what you do.'
     });
   }
 
   if (titleLength > 60) {
     seoRecommendations.push({
       priority: 'HIGH',
-      title: `Meta Title Truncation (${titleLength}/60 chars)`,
-      description: 'Your page title exceeds 60 characters and will be truncated with an ellipsis on Google Desktop and Mobile search results.'
+      title: `Google Title Too Long (${titleLength}/60 letters)`,
+      description: 'Your page title is longer than 60 letters, so Google will cut off the end of it with "..." on phones and computers.'
     });
   }
 
   if (!hasAggregateRating && !hasFAQPage) {
     seoRecommendations.push({
       priority: 'HIGH',
-      title: 'Missing Google Rich Snippets Microdata',
-      description: 'Your page does not qualify for Google Star Ratings or Expandable FAQ Dropdowns, forfeiting up to +35% higher Click-Through Rates.'
+      title: 'Missing Review Stars & Question Boxes on Google',
+      description: 'Adding review stars and common questions helps your listing stand out on Google so more people click it.'
     });
   }
 
   if (!ogImage) {
     seoRecommendations.push({
       priority: 'MEDIUM',
-      title: 'Missing Open Graph Social Image (og:image)',
-      description: 'Links shared on LinkedIn, Twitter, and Slack will render as plain text or blank fallback cards without rich media.'
+      title: 'Missing Share Picture',
+      description: 'When someone texts or shares your link on LinkedIn or Slack, it shows up as a plain gray box instead of your logo or photo.'
     });
   }
 

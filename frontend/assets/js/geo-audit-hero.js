@@ -17,10 +17,10 @@
   let startTime = 0;
 
   const inspectionSteps = [
-    'Probing robots.txt for GPTBot, ClaudeBot & PerplexityBot...',
-    'Inspecting HTML DOM for Schema.org JSON-LD entity triples...',
-    'Analyzing brand authority triangulation & sameAs external anchors...',
-    'Computing composite GEO Visibility Index (0–100)...'
+    'Opening your website...',
+    'Checking if Google can read your title & pages...',
+    'Checking if ChatGPT & AI tools can find you...',
+    'Putting together your Website Report Card...'
   ];
 
   function cleanDomainInput(raw) {
@@ -55,7 +55,7 @@
     if (input) input.disabled = true;
     if (submitBtn) {
       submitBtn.disabled = true;
-      if (btnText) btnText.textContent = 'Inspecting...';
+      if (btnText) btnText.textContent = 'Checking...';
     }
     if (skeleton) skeleton.classList.remove('hidden');
 
@@ -81,7 +81,7 @@
     if (input) input.disabled = false;
     if (submitBtn) {
       submitBtn.disabled = false;
-      if (btnText) btnText.textContent = 'Audit AI Score';
+      if (btnText) btnText.textContent = 'Check My Site';
     }
     if (skeleton) skeleton.classList.add('hidden');
   }
@@ -92,7 +92,7 @@
     const domain = cleanDomainInput(rawVal);
 
     if (!domain || !isValidDomain(domain)) {
-      showError('Please enter a valid domain name (e.g. acme.com or yourbrand.ca).');
+      showError('Please type a website name like yourcompany.com.');
       input.focus();
       return;
     }
@@ -115,7 +115,7 @@
       const report = data.report || data;
 
       if (!response.ok || !report.domain) {
-        throw new Error(data.message || data.error || 'Server inspection encountered a network error.');
+        throw new Error(data.message || data.error || 'We could not check that website right now. Please try again.');
       }
 
       // When running on localhost, the remote AWS Lambda cannot reach localhost:8080,
